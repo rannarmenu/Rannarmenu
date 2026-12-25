@@ -1,8 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T15:59:56.077Z",
+  "generatedAt": "2026-12-25T21:15:31.519Z",
   "sponsors": {
-    "somoy": [],
     "maasranga": [
       {
         "id": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE1SQWZlV1NjdWMxdjU1R1JsWFJybEszeVBHcUJfeHBweFhnSjhKUW1mLWMyNkdhSC1V?oc=5",
@@ -14,7 +13,7 @@
         "summary": "Maasranga Television – A Concern of Square Group &nbsp;&nbsp; Maasranga Television",
         "image": "news-fallbacks/newsroom.svg",
         "articleUrl": "",
-        "imageAttemptedAt": "2026-12-24T16:44:52.087Z",
+        "imageAttemptedAt": "2026-12-25T21:15:36.348Z",
         "imageFallback": "news-fallbacks/newsroom.svg"
       },
       {
@@ -135,6 +134,7 @@
         "imageFallback": "news-fallbacks/newsroom.svg"
       }
     ],
+    "somoy": [],
     "jamuna": [
       {
         "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzZHB5V2lESEJnM2g3YUdkT0RWZksxdmx4dkxWSlZuZVBXS0hrd3JzSF9taUNxdG1SMm1fa0pnZC01Z3lQdzlGMngwVVVUUQ?oc=5",
@@ -267,138 +267,6 @@
         "imageFallback": "news-fallbacks/newsroom.svg"
       }
     ],
-    "channel24": [
-      {
-        "id": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE0wWEM3a1U1eDNPel9HS3pfMnROMDRaSWtNTnczNEJnZUotVVppSm9ub1BLTS1OejJPNXA0aFVXMHc?oc=5",
-        "title": "Channel 24 | News Video, Latest Bangla News & Live TV",
-        "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE0wWEM3a1U1eDNPel9HS3pfMnROMDRaSWtNTnczNEJnZUotVVppSm9ub1BLTS1OejJPNXA0aFVXMHc?oc=5",
-        "source": "News24 / Channel 24",
-        "publisherUrl": "",
-        "publishedAt": "Wed, 29 Aug 2018 09:33:29 GMT",
-        "summary": "Channel 24 | News Video, Latest Bangla News & Live TV &nbsp;&nbsp; Channel 24",
-        "image": "news-fallbacks/newsroom.svg",
-        "articleUrl": "",
-        "imageAttemptedAt": "2026-12-24T21:39:14.531Z",
-        "imageFallback": "news-fallbacks/newsroom.svg"
-      },
-      {
-        "id": "https://news.google.com/rss/articles/CBMi7wRBVV95cUxOWGNpZjJLOHNGT0Q5ZnUzWm85UV8zR0ttM0FMbV9GQnZiR3dMZmZiYWtndFBYYVhpVWVJdV9sUUQwMjBJa3d6THpSUlZybWJPVFdsQkZTeHppX0YzZGtRSVdtUHBlV2t3Qm1DRFR2dEZ5a0RKNXhLb0RLQkd0SzdwRWlFRTllQVBtcVVNa0NWODlRMnFvbmJHUEdfZ3ZQWWI3V09fTXM3NUJoUG9abzNLeWw4cF9zQTVXVDFwTmhOa3FsMXdjUDg0a1pjR3FaQWpUSnJGX2ZhV29HNzlLaFB1STlXMTlxTUlDbVZZZnZzaGpmQmZQUDQ3aHFQRGFSczh0WVN1SjJtc2VTRE9VQ0hQM00xb3VNTjBsMmpWV1pta3Z4SXpibE5xWEt4cUdGRzJIanhCLTRwVThvZ251QmxNSmtLZjJTS0g2Sk53V3l5SFFPcEpwLU5WMlFfY3k5c0c0NDJmRXd6RXVmRURKZENvcDQ0d21OWTVwQnBORjFEUGhBTERjZ0pNRlZfdDRBeFAyS3p3M0dzeHdnOGNzd3g5UUg4aDhuc0t5VWd3V3YtZncySnJMX09MQmRCc0YwaVJVYmdmclRKaUhERDM2RnAxczBQeHR4Q055eV9wVUpqb2hTVDVMWk9kYXFPNk1FcHlsbjBFczBiWW1yRXJ5WEdtN2FWc2tQWEJQZEs5LUhyN1JHSmZQVVhCLUUwZW5QbGlhU1MxMzMzVE9weHVfX2xBUEIxSTFJZWQ2aHJNX0o3dWQ2bjBjc29MT3RacUFMS2VvTncyMUFqeWtRQkN3eGIxdFBYbl9ZNUliY3NtSnhqVQ?oc=5",
-        "title": "ভারত থেকে ট্রাভেল পারমিটে দেশে ফিরলেন ১২ বাংলাদেশি",
-        "link": "https://news.google.com/rss/articles/CBMi7wRBVV95cUxOWGNpZjJLOHNGT0Q5ZnUzWm85UV8zR0ttM0FMbV9GQnZiR3dMZmZiYWtndFBYYVhpVWVJdV9sUUQwMjBJa3d6THpSUlZybWJPVFdsQkZTeHppX0YzZGtRSVdtUHBlV2t3Qm1DRFR2dEZ5a0RKNXhLb0RLQkd0SzdwRWlFRTllQVBtcVVNa0NWODlRMnFvbmJHUEdfZ3ZQWWI3V09fTXM3NUJoUG9abzNLeWw4cF9zQTVXVDFwTmhOa3FsMXdjUDg0a1pjR3FaQWpUSnJGX2ZhV29HNzlLaFB1STlXMTlxTUlDbVZZZnZzaGpmQmZQUDQ3aHFQRGFSczh0WVN1SjJtc2VTRE9VQ0hQM00xb3VNTjBsMmpWV1pta3Z4SXpibE5xWEt4cUdGRzJIanhCLTRwVThvZ251QmxNSmtLZjJTS0g2Sk53V3l5SFFPcEpwLU5WMlFfY3k5c0c0NDJmRXd6RXVmRURKZENvcDQ0d21OWTVwQnBORjFEUGhBTERjZ0pNRlZfdDRBeFAyS3p3M0dzeHdnOGNzd3g5UUg4aDhuc0t5VWd3V3YtZncySnJMX09MQmRCc0YwaVJVYmdmclRKaUhERDM2RnAxczBQeHR4Q055eV9wVUpqb2hTVDVMWk9kYXFPNk1FcHlsbjBFczBiWW1yRXJ5WEdtN2FWc2tQWEJQZEs5LUhyN1JHSmZQVVhCLUUwZW5QbGlhU1MxMzMzVE9weHVfX2xBUEIxSTFJZWQ2aHJNX0o3dWQ2bjBjc29MT3RacUFMS2VvTncyMUFqeWtRQkN3eGIxdFBYbl9ZNUliY3NtSnhqVQ?oc=5",
-        "source": "News24 / Channel 24",
-        "publisherUrl": "",
-        "publishedAt": "Thu, 24 Dec 2026 17:05:00 GMT",
-        "summary": "ভারত থেকে ট্রাভেল পারমিটে দেশে ফিরলেন ১২ বাংলাদেশি &nbsp;&nbsp; Channel 24",
-        "image": "https://backoffice.channel24bd.tv/media/imgAll/2026December/PLATE/055545445-1798131917.jpg",
-        "articleUrl": "https://www.channel24bd.tv/countries/article/366986/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AD%E0%A7%87%E0%A6%B2-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A7%87-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%AB%E0%A6%BF%E0%A6%B0%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A7%A7%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF",
-        "imageAttemptedAt": "",
-        "imageFallback": "news-fallbacks/newsroom.svg"
-      },
-      {
-        "id": "https://news.google.com/rss/articles/CBMi7AVBVV95cUxPY1pZR25KalpXankwRUlBcTN6WVV4aERxeF95Z1g1aF8wNG5KX2djQURnQXpaUlpXWVJsaHgxRzhpQ0d3clNFUWtHbzAwd1BLdldFMllzcHlQZ0FJOE95bUhjbG5kTlpyQ0NBemM5TjZMUnVmZ2t2SXJLR1N5RnZiNTB3cV9LQWlWOVQ4dmNGZmVLMURjOF9qQ1hqMzFWMWQ0ZGNCNFBDLWpHR3NuOUphZEZVNjhTWFVpVWVZY0YxcjFQR1h3a1BTYW9zYXFaVkREaVNYTXA5ZzNvaUx2UEZNbWY3V1BPNk9jZ2kxckt3NWoxRGhJeUFuaThkN3EwUzZyTnhOM0hqLUFra25TYU1OU1pzY0ZpRlVTTk9KREJraUFJUFJHQkhjLWRvUU5HaVh2UE1haHBCdkdrQXFZVElsNlZHT2tqVTNSS3B4eXA2aGR6UjV2dzNrZzIyeGpXclRQSmNxWWo2RUdjaGlBbExNdUhOelVnalFJWFBDbkdoWkdkbTY2SGtSTVptcnBuWWppS29IYVhkUm1tUlYxdTNuWnZwTTVqdzdnNVV4M0NaVWltZ3V6clpxcEdWMi1uR05mcmplcmNhSFl4WHRYdHFScU9ydkp5d05NOEh6anFRNmx5RzB6ZTFabk1aWE43UjFaT1VSXzZKLU5BZk5CNWUzNmNUbUlQX1RiQ0o2YmlXNGhNTGJYMDNRZlpDMlFGYzNBWi1xNmdITDd3YlVjNEMteUpNQkFXNnJkV3ZmSmo3ZEFaNU1yNWZ0TmhZRTltdmhPRjVvQUlUZTVnVWVfclB3WElPdnhuMmxMRGp6TXdYckRUT0pOdnJ1a3RvSTRLaER3RkZ6bFI5c003OVlGUUdocGEzR05FZUI1TEQ0TWxQSjdHYUF5dUs2RkZHSjdvUXpVTTJtNEwwdklhWmk4LXJqVWc5dGNaS3pSbi1aQjEza25JaVBzVDgtOHNsYW1pSG1Mc00wRTN4b1daR3Jr?oc=5",
-        "title": "মুক্তিযুদ্ধের অন্যতম সংগঠক ও জেএসডি সভাপতি আ স ম আবদুর রব আর নেই",
-        "link": "https://news.google.com/rss/articles/CBMi7AVBVV95cUxPY1pZR25KalpXankwRUlBcTN6WVV4aERxeF95Z1g1aF8wNG5KX2djQURnQXpaUlpXWVJsaHgxRzhpQ0d3clNFUWtHbzAwd1BLdldFMllzcHlQZ0FJOE95bUhjbG5kTlpyQ0NBemM5TjZMUnVmZ2t2SXJLR1N5RnZiNTB3cV9LQWlWOVQ4dmNGZmVLMURjOF9qQ1hqMzFWMWQ0ZGNCNFBDLWpHR3NuOUphZEZVNjhTWFVpVWVZY0YxcjFQR1h3a1BTYW9zYXFaVkREaVNYTXA5ZzNvaUx2UEZNbWY3V1BPNk9jZ2kxckt3NWoxRGhJeUFuaThkN3EwUzZyTnhOM0hqLUFra25TYU1OU1pzY0ZpRlVTTk9KREJraUFJUFJHQkhjLWRvUU5HaVh2UE1haHBCdkdrQXFZVElsNlZHT2tqVTNSS3B4eXA2aGR6UjV2dzNrZzIyeGpXclRQSmNxWWo2RUdjaGlBbExNdUhOelVnalFJWFBDbkdoWkdkbTY2SGtSTVptcnBuWWppS29IYVhkUm1tUlYxdTNuWnZwTTVqdzdnNVV4M0NaVWltZ3V6clpxcEdWMi1uR05mcmplcmNhSFl4WHRYdHFScU9ydkp5d05NOEh6anFRNmx5RzB6ZTFabk1aWE43UjFaT1VSXzZKLU5BZk5CNWUzNmNUbUlQX1RiQ0o2YmlXNGhNTGJYMDNRZlpDMlFGYzNBWi1xNmdITDd3YlVjNEMteUpNQkFXNnJkV3ZmSmo3ZEFaNU1yNWZ0TmhZRTltdmhPRjVvQUlUZTVnVWVfclB3WElPdnhuMmxMRGp6TXdYckRUT0pOdnJ1a3RvSTRLaER3RkZ6bFI5c003OVlGUUdocGEzR05FZUI1TEQ0TWxQSjdHYUF5dUs2RkZHSjdvUXpVTTJtNEwwdklhWmk4LXJqVWc5dGNaS3pSbi1aQjEza25JaVBzVDgtOHNsYW1pSG1Mc00wRTN4b1daR3Jr?oc=5",
-        "source": "News24 / Channel 24",
-        "publisherUrl": "",
-        "publishedAt": "Thu, 24 Dec 2026 14:32:00 GMT",
-        "summary": "মুক্তিযুদ্ধের অন্যতম সংগঠক ও জেএসডি সভাপতি আ স ম আবদুর রব আর নেই &nbsp;&nbsp; Channel 24",
-        "image": "https://backoffice.channel24bd.tv/media/imgAll/2026December/PLATE/rob-1798133683.jpg",
-        "articleUrl": "https://www.channel24bd.tv/national/article/366955/%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%A8%E0%A7%8D%E0%A6%AF%E0%A6%A4%E0%A6%AE-%E0%A6%B8%E0%A6%82%E0%A6%97%E0%A6%A0%E0%A6%95-%E0%A6%93-%E0%A6%9C%E0%A7%87%E0%A6%8F%E0%A6%B8%E0%A6%A1%E0%A6%BF-%E0%A6%B8%E0%A6%AD%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A6%BF-%E0%A6%86-%E0%A6%B8-%E0%A6%AE-%E0%A6%86%E0%A6%AC%E0%A7%8D%E0%A6%A6%E0%A7%81%E0%A6%B0-%E0%A6%B0%E0%A6%AC-%E0%A6%86%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%87",
-        "imageAttemptedAt": "",
-        "imageFallback": "news-fallbacks/newsroom.svg"
-      },
-      {
-        "id": "https://news.google.com/rss/articles/CBMipAdBVV95cUxNUEJDOHkyb1JWNjYxcFFuZFh1NW1WekRLZjBfbl9GZ083eHd2Z2loQ1ZwcVlMTnZWd19UMElEVHVhR01aZnNWV2hVNnJ4RlZndFlXdmFOQTBsTGt4b1hOazVxUHgwSENRMVN5ZTlxckJNbUhod0VoMmExeUJETU13YnFDdGpZRUNVMUp2R01aRTZvR2MwSHJydldUa1lKVEJEZHp3Y04wY3hjY3o2alM2aWI5a0J1dGp2Q0dCTjFBZ1pUeGIteExiLVpvOHRJeUpzSVh1X1hTVkQ0aEV5UFh5NUJSYll6RFlwWTF2U1Z4anhTaE9VSGxaWVRmR2ppNmRuMlQtMzZkM3p5RFU2cGUxeXp2RnBhY3NWcEN1aHIxZ2FsYVplcWxIQ3NBRHBpQXF2S1c3X2tOeXd6UGpobHZRVGZoLVBrT3pycFdLbkhYNUx3UWo4S1l2U3EzdF9DaW1HNEdjeDhYQktOSzVPWm9TX29xV3B5eHUzZU1UY0VSUE1QNWlfc3RsbWJLdHpWa29QajF5a082bk53QzdtaktxbmVla1NoeXBBcTgtTllHNHJ6SzdxUm44UHJpNUVnQ1dlaHNMTVdZVjJTenVaU3dwUXFtNTNOT0RQUGJrUmdEeHBVTW1CXzN3WFFETXRZOE1EZ2JDdW1MbzhyZHhMZmw5ZU9hZWJ4WWh0QklhX3hvbEJQVzEwRi04TTBaak9ETHBLSmp3WHRnMXdtS1ZMeXdlSVVlay1idWJiSmtsczA5cEtRNVcyVk9sbVVGZHZIZEliajB0M1lHVjVpTDdJbTJPOFJ6QndjTUxXd3FXOXA0N3RsTkdENlBFb1d0SmtsTFNwRTZHb2VWRzNScGE0RWhRbG0tQmZIQkZLOXN2NzY3VFhoZVZDdUdvMFU0TjZDOXB2ZVh5ZlROdkM0cDFyLVRHcWhIZkVCNFhDZzNhNzJIN0kwSmtocWRyaFE1TUlYWlNxaVZDaVAzV3BVLXVWY0cySGM1X09VQTBXRGRzY0Y3V3YwLTV2WVh6MjdnOTc1OWhJaTRPR0dnNzJaTzhBUWZqSnc4ZEYtcEdQSXZpbEtzWllZbWVMcDk5WWJJMFN6WDJwcW56TmdrUUZ3bE5VR2pkN0N1QzBSR3F1dVdmSEZaNTBObXJBUnB6cE16V0s5SW9xN3lKV2V4ME1Ba2UxZGtVV05XQVI4UUtwY0xOODNSaGJtT2haMG1EZlhkbnBLel9PbTludA?oc=5",
-        "title": "রেললাইন উপড়ে ফেলেছে দুর্বৃত্তরা, উত্তরাঞ্চলের সঙ্গে সারাদেশের রেল যোগাযোগ বন্ধ",
-        "link": "https://news.google.com/rss/articles/CBMipAdBVV95cUxNUEJDOHkyb1JWNjYxcFFuZFh1NW1WekRLZjBfbl9GZ083eHd2Z2loQ1ZwcVlMTnZWd19UMElEVHVhR01aZnNWV2hVNnJ4RlZndFlXdmFOQTBsTGt4b1hOazVxUHgwSENRMVN5ZTlxckJNbUhod0VoMmExeUJETU13YnFDdGpZRUNVMUp2R01aRTZvR2MwSHJydldUa1lKVEJEZHp3Y04wY3hjY3o2alM2aWI5a0J1dGp2Q0dCTjFBZ1pUeGIteExiLVpvOHRJeUpzSVh1X1hTVkQ0aEV5UFh5NUJSYll6RFlwWTF2U1Z4anhTaE9VSGxaWVRmR2ppNmRuMlQtMzZkM3p5RFU2cGUxeXp2RnBhY3NWcEN1aHIxZ2FsYVplcWxIQ3NBRHBpQXF2S1c3X2tOeXd6UGpobHZRVGZoLVBrT3pycFdLbkhYNUx3UWo4S1l2U3EzdF9DaW1HNEdjeDhYQktOSzVPWm9TX29xV3B5eHUzZU1UY0VSUE1QNWlfc3RsbWJLdHpWa29QajF5a082bk53QzdtaktxbmVla1NoeXBBcTgtTllHNHJ6SzdxUm44UHJpNUVnQ1dlaHNMTVdZVjJTenVaU3dwUXFtNTNOT0RQUGJrUmdEeHBVTW1CXzN3WFFETXRZOE1EZ2JDdW1MbzhyZHhMZmw5ZU9hZWJ4WWh0QklhX3hvbEJQVzEwRi04TTBaak9ETHBLSmp3WHRnMXdtS1ZMeXdlSVVlay1idWJiSmtsczA5cEtRNVcyVk9sbVVGZHZIZEliajB0M1lHVjVpTDdJbTJPOFJ6QndjTUxXd3FXOXA0N3RsTkdENlBFb1d0SmtsTFNwRTZHb2VWRzNScGE0RWhRbG0tQmZIQkZLOXN2NzY3VFhoZVZDdUdvMFU0TjZDOXB2ZVh5ZlROdkM0cDFyLVRHcWhIZkVCNFhDZzNhNzJIN0kwSmtocWRyaFE1TUlYWlNxaVZDaVAzV3BVLXVWY0cySGM1X09VQTBXRGRzY0Y3V3YwLTV2WVh6MjdnOTc1OWhJaTRPR0dnNzJaTzhBUWZqSnc4ZEYtcEdQSXZpbEtzWllZbWVMcDk5WWJJMFN6WDJwcW56TmdrUUZ3bE5VR2pkN0N1QzBSR3F1dVdmSEZaNTBObXJBUnB6cE16V0s5SW9xN3lKV2V4ME1Ba2UxZGtVV05XQVI4UUtwY0xOODNSaGJtT2haMG1EZlhkbnBLel9PbTludA?oc=5",
-        "source": "News24 / Channel 24",
-        "publisherUrl": "",
-        "publishedAt": "Thu, 24 Dec 2026 02:04:00 GMT",
-        "summary": "রেললাইন উপড়ে ফেলেছে দুর্বৃত্তরা, উত্তরাঞ্চলের সঙ্গে সারাদেশের রেল যোগাযোগ বন্ধ &nbsp;&nbsp; Channel 24",
-        "image": "https://backoffice.channel24bd.tv/media/imgAll/2026December/untitled-1-54-1798084510.jpg",
-        "articleUrl": "https://www.channel24bd.tv/countries/article/366817/%E0%A6%B0%E0%A7%87%E0%A6%B2%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8-%E0%A6%89%E0%A6%AA%E0%A7%9C%E0%A7%87-%E0%A6%AB%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE-%E0%A6%89%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%9E%E0%A7%8D%E0%A6%9A%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87%C2%A0%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B0%E0%A7%87%E0%A6%B2-%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A6%BE%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7",
-        "imageAttemptedAt": "",
-        "imageFallback": "news-fallbacks/newsroom.svg"
-      },
-      {
-        "id": "https://news.google.com/rss/articles/CBMi1gdBVV95cUxOejVSVTFrcjNsam9pXzBZN3Q2dnY2RkZ5R05pNGRtU0hsT2R2cGM3UzZXMzE3aDBuTVFUc3RiSkVCRm5qVmNqdG0yTXlDcGNnNDhnRTUyQ0Z4N05pdHQwVkFoSUYwUUgybzRpM3hZNXIyMlEtN2RIUUxyLVVNUFZBX2hMQVZteUpyR1dtZmhzSzhxanRHMnZJbE9oNGJVTENLWGdMMGVFOXE0OVZnS0xpM1pycEhEbWZyRVF1RW5WeWRGTE9HQWVIT0RDYzQ1LTd6ZmpIZ3dFSlpKS1R2NE1ic3lGR2g1WG9ZM2xDNmhJbG1RMklZaHlDNDJ6NmNScFZaeDJpQzJhS1BOQlEzZklLWHY5YksydGZhSkMxcjZLaU03RW9abldMc3NjbUlEY3lZd2F6NHNRMXZZamFHVUJfakYwX1lhQk5CaGNLS3A0QjBpcmptdng4X1BlQ05zanNPeDNUUDJmbG85SE1uLVVxM3JnRDdxSUdLc0k2WnNXU1dvSUN2Skg2TFQzQlZzbndOUG82c2dZNWV4N21mSWVBUGJrM0t6dlpzNEJ2QzhIcVh4bngxY1hHRUk0R0VGQzJGd2VZLUJ3dVctenIzN2JudWcyQTN4bGxyUTJUbmZadlRkQ3g5WnRVWl91WGJwcm4yNUZYdmdpNTlWel9yUWh5Qnc0M3p3Tm5qMVlRRDBFMzJSenBsOG9aN1V2aXFYQlJ6Zmg1LWFnOWE3d1hYTkx1a1JOeHIxWk9saDlKbFA5Nzl3WG12UXBab0czLU1RTXZIM0dCcG1zTlVCZ1puZDJ3bFJnb2lvWGpNNWN2RVdMa19sWktSb094dWlsRUJTcXdMbl83cDdJNlEtd0o4S1czaDFJempKeHdmZVNlU2lTVE45bmdDZy1VSkpnQVA3M2ZkdUx4NnBYdGxJUk5lQUREYnZDd1k0RVVSMDZjMTVBbjZ3eGI2Yy1qZU9rLUd6LTlLN01SUGktUklCalcwWHhMZjZIcm9yZXQ4UGl2OXVRanMtR0d3VU5DUkI0ZGtSOUUyc21BMHZFSlJPbFZpaU11bTBIWUgzanhpVWFFeVhGSzJhUmdnU2RLdkdSLUFmSUdkQ1ZNT3VIVE5mYkdBSUNRbTNoNlBUUi1Zd1JwVkpyM3VjM3pSTnRVQkRxMkNSdWNfM0w0OFdHWk9rVUJGcWFhTFVYZUxvZUsybW1rdlRzeTN5dDlfUVJ1T010Nkw2VmZPT3YxaGJVZ0tUTWRDYlBjUGlQSnNsN2lSQkI1OFltMDFkRWZpLUpWZU9EcGdTejdManZNSmd3?oc=5",
-        "title": "বন অধিদপ্তরে ৩৪৫ জনের বিশাল নিয়োগ, এসএসসি পাসেও আবেদনের সুযোগ",
-        "link": "https://news.google.com/rss/articles/CBMi1gdBVV95cUxOejVSVTFrcjNsam9pXzBZN3Q2dnY2RkZ5R05pNGRtU0hsT2R2cGM3UzZXMzE3aDBuTVFUc3RiSkVCRm5qVmNqdG0yTXlDcGNnNDhnRTUyQ0Z4N05pdHQwVkFoSUYwUUgybzRpM3hZNXIyMlEtN2RIUUxyLVVNUFZBX2hMQVZteUpyR1dtZmhzSzhxanRHMnZJbE9oNGJVTENLWGdMMGVFOXE0OVZnS0xpM1pycEhEbWZyRVF1RW5WeWRGTE9HQWVIT0RDYzQ1LTd6ZmpIZ3dFSlpKS1R2NE1ic3lGR2g1WG9ZM2xDNmhJbG1RMklZaHlDNDJ6NmNScFZaeDJpQzJhS1BOQlEzZklLWHY5YksydGZhSkMxcjZLaU03RW9abldMc3NjbUlEY3lZd2F6NHNRMXZZamFHVUJfakYwX1lhQk5CaGNLS3A0QjBpcmptdng4X1BlQ05zanNPeDNUUDJmbG85SE1uLVVxM3JnRDdxSUdLc0k2WnNXU1dvSUN2Skg2TFQzQlZzbndOUG82c2dZNWV4N21mSWVBUGJrM0t6dlpzNEJ2QzhIcVh4bngxY1hHRUk0R0VGQzJGd2VZLUJ3dVctenIzN2JudWcyQTN4bGxyUTJUbmZadlRkQ3g5WnRVWl91WGJwcm4yNUZYdmdpNTlWel9yUWh5Qnc0M3p3Tm5qMVlRRDBFMzJSenBsOG9aN1V2aXFYQlJ6Zmg1LWFnOWE3d1hYTkx1a1JOeHIxWk9saDlKbFA5Nzl3WG12UXBab0czLU1RTXZIM0dCcG1zTlVCZ1puZDJ3bFJnb2lvWGpNNWN2RVdMa19sWktSb094dWlsRUJTcXdMbl83cDdJNlEtd0o4S1czaDFJempKeHdmZVNlU2lTVE45bmdDZy1VSkpnQVA3M2ZkdUx4NnBYdGxJUk5lQUREYnZDd1k0RVVSMDZjMTVBbjZ3eGI2Yy1qZU9rLUd6LTlLN01SUGktUklCalcwWHhMZjZIcm9yZXQ4UGl2OXVRanMtR0d3VU5DUkI0ZGtSOUUyc21BMHZFSlJPbFZpaU11bTBIWUgzanhpVWFFeVhGSzJhUmdnU2RLdkdSLUFmSUdkQ1ZNT3VIVE5mYkdBSUNRbTNoNlBUUi1Zd1JwVkpyM3VjM3pSTnRVQkRxMkNSdWNfM0w0OFdHWk9rVUJGcWFhTFVYZUxvZUsybW1rdlRzeTN5dDlfUVJ1T010Nkw2VmZPT3YxaGJVZ0tUTWRDYlBjUGlQSnNsN2lSQkI1OFltMDFkRWZpLUpWZU9EcGdTejdManZNSmd3?oc=5",
-        "source": "News24 / Channel 24",
-        "publisherUrl": "",
-        "publishedAt": "Thu, 24 Dec 2026 13:53:00 GMT",
-        "summary": "বন অধিদপ্তরে ৩৪৫ জনের বিশাল নিয়োগ, এসএসসি পাসেও আবেদনের সুযোগ &nbsp;&nbsp; Channel 24",
-        "image": "https://backoffice.channel24bd.tv/media/imgAll/2026December/PLATE/forest-job-1798120411.jpg",
-        "articleUrl": "https://www.channel24bd.tv/jobs/article/366946/%E0%A6%AC%E0%A6%A8-%E0%A6%85%E0%A6%A7%E0%A6%BF%E0%A6%A6%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%87-%E0%A7%A9%E0%A7%AA%E0%A7%AB-%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A6%BE%E0%A6%B2-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%8B%E0%A6%97-%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%B8%E0%A6%B8%E0%A6%BF-%E0%A6%AA%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%93-%E0%A6%86%E0%A6%AC%E0%A7%87%E0%A6%A6%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%81%E0%A6%AF%E0%A7%8B%E0%A6%97?fbclid=IwY2xjawWaKEpleHRuA2FlbQIxMABwZG9mBWJyaWQRMVZ6eTNCbEJIZnNKMDMxQkJzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfNuXAiDTbawxtUF7ksOpFTcw3L5BMXOz0g24TRh9vhfCzlQzW16bbIa-jff0_aem_DPMqDmuJAWdQMOKe0PesWw",
-        "imageAttemptedAt": "",
-        "imageFallback": "news-fallbacks/newsroom.svg"
-      },
-      {
-        "id": "https://news.google.com/rss/articles/CBMinwVBVV95cUxQSlQ4QV9OUWFKb0J1Ui1YcWFpZ1VtNkVPb2J3V3NpOFBINGh1VHBxOTgwbTNaemRpdnFtWEtWNU9oXzYtM200QU1Cd0xzM3EyTS1wYUFNV3FXbWxQVVEwLXNhLTJkOTlIYVBSOTJqVnJXYVh3eVEzRm9LY2k0bGJEUzZKWk1TZXBhY2ZZTEp4c201OThGOElud290SzBSYXBETHplNGZ0Z2xhQVVVVkM2TWlYcjZid2xVVEtYajlBRGlJZmhfOFo1Qk01cnpvMlJWbDZSX1FYc0I0SkJ6aDV6dXBTcHpaX09fYUJCNm1xOGMyU3RCY0NLajduNV94T19PTlJORkNnd3BWT2tub2RoT193dnhReGYwOE9wMTVHSkhnY0NQVG8yR2gzZUlCVUx0cExWU19YZ25MVWxXZ3hBSjYxbUh3M2I0UnpGSUthZFhqTFRKUmp5SERDWDJYODhtM1N2NGltSkNEOVhUZTJCeVV5MGRydngtcDlOU3pwSklRQmR6WThZRXV0OTlFS29vSmNuVUJWUXpfWGs5MXlmMGhMcGhmUTJxNlJjVUt6S2ZfWTNuRlN5WjZLMGFiSnFNTWhaV1Z6aVVlVzVLZEtPMkwtdC03MVY2Q2x4TEJSczM3Y1dsQmVzQW5NTEwwMzJFVUZGaG5Dc2gxWmpIUGp0VzRVRjhHTzQ3cnptRWQyQ1BkTWdKNmNaMkZrcnlaNmRDcmU5TlJHWVVpdlQzYlRuTjh1UFBhRkVCUTlSQ3BlSTFqN1ZDeF9PUjUtU19mMmtzZU5PN2hZeW8tcWl4WlNCQkxFQ1hwLXlLN0pjalJMeVFpRGlaWmJuMGJ1NktTVUVZOHRRLW9lbHkxODhWU2l4Mmd0UU02TVJ4RlRzQWJLRQ?oc=5",
-        "title": "উখিয়ার রোহিঙ্গা ক্যাম্পে ভয়াবহ আগুন, নিয়ন্ত্রণে ৭ ইউনিট",
-        "link": "https://news.google.com/rss/articles/CBMinwVBVV95cUxQSlQ4QV9OUWFKb0J1Ui1YcWFpZ1VtNkVPb2J3V3NpOFBINGh1VHBxOTgwbTNaemRpdnFtWEtWNU9oXzYtM200QU1Cd0xzM3EyTS1wYUFNV3FXbWxQVVEwLXNhLTJkOTlIYVBSOTJqVnJXYVh3eVEzRm9LY2k0bGJEUzZKWk1TZXBhY2ZZTEp4c201OThGOElud290SzBSYXBETHplNGZ0Z2xhQVVVVkM2TWlYcjZid2xVVEtYajlBRGlJZmhfOFo1Qk01cnpvMlJWbDZSX1FYc0I0SkJ6aDV6dXBTcHpaX09fYUJCNm1xOGMyU3RCY0NLajduNV94T19PTlJORkNnd3BWT2tub2RoT193dnhReGYwOE9wMTVHSkhnY0NQVG8yR2gzZUlCVUx0cExWU19YZ25MVWxXZ3hBSjYxbUh3M2I0UnpGSUthZFhqTFRKUmp5SERDWDJYODhtM1N2NGltSkNEOVhUZTJCeVV5MGRydngtcDlOU3pwSklRQmR6WThZRXV0OTlFS29vSmNuVUJWUXpfWGs5MXlmMGhMcGhmUTJxNlJjVUt6S2ZfWTNuRlN5WjZLMGFiSnFNTWhaV1Z6aVVlVzVLZEtPMkwtdC03MVY2Q2x4TEJSczM3Y1dsQmVzQW5NTEwwMzJFVUZGaG5Dc2gxWmpIUGp0VzRVRjhHTzQ3cnptRWQyQ1BkTWdKNmNaMkZrcnlaNmRDcmU5TlJHWVVpdlQzYlRuTjh1UFBhRkVCUTlSQ3BlSTFqN1ZDeF9PUjUtU19mMmtzZU5PN2hZeW8tcWl4WlNCQkxFQ1hwLXlLN0pjalJMeVFpRGlaWmJuMGJ1NktTVUVZOHRRLW9lbHkxODhWU2l4Mmd0UU02TVJ4RlRzQWJLRQ?oc=5",
-        "source": "News24 / Channel 24",
-        "publisherUrl": "",
-        "publishedAt": "Thu, 24 Dec 2026 05:58:00 GMT",
-        "summary": "উখিয়ার রোহিঙ্গা ক্যাম্পে ভয়াবহ আগুন, নিয়ন্ত্রণে ৭ ইউনিট &nbsp;&nbsp; Channel 24",
-        "image": "https://backoffice.channel24bd.tv/media/imgAll/2026December/PLATE/rohingoa-kzampe-vzabh-ognikand-1798091910.png",
-        "articleUrl": "https://www.channel24bd.tv/countries/article/366842/%E0%A6%89%E0%A6%96%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%B0-%E0%A6%B0%E0%A7%8B%E0%A6%B9%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%87-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A7%AD-%E0%A6%87%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A6%9F",
-        "imageAttemptedAt": "",
-        "imageFallback": "news-fallbacks/newsroom.svg"
-      },
-      {
-        "id": "https://news.google.com/rss/articles/CBMilgRBVV95cUxOcGk3ekJNRWhETGxJSkFNRmxOcDRJVmZlVTVqSXNMdlA5MEE3U2xzblBya2Q2R2l0U1oxRF9RNXVDQXlsZDZYNzZFczNKaWJNOHB2dTEtN1BlMThValBWY0ZmTXJsRnBaS1FlaFVJMEh0MWR3UmQzaTJjS0sxSVVkTGRzNVBjSmxYc01MVzB5alhOc0lBWWpxOWQtQ2tSanA3T21sYlo2OTZTR2tSYm1vX1dXTjJ3MUhENDc1eVlrVEw2a3NEaVdmMUdsU2VYaU5lRElmdEdJelhFejl5YlpjcGpURm5kWEk5NXIyWUNRQW5sM3c3TGtsLUdSSXp6QjNXemt1eGZFMVlvOVNkbGdwcjNOSWNaVkNub3RjbmpKTDBzN2dleDdjX3BmeGQtdjRFU05ndHZqX0RnUGpmWG5lQTBYSlZDdG05TU1PMmcwSVBIYXpmNDdmTF9MV0hyNlo2c3BmaDlHVEdMYXQ1ci1qOHVaZTdpTnVfcWxXMXM0eGstaWZqNlc4cm54RUNrY29HeVdYTTFJanZCR1haMG1kc3l4QlZuZnFhLV8zTUZOUkNSVXBjMGtqc3lZTFN4aGREbHdYYVg2SmxxWkZoUF9xZ3FRVWgtU0MxbmV0bzZ1YzZpWmQtSWlmVUR6U3QtR3hFYUtQcUpTamdIOGNLekM1ZDNsMjRGeDdiQlVHdXFkNG5zbDFUQVE?oc=5",
-        "title": "এশিয়া সফরে আসছে আর্জেন্টিনা, খেলবে যে দেশে",
-        "link": "https://news.google.com/rss/articles/CBMilgRBVV95cUxOcGk3ekJNRWhETGxJSkFNRmxOcDRJVmZlVTVqSXNMdlA5MEE3U2xzblBya2Q2R2l0U1oxRF9RNXVDQXlsZDZYNzZFczNKaWJNOHB2dTEtN1BlMThValBWY0ZmTXJsRnBaS1FlaFVJMEh0MWR3UmQzaTJjS0sxSVVkTGRzNVBjSmxYc01MVzB5alhOc0lBWWpxOWQtQ2tSanA3T21sYlo2OTZTR2tSYm1vX1dXTjJ3MUhENDc1eVlrVEw2a3NEaVdmMUdsU2VYaU5lRElmdEdJelhFejl5YlpjcGpURm5kWEk5NXIyWUNRQW5sM3c3TGtsLUdSSXp6QjNXemt1eGZFMVlvOVNkbGdwcjNOSWNaVkNub3RjbmpKTDBzN2dleDdjX3BmeGQtdjRFU05ndHZqX0RnUGpmWG5lQTBYSlZDdG05TU1PMmcwSVBIYXpmNDdmTF9MV0hyNlo2c3BmaDlHVEdMYXQ1ci1qOHVaZTdpTnVfcWxXMXM0eGstaWZqNlc4cm54RUNrY29HeVdYTTFJanZCR1haMG1kc3l4QlZuZnFhLV8zTUZOUkNSVXBjMGtqc3lZTFN4aGREbHdYYVg2SmxxWkZoUF9xZ3FRVWgtU0MxbmV0bzZ1YzZpWmQtSWlmVUR6U3QtR3hFYUtQcUpTamdIOGNLekM1ZDNsMjRGeDdiQlVHdXFkNG5zbDFUQVE?oc=5",
-        "source": "News24 / Channel 24",
-        "publisherUrl": "",
-        "publishedAt": "Wed, 23 Dec 2026 08:08:00 GMT",
-        "summary": "এশিয়া সফরে আসছে আর্জেন্টিনা, খেলবে যে দেশে &nbsp;&nbsp; Channel 24",
-        "image": "https://backoffice.channel24bd.tv/media/imgAll/2026December/PLATE/untitled-1798013322.jpg",
-        "articleUrl": "https://www.channel24bd.tv/sports/article/366693/%E0%A6%8F%E0%A6%B6%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE-%E0%A6%B8%E0%A6%AB%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A6%9B%E0%A7%87-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%A8%E0%A6%BE-%E0%A6%96%E0%A7%87%E0%A6%B2%E0%A6%AC%E0%A7%87-%E0%A6%AF%E0%A7%87-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87",
-        "imageAttemptedAt": "",
-        "imageFallback": "news-fallbacks/newsroom.svg"
-      },
-      {
-        "id": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmbDRkYm5qZFM1WUdLdWlySFZYQ2tYclNsa0JYT3kwc28zMjZRZW8wVFlXc1dmWFRKUTQ5ZHRjU2s4WmxUTUlkelpuVVI?oc=5",
-        "title": "সারাদেশ - Channel 24",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmbDRkYm5qZFM1WUdLdWlySFZYQ2tYclNsa0JYT3kwc28zMjZRZW8wVFlXc1dmWFRKUTQ5ZHRjU2s4WmxUTUlkelpuVVI?oc=5",
-        "source": "News24 / Channel 24",
-        "publisherUrl": "",
-        "publishedAt": "Fri, 07 Jan 2022 16:31:33 GMT",
-        "summary": "সারাদেশ &nbsp;&nbsp; Channel 24",
-        "image": "news-fallbacks/newsroom.svg",
-        "articleUrl": "https://www.channel24bd.tv/countries",
-        "imageAttemptedAt": "2026-12-24T16:44:52.087Z",
-        "imageFallback": "news-fallbacks/newsroom.svg"
-      },
-      {
-        "id": "https://news.google.com/rss/articles/CBMizgRBVV95cUxNSnhBN3FUOEgtTlJBT0VkQjV4eWhrOVJKNTY5ZTNwdVNQd3RYTVdLcU8zVnZGdEVYZkoxdnh6WmpjZUJyX2hZWG1kY1lCTVNSQXM3TDZtcXEtSGtKSjVpaDJOT2hQVHBGUUJoa2ZRQUtFWm8wdHhvWEJYd2JNbF8ydUYxOExFeWxwVGs3bC1FaWdCWVlfd0xnSUtHRS1FZjM3c2Nud20wQjJVYjRpbmVaUlJCZXVMN3VLUFJXWGlocGxmS3Q2b1NuaEJJZDJIazZZLUlXWXdMUG90OGpJVmw5R1EwYkllb0ZlRGhNMC05bVVvTDlKSnFpMHBLWGhCSndhRmM5amJYZUVZYzNrNl8zNFdzaHNMaWdNelhYTVZ6RGxUYzkzN19BaE50akZUOWFCbnRGNDRscGU3WXl2SEdwR05BR3N6bGVLSHhPMHEwRElpOXFwTzFQSkxBbkhfdTRDeWcyQzloX0NBOWJzWDJnWVJDRmZZX0p4cWk1cVZwVWZxQnpwelQ0WlNiTHNUblNTWFpkcVE1Y0swZm1DSk00TFNnV2wzcndPVXRJWUFScHdlOVU1bnhfOVpBLUxxNDJtazlNY2ZpXzZ2VV9KdHlqelRKblBvTUpidFB6VmlmTmpKQ05CZk85OUdsM2l2ZUJ6LTg3VUZHaDFJeXh1V2NqS0Nxa0FSN1lKVjZSanFXbW5XcFEtMkFiNW1uTEc2TGttbnJ0VEoyMHpYWXFvbmJpdWZGbnZxc2JoRko0Mk5MZXU0TjNGbVROZlo5ZkxaZw?oc=5",
-        "title": "শাহজালাল বিমানবন্দরে নিরাপত্তায় সোয়াট মোতায়েন",
-        "link": "https://news.google.com/rss/articles/CBMizgRBVV95cUxNSnhBN3FUOEgtTlJBT0VkQjV4eWhrOVJKNTY5ZTNwdVNQd3RYTVdLcU8zVnZGdEVYZkoxdnh6WmpjZUJyX2hZWG1kY1lCTVNSQXM3TDZtcXEtSGtKSjVpaDJOT2hQVHBGUUJoa2ZRQUtFWm8wdHhvWEJYd2JNbF8ydUYxOExFeWxwVGs3bC1FaWdCWVlfd0xnSUtHRS1FZjM3c2Nud20wQjJVYjRpbmVaUlJCZXVMN3VLUFJXWGlocGxmS3Q2b1NuaEJJZDJIazZZLUlXWXdMUG90OGpJVmw5R1EwYkllb0ZlRGhNMC05bVVvTDlKSnFpMHBLWGhCSndhRmM5amJYZUVZYzNrNl8zNFdzaHNMaWdNelhYTVZ6RGxUYzkzN19BaE50akZUOWFCbnRGNDRscGU3WXl2SEdwR05BR3N6bGVLSHhPMHEwRElpOXFwTzFQSkxBbkhfdTRDeWcyQzloX0NBOWJzWDJnWVJDRmZZX0p4cWk1cVZwVWZxQnpwelQ0WlNiTHNUblNTWFpkcVE1Y0swZm1DSk00TFNnV2wzcndPVXRJWUFScHdlOVU1bnhfOVpBLUxxNDJtazlNY2ZpXzZ2VV9KdHlqelRKblBvTUpidFB6VmlmTmpKQ05CZk85OUdsM2l2ZUJ6LTg3VUZHaDFJeXh1V2NqS0Nxa0FSN1lKVjZSanFXbW5XcFEtMkFiNW1uTEc2TGttbnJ0VEoyMHpYWXFvbmJpdWZGbnZxc2JoRko0Mk5MZXU0TjNGbVROZlo5ZkxaZw?oc=5",
-        "source": "News24 / Channel 24",
-        "publisherUrl": "",
-        "publishedAt": "Fri, 25 Dec 2026 11:04:00 GMT",
-        "summary": "শাহজালাল বিমানবন্দরে নিরাপত্তায় সোয়াট মোতায়েন &nbsp;&nbsp; Channel 24",
-        "image": "https://backoffice.channel24bd.tv/media/imgAll/2026December/PLATE/shahjalal-airport-1798196656.jpg",
-        "articleUrl": "https://www.channel24bd.tv/crime/article/367076/%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A6%9C%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A6%9F-%E0%A6%AE%E0%A7%8B%E0%A6%A4%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%A8",
-        "imageAttemptedAt": "",
-        "imageFallback": "news-fallbacks/newsroom.svg"
-      },
-      {
-        "id": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxOT0VjRXpuQVYwQzVjM2Zhb09RbzB3WWc3TjUzcnZ5NGRFM0oyRDZVS0pycU5xTGtyaUF4MUItbXNTdzJkU1d2T3BJUWhLMlotVDdOdXJnc1p5bGpXTTZpdXVkSXVIcXNqVlpJUTZ6bWhlMzBabEhaSVZqMTd5bEh6b196UXFhRjU5QVNJbUF1RmxnaFZRcm5NLU1rQjlSNGZXNXBKSnpYbUw5eHNBRkk1UGtFV005SGc1NzYxTnpCM3E4T1F3QTlJa3JFWm9lMVNOS25KVGkzRnNtckhYS19XYU5VR0FvdFNaZTlLWUVLRzZRZEM2RGtYejh6UjRmLXhWNWwzZWpURWJjUkpqbTVoSDVvaHhuUnFlTjFCcy1HVXlCaXR2aU45NHpSVmpUeDY1bzd4VkRGVzFkOG04WU9tMS1qRnY5d19hMkF6NWpWN0VHQmhiS05aUVpzbEFjTzVrN0l6Q0dLSTR4TVU3NW9SMVJkZS13bEUtd3FtY292SlRIc1ZiLVV1azlhdXJhMmhoUGZNTU16ZzF1U05Kb3RrU3o0Z3ZNb2hnUVRtQUJpUjQ5VWxhbHZOdnFFZTlVRGpTa0l2VkhqZVRDWlFBSXBiLVh4MXNXcUhMVmY5ZGJGQV8tYjh1NzhxNkw3amhjUGRieWZJ?oc=5",
-        "title": "ফেরার ঘোষণার এক্সিট খুঁজছেন শেখ হাসিনা",
-        "link": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxOT0VjRXpuQVYwQzVjM2Zhb09RbzB3WWc3TjUzcnZ5NGRFM0oyRDZVS0pycU5xTGtyaUF4MUItbXNTdzJkU1d2T3BJUWhLMlotVDdOdXJnc1p5bGpXTTZpdXVkSXVIcXNqVlpJUTZ6bWhlMzBabEhaSVZqMTd5bEh6b196UXFhRjU5QVNJbUF1RmxnaFZRcm5NLU1rQjlSNGZXNXBKSnpYbUw5eHNBRkk1UGtFV005SGc1NzYxTnpCM3E4T1F3QTlJa3JFWm9lMVNOS25KVGkzRnNtckhYS19XYU5VR0FvdFNaZTlLWUVLRzZRZEM2RGtYejh6UjRmLXhWNWwzZWpURWJjUkpqbTVoSDVvaHhuUnFlTjFCcy1HVXlCaXR2aU45NHpSVmpUeDY1bzd4VkRGVzFkOG04WU9tMS1qRnY5d19hMkF6NWpWN0VHQmhiS05aUVpzbEFjTzVrN0l6Q0dLSTR4TVU3NW9SMVJkZS13bEUtd3FtY292SlRIc1ZiLVV1azlhdXJhMmhoUGZNTU16ZzF1U05Kb3RrU3o0Z3ZNb2hnUVRtQUJpUjQ5VWxhbHZOdnFFZTlVRGpTa0l2VkhqZVRDWlFBSXBiLVh4MXNXcUhMVmY5ZGJGQV8tYjh1NzhxNkw3amhjUGRieWZJ?oc=5",
-        "source": "News24 / Channel 24",
-        "publisherUrl": "",
-        "publishedAt": "Fri, 25 Dec 2026 03:55:00 GMT",
-        "summary": "ফেরার ঘোষণার এক্সিট খুঁজছেন শেখ হাসিনা &nbsp;&nbsp; Channel 24",
-        "image": "https://backoffice.channel24bd.tv/media/imgAll/2026December/PLATE/030-1798170946.jpg",
-        "articleUrl": "https://www.channel24bd.tv/national/article/367015/%E0%A6%AB%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%B0-%E0%A6%98%E0%A7%8B%E0%A6%B7%E0%A6%A3%E0%A6%BE%E0%A6%B0-%E0%A6%8F%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%BF%E0%A6%9F-%E0%A6%96%E0%A7%81%E0%A6%81%E0%A6%9C%E0%A6%9B%E0%A7%87%E0%A6%A8-%E0%A6%B6%E0%A7%87%E0%A6%96-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%BE",
-        "imageAttemptedAt": "",
-        "imageFallback": "news-fallbacks/newsroom.svg"
-      }
-    ],
     "ntv": [
       {
         "id": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE1ZZjhSQjVOTUIxTFBMV3dpRkVpMW5sQUFaUkM1OVlNY3RwM2tELS1CTEQtVGUtNDIxZ2c?oc=5",
@@ -453,15 +321,28 @@
         "imageFallback": "news-fallbacks/newsroom.svg"
       },
       {
-        "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZZ1Z2aGpUeFA1UkxXdnc0QllwNTNYU1RsQnRpNGxTdURYZmhWWXE0cmRrWUF2Vm5xanJuX2tkZGNteldWUElUSEdzM1hta2xuMVhxdjJhbUt5RmQ3WE5wam4xbWJzQQ?oc=5",
+        "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXZFF6YU5lTGpyazZYQmhzTnJwajhjdGNzSlRYekRFMmd3aE5WczZpeUlFTm92ZHY4R1VXM2hOWlZfOGQ4T1FOVzd0WmEzbExtUHl0TDZTeGsxdUhiR0g4N3ZMbVlFZw?oc=5",
         "title": "খালেদা জিয়ার স্মরণে এনটিভি অনলাইনের ৭ দিনের বিশেষ আয়োজন",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZZ1Z2aGpUeFA1UkxXdnc0QllwNTNYU1RsQnRpNGxTdURYZmhWWXE0cmRrWUF2Vm5xanJuX2tkZGNteldWUElUSEdzM1hta2xuMVhxdjJhbUt5RmQ3WE5wam4xbWJzQQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXZFF6YU5lTGpyazZYQmhzTnJwajhjdGNzSlRYekRFMmd3aE5WczZpeUlFTm92ZHY4R1VXM2hOWlZfOGQ4T1FOVzd0WmEzbExtUHl0TDZTeGsxdUhiR0g4N3ZMbVlFZw?oc=5",
         "source": "NTV",
         "publisherUrl": "",
-        "publishedAt": "Tue, 22 Dec 2026 12:10:54 GMT",
+        "publishedAt": "Tue, 22 Dec 2026 11:07:51 GMT",
         "summary": "খালেদা জিয়ার স্মরণে এনটিভি অনলাইনের ৭ দিনের বিশেষ আয়োজন &nbsp;&nbsp; Ntvbd",
         "image": "https://ncdn.ntvbd.com/sites/default/files/styles/social_gpi_ntv_game_fb_share_17nov2024/public/images/2026/12/21/khaleda_zia.jpg",
-        "articleUrl": "https://web221.ntvbd.com/bangladesh/news-1855829?page=5",
+        "articleUrl": "https://web221.ntvbd.com/bangladesh/news-1855829?page=4",
+        "imageAttemptedAt": "",
+        "imageFallback": "news-fallbacks/newsroom.svg"
+      },
+      {
+        "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxVGpkbUgwX1FxMGRYNEpRdjllaUNTY3Z6QmF2SXJ6c09DU1dNUHJnSDNTVmhmUk5jZHJMMWVfLUZLMFlEV0Z4YWxOanp2NDhlcmVUOW9LRkw?oc=5",
+        "title": "খালেদা জিয়ার স্মরণে এনটিভি অনলাইনের ৭ দিনের বিশেষ আয়োজন",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxVGpkbUgwX1FxMGRYNEpRdjllaUNTY3Z6QmF2SXJ6c09DU1dNUHJnSDNTVmhmUk5jZHJMMWVfLUZLMFlEV0Z4YWxOanp2NDhlcmVUOW9LRkw?oc=5",
+        "source": "NTV",
+        "publisherUrl": "",
+        "publishedAt": "Mon, 21 Dec 2026 11:42:46 GMT",
+        "summary": "খালেদা জিয়ার স্মরণে এনটিভি অনলাইনের ৭ দিনের বিশেষ আয়োজন &nbsp;&nbsp; Ntvbd",
+        "image": "https://ncdn.ntvbd.com/sites/default/files/styles/social_gpi_ntv_game_fb_share_17nov2024/public/images/2026/12/21/khaleda_zia.jpg",
+        "articleUrl": "https://www.ntvbd.com/bangladesh/news-1855829",
         "imageAttemptedAt": "",
         "imageFallback": "news-fallbacks/newsroom.svg"
       },
@@ -516,155 +397,142 @@
         "articleUrl": "https://www.ntvbd.com/bangladesh/news-1857777",
         "imageAttemptedAt": "",
         "imageFallback": "news-fallbacks/newsroom.svg"
+      }
+    ],
+    "channel24": [
+      {
+        "id": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE0wWEM3a1U1eDNPel9HS3pfMnROMDRaSWtNTnczNEJnZUotVVppSm9ub1BLTS1OejJPNXA0aFVXMHc?oc=5",
+        "title": "Channel 24 | News Video, Latest Bangla News & Live TV",
+        "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE0wWEM3a1U1eDNPel9HS3pfMnROMDRaSWtNTnczNEJnZUotVVppSm9ub1BLTS1OejJPNXA0aFVXMHc?oc=5",
+        "source": "News24 / Channel 24",
+        "publisherUrl": "",
+        "publishedAt": "Wed, 29 Aug 2018 09:33:29 GMT",
+        "summary": "Channel 24 | News Video, Latest Bangla News & Live TV &nbsp;&nbsp; Channel 24",
+        "image": "news-fallbacks/newsroom.svg",
+        "articleUrl": "",
+        "imageAttemptedAt": "2026-12-24T21:39:14.531Z",
+        "imageFallback": "news-fallbacks/newsroom.svg"
       },
       {
-        "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xaGlBR0x3WFJ0WG54V1ZPWmUxMzlVR2ZxeGF1dE4xRGxhaDM4RjNtVXlXVWxDRmVKWlUxazVQUmdHVkVEMTJJWTVqMXBLVnQ4MUpaSXp6cUtSX3NoMW5keWVEQmJhTGRQbmh6Y2FodHptN3dMcXc?oc=5",
-        "title": "নাটক : বৃত্ত - Ntvbd",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xaGlBR0x3WFJ0WG54V1ZPWmUxMzlVR2ZxeGF1dE4xRGxhaDM4RjNtVXlXVWxDRmVKWlUxazVQUmdHVkVEMTJJWTVqMXBLVnQ4MUpaSXp6cUtSX3NoMW5keWVEQmJhTGRQbmh6Y2FodHptN3dMcXc?oc=5",
-        "source": "NTV",
+        "id": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE56VUNjMm51eHJYWElWSkVUcU1oUTJYZnFLYUdtNUdzSnMzeC13bmt6TjF6NUxtcjI2c0xzOWRNS3QyMkNvelE?oc=5",
+        "title": "News Video, Latest Bangla News & Live TV",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE56VUNjMm51eHJYWElWSkVUcU1oUTJYZnFLYUdtNUdzSnMzeC13bmt6TjF6NUxtcjI2c0xzOWRNS3QyMkNvelE?oc=5",
+        "source": "News24 / Channel 24",
         "publisherUrl": "",
-        "publishedAt": "Fri, 25 Dec 2026 09:05:51 GMT",
-        "summary": "নাটক : বৃত্ত &nbsp;&nbsp; Ntvbd",
+        "publishedAt": "Mon, 01 Jul 2019 07:04:28 GMT",
+        "summary": "News Video, Latest Bangla News & Live TV &nbsp;&nbsp; Channel 24",
         "image": "news-fallbacks/newsroom.svg",
-        "articleUrl": "https://www.ntvbd.com/video/drama/single-episode-drama/natok-britto",
-        "imageAttemptedAt": "2026-12-25T16:00:06.611Z",
+        "articleUrl": "https://www.channel24bd.tv/live",
+        "imageAttemptedAt": "2026-12-25T21:15:36.348Z",
+        "imageFallback": "news-fallbacks/newsroom.svg"
+      },
+      {
+        "id": "https://news.google.com/rss/articles/CBMi7wRBVV95cUxOWGNpZjJLOHNGT0Q5ZnUzWm85UV8zR0ttM0FMbV9GQnZiR3dMZmZiYWtndFBYYVhpVWVJdV9sUUQwMjBJa3d6THpSUlZybWJPVFdsQkZTeHppX0YzZGtRSVdtUHBlV2t3Qm1DRFR2dEZ5a0RKNXhLb0RLQkd0SzdwRWlFRTllQVBtcVVNa0NWODlRMnFvbmJHUEdfZ3ZQWWI3V09fTXM3NUJoUG9abzNLeWw4cF9zQTVXVDFwTmhOa3FsMXdjUDg0a1pjR3FaQWpUSnJGX2ZhV29HNzlLaFB1STlXMTlxTUlDbVZZZnZzaGpmQmZQUDQ3aHFQRGFSczh0WVN1SjJtc2VTRE9VQ0hQM00xb3VNTjBsMmpWV1pta3Z4SXpibE5xWEt4cUdGRzJIanhCLTRwVThvZ251QmxNSmtLZjJTS0g2Sk53V3l5SFFPcEpwLU5WMlFfY3k5c0c0NDJmRXd6RXVmRURKZENvcDQ0d21OWTVwQnBORjFEUGhBTERjZ0pNRlZfdDRBeFAyS3p3M0dzeHdnOGNzd3g5UUg4aDhuc0t5VWd3V3YtZncySnJMX09MQmRCc0YwaVJVYmdmclRKaUhERDM2RnAxczBQeHR4Q055eV9wVUpqb2hTVDVMWk9kYXFPNk1FcHlsbjBFczBiWW1yRXJ5WEdtN2FWc2tQWEJQZEs5LUhyN1JHSmZQVVhCLUUwZW5QbGlhU1MxMzMzVE9weHVfX2xBUEIxSTFJZWQ2aHJNX0o3dWQ2bjBjc29MT3RacUFMS2VvTncyMUFqeWtRQkN3eGIxdFBYbl9ZNUliY3NtSnhqVQ?oc=5",
+        "title": "ভারত থেকে ট্রাভেল পারমিটে দেশে ফিরলেন ১২ বাংলাদেশি",
+        "link": "https://news.google.com/rss/articles/CBMi7wRBVV95cUxOWGNpZjJLOHNGT0Q5ZnUzWm85UV8zR0ttM0FMbV9GQnZiR3dMZmZiYWtndFBYYVhpVWVJdV9sUUQwMjBJa3d6THpSUlZybWJPVFdsQkZTeHppX0YzZGtRSVdtUHBlV2t3Qm1DRFR2dEZ5a0RKNXhLb0RLQkd0SzdwRWlFRTllQVBtcVVNa0NWODlRMnFvbmJHUEdfZ3ZQWWI3V09fTXM3NUJoUG9abzNLeWw4cF9zQTVXVDFwTmhOa3FsMXdjUDg0a1pjR3FaQWpUSnJGX2ZhV29HNzlLaFB1STlXMTlxTUlDbVZZZnZzaGpmQmZQUDQ3aHFQRGFSczh0WVN1SjJtc2VTRE9VQ0hQM00xb3VNTjBsMmpWV1pta3Z4SXpibE5xWEt4cUdGRzJIanhCLTRwVThvZ251QmxNSmtLZjJTS0g2Sk53V3l5SFFPcEpwLU5WMlFfY3k5c0c0NDJmRXd6RXVmRURKZENvcDQ0d21OWTVwQnBORjFEUGhBTERjZ0pNRlZfdDRBeFAyS3p3M0dzeHdnOGNzd3g5UUg4aDhuc0t5VWd3V3YtZncySnJMX09MQmRCc0YwaVJVYmdmclRKaUhERDM2RnAxczBQeHR4Q055eV9wVUpqb2hTVDVMWk9kYXFPNk1FcHlsbjBFczBiWW1yRXJ5WEdtN2FWc2tQWEJQZEs5LUhyN1JHSmZQVVhCLUUwZW5QbGlhU1MxMzMzVE9weHVfX2xBUEIxSTFJZWQ2aHJNX0o3dWQ2bjBjc29MT3RacUFMS2VvTncyMUFqeWtRQkN3eGIxdFBYbl9ZNUliY3NtSnhqVQ?oc=5",
+        "source": "News24 / Channel 24",
+        "publisherUrl": "",
+        "publishedAt": "Thu, 24 Dec 2026 17:05:00 GMT",
+        "summary": "ভারত থেকে ট্রাভেল পারমিটে দেশে ফিরলেন ১২ বাংলাদেশি &nbsp;&nbsp; Channel 24",
+        "image": "https://backoffice.channel24bd.tv/media/imgAll/2026December/PLATE/055545445-1798131917.jpg",
+        "articleUrl": "https://www.channel24bd.tv/countries/article/366986/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AD%E0%A7%87%E0%A6%B2-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A7%87-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%AB%E0%A6%BF%E0%A6%B0%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A7%A7%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF",
+        "imageAttemptedAt": "",
+        "imageFallback": "news-fallbacks/newsroom.svg"
+      },
+      {
+        "id": "https://news.google.com/rss/articles/CBMihwVBVV95cUxQQ1JfWmVVNW40VzQyTDlVemVLeWw3TGlndk8yeklkcmhxZU85Y3FURVItUE03QTJpbTg2SnRINU0zOExsbjNYaVpmdGItbmFFYm9qc29MRE5fOHhfYnpaYjR6eUFiS2lBU0hWdW15anJ0bi1ob1hMaXNJRkJZOG5qc3lhanVnOW9uMkhLNHRZWmlneUZRdF9LdUpKdmZ0ZnFiQ1FfN0dNcGZ1S0ZKb0xwQ21sN1lVRTZGRV80YzllbE5mS1g1b2l0SjFWcndUVDBocGRzZlNKdExrUXBlNkV6YXdXeGhTejlCNmNDNGJ0X21MWFI3aDJmeklTZW9iaXgxdUVtY3l4QU1ZT3hSTElpWDZMRjdmMEczNVJLaFZaV3ZaaTgzUHlwTXpwUXZMWWkxdExLV1VWek9WeThtaFY1Z05MOTdBMHdpbklyQUQzaEx5UURReWJrT0VnQm91endVODNDVkxKelhLSUc5cWVxR0N0dXVqT0Y3WjNmcWxIU1BXTkt4MFlaT2dZR21ISmlDSC1EVzVVekEyeVRDXzRzYkd4cnlIMEJnS25GdzluSXUzQWlmNEhaV2M5em03TmJnM0I4TlhmUlJDSzdBRmhWVWVSekFMZ29TNFRXVEJHdWU0VjlON3Bvd0dJN0QxQmhTQjVkelpBZk5zdURIOHc3dXQ5a1NMRWxOcnlybGtsME95WlN5YlhNMzBPcWxHZnQ0Wm5xYlFfZlUyT3pUcF94NHZHS1NvTFdDZE5ZX0NiWHdFQm04eHluMlNBUHdtbFRxU1hGNHdVVFJjSFpRTnJicFlPem96WWNOWW1uVmdaS01ZODhXVERwMWx5eThJQkZIVXUyNXhxUQ?oc=5",
+        "title": "চার বছর ধরে বন্ধ থাকা মসজিদ চালু নিয়ে সংঘর্ষ, বিএনপি নেতা নিহত",
+        "link": "https://news.google.com/rss/articles/CBMihwVBVV95cUxQQ1JfWmVVNW40VzQyTDlVemVLeWw3TGlndk8yeklkcmhxZU85Y3FURVItUE03QTJpbTg2SnRINU0zOExsbjNYaVpmdGItbmFFYm9qc29MRE5fOHhfYnpaYjR6eUFiS2lBU0hWdW15anJ0bi1ob1hMaXNJRkJZOG5qc3lhanVnOW9uMkhLNHRZWmlneUZRdF9LdUpKdmZ0ZnFiQ1FfN0dNcGZ1S0ZKb0xwQ21sN1lVRTZGRV80YzllbE5mS1g1b2l0SjFWcndUVDBocGRzZlNKdExrUXBlNkV6YXdXeGhTejlCNmNDNGJ0X21MWFI3aDJmeklTZW9iaXgxdUVtY3l4QU1ZT3hSTElpWDZMRjdmMEczNVJLaFZaV3ZaaTgzUHlwTXpwUXZMWWkxdExLV1VWek9WeThtaFY1Z05MOTdBMHdpbklyQUQzaEx5UURReWJrT0VnQm91endVODNDVkxKelhLSUc5cWVxR0N0dXVqT0Y3WjNmcWxIU1BXTkt4MFlaT2dZR21ISmlDSC1EVzVVekEyeVRDXzRzYkd4cnlIMEJnS25GdzluSXUzQWlmNEhaV2M5em03TmJnM0I4TlhmUlJDSzdBRmhWVWVSekFMZ29TNFRXVEJHdWU0VjlON3Bvd0dJN0QxQmhTQjVkelpBZk5zdURIOHc3dXQ5a1NMRWxOcnlybGtsME95WlN5YlhNMzBPcWxHZnQ0Wm5xYlFfZlUyT3pUcF94NHZHS1NvTFdDZE5ZX0NiWHdFQm04eHluMlNBUHdtbFRxU1hGNHdVVFJjSFpRTnJicFlPem96WWNOWW1uVmdaS01ZODhXVERwMWx5eThJQkZIVXUyNXhxUQ?oc=5",
+        "source": "News24 / Channel 24",
+        "publisherUrl": "",
+        "publishedAt": "Fri, 25 Dec 2026 09:23:00 GMT",
+        "summary": "চার বছর ধরে বন্ধ থাকা মসজিদ চালু নিয়ে সংঘর্ষ, বিএনপি নেতা নিহত &nbsp;&nbsp; Channel 24",
+        "image": "https://backoffice.channel24bd.tv/media/imgAll/2026December/PLATE/lash-1798193238.jpg",
+        "articleUrl": "https://www.channel24bd.tv/countries/article/367054/%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A6%BF%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%A7%E0%A7%87-%E0%A6%A6%E0%A7%81%E2%80%99%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A7",
+        "imageAttemptedAt": "",
+        "imageFallback": "news-fallbacks/newsroom.svg"
+      },
+      {
+        "id": "https://news.google.com/rss/articles/CBMi1gdBVV95cUxOejVSVTFrcjNsam9pXzBZN3Q2dnY2RkZ5R05pNGRtU0hsT2R2cGM3UzZXMzE3aDBuTVFUc3RiSkVCRm5qVmNqdG0yTXlDcGNnNDhnRTUyQ0Z4N05pdHQwVkFoSUYwUUgybzRpM3hZNXIyMlEtN2RIUUxyLVVNUFZBX2hMQVZteUpyR1dtZmhzSzhxanRHMnZJbE9oNGJVTENLWGdMMGVFOXE0OVZnS0xpM1pycEhEbWZyRVF1RW5WeWRGTE9HQWVIT0RDYzQ1LTd6ZmpIZ3dFSlpKS1R2NE1ic3lGR2g1WG9ZM2xDNmhJbG1RMklZaHlDNDJ6NmNScFZaeDJpQzJhS1BOQlEzZklLWHY5YksydGZhSkMxcjZLaU03RW9abldMc3NjbUlEY3lZd2F6NHNRMXZZamFHVUJfakYwX1lhQk5CaGNLS3A0QjBpcmptdng4X1BlQ05zanNPeDNUUDJmbG85SE1uLVVxM3JnRDdxSUdLc0k2WnNXU1dvSUN2Skg2TFQzQlZzbndOUG82c2dZNWV4N21mSWVBUGJrM0t6dlpzNEJ2QzhIcVh4bngxY1hHRUk0R0VGQzJGd2VZLUJ3dVctenIzN2JudWcyQTN4bGxyUTJUbmZadlRkQ3g5WnRVWl91WGJwcm4yNUZYdmdpNTlWel9yUWh5Qnc0M3p3Tm5qMVlRRDBFMzJSenBsOG9aN1V2aXFYQlJ6Zmg1LWFnOWE3d1hYTkx1a1JOeHIxWk9saDlKbFA5Nzl3WG12UXBab0czLU1RTXZIM0dCcG1zTlVCZ1puZDJ3bFJnb2lvWGpNNWN2RVdMa19sWktSb094dWlsRUJTcXdMbl83cDdJNlEtd0o4S1czaDFJempKeHdmZVNlU2lTVE45bmdDZy1VSkpnQVA3M2ZkdUx4NnBYdGxJUk5lQUREYnZDd1k0RVVSMDZjMTVBbjZ3eGI2Yy1qZU9rLUd6LTlLN01SUGktUklCalcwWHhMZjZIcm9yZXQ4UGl2OXVRanMtR0d3VU5DUkI0ZGtSOUUyc21BMHZFSlJPbFZpaU11bTBIWUgzanhpVWFFeVhGSzJhUmdnU2RLdkdSLUFmSUdkQ1ZNT3VIVE5mYkdBSUNRbTNoNlBUUi1Zd1JwVkpyM3VjM3pSTnRVQkRxMkNSdWNfM0w0OFdHWk9rVUJGcWFhTFVYZUxvZUsybW1rdlRzeTN5dDlfUVJ1T010Nkw2VmZPT3YxaGJVZ0tUTWRDYlBjUGlQSnNsN2lSQkI1OFltMDFkRWZpLUpWZU9EcGdTejdManZNSmd3?oc=5",
+        "title": "বন অধিদপ্তরে ৩৪৫ জনের বিশাল নিয়োগ, এসএসসি পাসেও আবেদনের সুযোগ",
+        "link": "https://news.google.com/rss/articles/CBMi1gdBVV95cUxOejVSVTFrcjNsam9pXzBZN3Q2dnY2RkZ5R05pNGRtU0hsT2R2cGM3UzZXMzE3aDBuTVFUc3RiSkVCRm5qVmNqdG0yTXlDcGNnNDhnRTUyQ0Z4N05pdHQwVkFoSUYwUUgybzRpM3hZNXIyMlEtN2RIUUxyLVVNUFZBX2hMQVZteUpyR1dtZmhzSzhxanRHMnZJbE9oNGJVTENLWGdMMGVFOXE0OVZnS0xpM1pycEhEbWZyRVF1RW5WeWRGTE9HQWVIT0RDYzQ1LTd6ZmpIZ3dFSlpKS1R2NE1ic3lGR2g1WG9ZM2xDNmhJbG1RMklZaHlDNDJ6NmNScFZaeDJpQzJhS1BOQlEzZklLWHY5YksydGZhSkMxcjZLaU03RW9abldMc3NjbUlEY3lZd2F6NHNRMXZZamFHVUJfakYwX1lhQk5CaGNLS3A0QjBpcmptdng4X1BlQ05zanNPeDNUUDJmbG85SE1uLVVxM3JnRDdxSUdLc0k2WnNXU1dvSUN2Skg2TFQzQlZzbndOUG82c2dZNWV4N21mSWVBUGJrM0t6dlpzNEJ2QzhIcVh4bngxY1hHRUk0R0VGQzJGd2VZLUJ3dVctenIzN2JudWcyQTN4bGxyUTJUbmZadlRkQ3g5WnRVWl91WGJwcm4yNUZYdmdpNTlWel9yUWh5Qnc0M3p3Tm5qMVlRRDBFMzJSenBsOG9aN1V2aXFYQlJ6Zmg1LWFnOWE3d1hYTkx1a1JOeHIxWk9saDlKbFA5Nzl3WG12UXBab0czLU1RTXZIM0dCcG1zTlVCZ1puZDJ3bFJnb2lvWGpNNWN2RVdMa19sWktSb094dWlsRUJTcXdMbl83cDdJNlEtd0o4S1czaDFJempKeHdmZVNlU2lTVE45bmdDZy1VSkpnQVA3M2ZkdUx4NnBYdGxJUk5lQUREYnZDd1k0RVVSMDZjMTVBbjZ3eGI2Yy1qZU9rLUd6LTlLN01SUGktUklCalcwWHhMZjZIcm9yZXQ4UGl2OXVRanMtR0d3VU5DUkI0ZGtSOUUyc21BMHZFSlJPbFZpaU11bTBIWUgzanhpVWFFeVhGSzJhUmdnU2RLdkdSLUFmSUdkQ1ZNT3VIVE5mYkdBSUNRbTNoNlBUUi1Zd1JwVkpyM3VjM3pSTnRVQkRxMkNSdWNfM0w0OFdHWk9rVUJGcWFhTFVYZUxvZUsybW1rdlRzeTN5dDlfUVJ1T010Nkw2VmZPT3YxaGJVZ0tUTWRDYlBjUGlQSnNsN2lSQkI1OFltMDFkRWZpLUpWZU9EcGdTejdManZNSmd3?oc=5",
+        "source": "News24 / Channel 24",
+        "publisherUrl": "",
+        "publishedAt": "Thu, 24 Dec 2026 13:53:00 GMT",
+        "summary": "বন অধিদপ্তরে ৩৪৫ জনের বিশাল নিয়োগ, এসএসসি পাসেও আবেদনের সুযোগ &nbsp;&nbsp; Channel 24",
+        "image": "https://backoffice.channel24bd.tv/media/imgAll/2026December/PLATE/forest-job-1798120411.jpg",
+        "articleUrl": "https://www.channel24bd.tv/jobs/article/366946/%E0%A6%AC%E0%A6%A8-%E0%A6%85%E0%A6%A7%E0%A6%BF%E0%A6%A6%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%87-%E0%A7%A9%E0%A7%AA%E0%A7%AB-%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A6%BE%E0%A6%B2-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%8B%E0%A6%97-%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%B8%E0%A6%B8%E0%A6%BF-%E0%A6%AA%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%93-%E0%A6%86%E0%A6%AC%E0%A7%87%E0%A6%A6%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%81%E0%A6%AF%E0%A7%8B%E0%A6%97?fbclid=IwY2xjawWaKEpleHRuA2FlbQIxMABwZG9mBWJyaWQRMVZ6eTNCbEJIZnNKMDMxQkJzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfNuXAiDTbawxtUF7ksOpFTcw3L5BMXOz0g24TRh9vhfCzlQzW16bbIa-jff0_aem_DPMqDmuJAWdQMOKe0PesWw",
+        "imageAttemptedAt": "",
+        "imageFallback": "news-fallbacks/newsroom.svg"
+      },
+      {
+        "id": "https://news.google.com/rss/articles/CBMi7AVBVV95cUxPY1pZR25KalpXankwRUlBcTN6WVV4aERxeF95Z1g1aF8wNG5KX2djQURnQXpaUlpXWVJsaHgxRzhpQ0d3clNFUWtHbzAwd1BLdldFMllzcHlQZ0FJOE95bUhjbG5kTlpyQ0NBemM5TjZMUnVmZ2t2SXJLR1N5RnZiNTB3cV9LQWlWOVQ4dmNGZmVLMURjOF9qQ1hqMzFWMWQ0ZGNCNFBDLWpHR3NuOUphZEZVNjhTWFVpVWVZY0YxcjFQR1h3a1BTYW9zYXFaVkREaVNYTXA5ZzNvaUx2UEZNbWY3V1BPNk9jZ2kxckt3NWoxRGhJeUFuaThkN3EwUzZyTnhOM0hqLUFra25TYU1OU1pzY0ZpRlVTTk9KREJraUFJUFJHQkhjLWRvUU5HaVh2UE1haHBCdkdrQXFZVElsNlZHT2tqVTNSS3B4eXA2aGR6UjV2dzNrZzIyeGpXclRQSmNxWWo2RUdjaGlBbExNdUhOelVnalFJWFBDbkdoWkdkbTY2SGtSTVptcnBuWWppS29IYVhkUm1tUlYxdTNuWnZwTTVqdzdnNVV4M0NaVWltZ3V6clpxcEdWMi1uR05mcmplcmNhSFl4WHRYdHFScU9ydkp5d05NOEh6anFRNmx5RzB6ZTFabk1aWE43UjFaT1VSXzZKLU5BZk5CNWUzNmNUbUlQX1RiQ0o2YmlXNGhNTGJYMDNRZlpDMlFGYzNBWi1xNmdITDd3YlVjNEMteUpNQkFXNnJkV3ZmSmo3ZEFaNU1yNWZ0TmhZRTltdmhPRjVvQUlUZTVnVWVfclB3WElPdnhuMmxMRGp6TXdYckRUT0pOdnJ1a3RvSTRLaER3RkZ6bFI5c003OVlGUUdocGEzR05FZUI1TEQ0TWxQSjdHYUF5dUs2RkZHSjdvUXpVTTJtNEwwdklhWmk4LXJqVWc5dGNaS3pSbi1aQjEza25JaVBzVDgtOHNsYW1pSG1Mc00wRTN4b1daR3Jr?oc=5",
+        "title": "মুক্তিযুদ্ধের অন্যতম সংগঠক ও জেএসডি সভাপতি আ স ম আবদুর রব আর নেই",
+        "link": "https://news.google.com/rss/articles/CBMi7AVBVV95cUxPY1pZR25KalpXankwRUlBcTN6WVV4aERxeF95Z1g1aF8wNG5KX2djQURnQXpaUlpXWVJsaHgxRzhpQ0d3clNFUWtHbzAwd1BLdldFMllzcHlQZ0FJOE95bUhjbG5kTlpyQ0NBemM5TjZMUnVmZ2t2SXJLR1N5RnZiNTB3cV9LQWlWOVQ4dmNGZmVLMURjOF9qQ1hqMzFWMWQ0ZGNCNFBDLWpHR3NuOUphZEZVNjhTWFVpVWVZY0YxcjFQR1h3a1BTYW9zYXFaVkREaVNYTXA5ZzNvaUx2UEZNbWY3V1BPNk9jZ2kxckt3NWoxRGhJeUFuaThkN3EwUzZyTnhOM0hqLUFra25TYU1OU1pzY0ZpRlVTTk9KREJraUFJUFJHQkhjLWRvUU5HaVh2UE1haHBCdkdrQXFZVElsNlZHT2tqVTNSS3B4eXA2aGR6UjV2dzNrZzIyeGpXclRQSmNxWWo2RUdjaGlBbExNdUhOelVnalFJWFBDbkdoWkdkbTY2SGtSTVptcnBuWWppS29IYVhkUm1tUlYxdTNuWnZwTTVqdzdnNVV4M0NaVWltZ3V6clpxcEdWMi1uR05mcmplcmNhSFl4WHRYdHFScU9ydkp5d05NOEh6anFRNmx5RzB6ZTFabk1aWE43UjFaT1VSXzZKLU5BZk5CNWUzNmNUbUlQX1RiQ0o2YmlXNGhNTGJYMDNRZlpDMlFGYzNBWi1xNmdITDd3YlVjNEMteUpNQkFXNnJkV3ZmSmo3ZEFaNU1yNWZ0TmhZRTltdmhPRjVvQUlUZTVnVWVfclB3WElPdnhuMmxMRGp6TXdYckRUT0pOdnJ1a3RvSTRLaER3RkZ6bFI5c003OVlGUUdocGEzR05FZUI1TEQ0TWxQSjdHYUF5dUs2RkZHSjdvUXpVTTJtNEwwdklhWmk4LXJqVWc5dGNaS3pSbi1aQjEza25JaVBzVDgtOHNsYW1pSG1Mc00wRTN4b1daR3Jr?oc=5",
+        "source": "News24 / Channel 24",
+        "publisherUrl": "",
+        "publishedAt": "Thu, 24 Dec 2026 14:32:00 GMT",
+        "summary": "মুক্তিযুদ্ধের অন্যতম সংগঠক ও জেএসডি সভাপতি আ স ম আবদুর রব আর নেই &nbsp;&nbsp; Channel 24",
+        "image": "https://backoffice.channel24bd.tv/media/imgAll/2026December/PLATE/rob-1798133683.jpg",
+        "articleUrl": "https://www.channel24bd.tv/national/article/366955/%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%A8%E0%A7%8D%E0%A6%AF%E0%A6%A4%E0%A6%AE-%E0%A6%B8%E0%A6%82%E0%A6%97%E0%A6%A0%E0%A6%95-%E0%A6%93-%E0%A6%9C%E0%A7%87%E0%A6%8F%E0%A6%B8%E0%A6%A1%E0%A6%BF-%E0%A6%B8%E0%A6%AD%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A6%BF-%E0%A6%86-%E0%A6%B8-%E0%A6%AE-%E0%A6%86%E0%A6%AC%E0%A7%8D%E0%A6%A6%E0%A7%81%E0%A6%B0-%E0%A6%B0%E0%A6%AC-%E0%A6%86%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%87",
+        "imageAttemptedAt": "",
+        "imageFallback": "news-fallbacks/newsroom.svg"
+      },
+      {
+        "id": "https://news.google.com/rss/articles/CBMipAdBVV95cUxNUEJDOHkyb1JWNjYxcFFuZFh1NW1WekRLZjBfbl9GZ083eHd2Z2loQ1ZwcVlMTnZWd19UMElEVHVhR01aZnNWV2hVNnJ4RlZndFlXdmFOQTBsTGt4b1hOazVxUHgwSENRMVN5ZTlxckJNbUhod0VoMmExeUJETU13YnFDdGpZRUNVMUp2R01aRTZvR2MwSHJydldUa1lKVEJEZHp3Y04wY3hjY3o2alM2aWI5a0J1dGp2Q0dCTjFBZ1pUeGIteExiLVpvOHRJeUpzSVh1X1hTVkQ0aEV5UFh5NUJSYll6RFlwWTF2U1Z4anhTaE9VSGxaWVRmR2ppNmRuMlQtMzZkM3p5RFU2cGUxeXp2RnBhY3NWcEN1aHIxZ2FsYVplcWxIQ3NBRHBpQXF2S1c3X2tOeXd6UGpobHZRVGZoLVBrT3pycFdLbkhYNUx3UWo4S1l2U3EzdF9DaW1HNEdjeDhYQktOSzVPWm9TX29xV3B5eHUzZU1UY0VSUE1QNWlfc3RsbWJLdHpWa29QajF5a082bk53QzdtaktxbmVla1NoeXBBcTgtTllHNHJ6SzdxUm44UHJpNUVnQ1dlaHNMTVdZVjJTenVaU3dwUXFtNTNOT0RQUGJrUmdEeHBVTW1CXzN3WFFETXRZOE1EZ2JDdW1MbzhyZHhMZmw5ZU9hZWJ4WWh0QklhX3hvbEJQVzEwRi04TTBaak9ETHBLSmp3WHRnMXdtS1ZMeXdlSVVlay1idWJiSmtsczA5cEtRNVcyVk9sbVVGZHZIZEliajB0M1lHVjVpTDdJbTJPOFJ6QndjTUxXd3FXOXA0N3RsTkdENlBFb1d0SmtsTFNwRTZHb2VWRzNScGE0RWhRbG0tQmZIQkZLOXN2NzY3VFhoZVZDdUdvMFU0TjZDOXB2ZVh5ZlROdkM0cDFyLVRHcWhIZkVCNFhDZzNhNzJIN0kwSmtocWRyaFE1TUlYWlNxaVZDaVAzV3BVLXVWY0cySGM1X09VQTBXRGRzY0Y3V3YwLTV2WVh6MjdnOTc1OWhJaTRPR0dnNzJaTzhBUWZqSnc4ZEYtcEdQSXZpbEtzWllZbWVMcDk5WWJJMFN6WDJwcW56TmdrUUZ3bE5VR2pkN0N1QzBSR3F1dVdmSEZaNTBObXJBUnB6cE16V0s5SW9xN3lKV2V4ME1Ba2UxZGtVV05XQVI4UUtwY0xOODNSaGJtT2haMG1EZlhkbnBLel9PbTludA?oc=5",
+        "title": "রেললাইন উপড়ে ফেলেছে দুর্বৃত্তরা, উত্তরাঞ্চলের সঙ্গে সারাদেশের রেল যোগাযোগ বন্ধ",
+        "link": "https://news.google.com/rss/articles/CBMipAdBVV95cUxNUEJDOHkyb1JWNjYxcFFuZFh1NW1WekRLZjBfbl9GZ083eHd2Z2loQ1ZwcVlMTnZWd19UMElEVHVhR01aZnNWV2hVNnJ4RlZndFlXdmFOQTBsTGt4b1hOazVxUHgwSENRMVN5ZTlxckJNbUhod0VoMmExeUJETU13YnFDdGpZRUNVMUp2R01aRTZvR2MwSHJydldUa1lKVEJEZHp3Y04wY3hjY3o2alM2aWI5a0J1dGp2Q0dCTjFBZ1pUeGIteExiLVpvOHRJeUpzSVh1X1hTVkQ0aEV5UFh5NUJSYll6RFlwWTF2U1Z4anhTaE9VSGxaWVRmR2ppNmRuMlQtMzZkM3p5RFU2cGUxeXp2RnBhY3NWcEN1aHIxZ2FsYVplcWxIQ3NBRHBpQXF2S1c3X2tOeXd6UGpobHZRVGZoLVBrT3pycFdLbkhYNUx3UWo4S1l2U3EzdF9DaW1HNEdjeDhYQktOSzVPWm9TX29xV3B5eHUzZU1UY0VSUE1QNWlfc3RsbWJLdHpWa29QajF5a082bk53QzdtaktxbmVla1NoeXBBcTgtTllHNHJ6SzdxUm44UHJpNUVnQ1dlaHNMTVdZVjJTenVaU3dwUXFtNTNOT0RQUGJrUmdEeHBVTW1CXzN3WFFETXRZOE1EZ2JDdW1MbzhyZHhMZmw5ZU9hZWJ4WWh0QklhX3hvbEJQVzEwRi04TTBaak9ETHBLSmp3WHRnMXdtS1ZMeXdlSVVlay1idWJiSmtsczA5cEtRNVcyVk9sbVVGZHZIZEliajB0M1lHVjVpTDdJbTJPOFJ6QndjTUxXd3FXOXA0N3RsTkdENlBFb1d0SmtsTFNwRTZHb2VWRzNScGE0RWhRbG0tQmZIQkZLOXN2NzY3VFhoZVZDdUdvMFU0TjZDOXB2ZVh5ZlROdkM0cDFyLVRHcWhIZkVCNFhDZzNhNzJIN0kwSmtocWRyaFE1TUlYWlNxaVZDaVAzV3BVLXVWY0cySGM1X09VQTBXRGRzY0Y3V3YwLTV2WVh6MjdnOTc1OWhJaTRPR0dnNzJaTzhBUWZqSnc4ZEYtcEdQSXZpbEtzWllZbWVMcDk5WWJJMFN6WDJwcW56TmdrUUZ3bE5VR2pkN0N1QzBSR3F1dVdmSEZaNTBObXJBUnB6cE16V0s5SW9xN3lKV2V4ME1Ba2UxZGtVV05XQVI4UUtwY0xOODNSaGJtT2haMG1EZlhkbnBLel9PbTludA?oc=5",
+        "source": "News24 / Channel 24",
+        "publisherUrl": "",
+        "publishedAt": "Thu, 24 Dec 2026 02:04:00 GMT",
+        "summary": "রেললাইন উপড়ে ফেলেছে দুর্বৃত্তরা, উত্তরাঞ্চলের সঙ্গে সারাদেশের রেল যোগাযোগ বন্ধ &nbsp;&nbsp; Channel 24",
+        "image": "https://backoffice.channel24bd.tv/media/imgAll/2026December/untitled-1-54-1798084510.jpg",
+        "articleUrl": "https://www.channel24bd.tv/countries/article/366817/%E0%A6%B0%E0%A7%87%E0%A6%B2%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8-%E0%A6%89%E0%A6%AA%E0%A7%9C%E0%A7%87-%E0%A6%AB%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE-%E0%A6%89%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%9E%E0%A7%8D%E0%A6%9A%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87%C2%A0%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B0%E0%A7%87%E0%A6%B2-%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A6%BE%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7",
+        "imageAttemptedAt": "",
+        "imageFallback": "news-fallbacks/newsroom.svg"
+      },
+      {
+        "id": "https://news.google.com/rss/articles/CBMinwVBVV95cUxQSlQ4QV9OUWFKb0J1Ui1YcWFpZ1VtNkVPb2J3V3NpOFBINGh1VHBxOTgwbTNaemRpdnFtWEtWNU9oXzYtM200QU1Cd0xzM3EyTS1wYUFNV3FXbWxQVVEwLXNhLTJkOTlIYVBSOTJqVnJXYVh3eVEzRm9LY2k0bGJEUzZKWk1TZXBhY2ZZTEp4c201OThGOElud290SzBSYXBETHplNGZ0Z2xhQVVVVkM2TWlYcjZid2xVVEtYajlBRGlJZmhfOFo1Qk01cnpvMlJWbDZSX1FYc0I0SkJ6aDV6dXBTcHpaX09fYUJCNm1xOGMyU3RCY0NLajduNV94T19PTlJORkNnd3BWT2tub2RoT193dnhReGYwOE9wMTVHSkhnY0NQVG8yR2gzZUlCVUx0cExWU19YZ25MVWxXZ3hBSjYxbUh3M2I0UnpGSUthZFhqTFRKUmp5SERDWDJYODhtM1N2NGltSkNEOVhUZTJCeVV5MGRydngtcDlOU3pwSklRQmR6WThZRXV0OTlFS29vSmNuVUJWUXpfWGs5MXlmMGhMcGhmUTJxNlJjVUt6S2ZfWTNuRlN5WjZLMGFiSnFNTWhaV1Z6aVVlVzVLZEtPMkwtdC03MVY2Q2x4TEJSczM3Y1dsQmVzQW5NTEwwMzJFVUZGaG5Dc2gxWmpIUGp0VzRVRjhHTzQ3cnptRWQyQ1BkTWdKNmNaMkZrcnlaNmRDcmU5TlJHWVVpdlQzYlRuTjh1UFBhRkVCUTlSQ3BlSTFqN1ZDeF9PUjUtU19mMmtzZU5PN2hZeW8tcWl4WlNCQkxFQ1hwLXlLN0pjalJMeVFpRGlaWmJuMGJ1NktTVUVZOHRRLW9lbHkxODhWU2l4Mmd0UU02TVJ4RlRzQWJLRQ?oc=5",
+        "title": "উখিয়ার রোহিঙ্গা ক্যাম্পে ভয়াবহ আগুন, নিয়ন্ত্রণে ৭ ইউনিট",
+        "link": "https://news.google.com/rss/articles/CBMinwVBVV95cUxQSlQ4QV9OUWFKb0J1Ui1YcWFpZ1VtNkVPb2J3V3NpOFBINGh1VHBxOTgwbTNaemRpdnFtWEtWNU9oXzYtM200QU1Cd0xzM3EyTS1wYUFNV3FXbWxQVVEwLXNhLTJkOTlIYVBSOTJqVnJXYVh3eVEzRm9LY2k0bGJEUzZKWk1TZXBhY2ZZTEp4c201OThGOElud290SzBSYXBETHplNGZ0Z2xhQVVVVkM2TWlYcjZid2xVVEtYajlBRGlJZmhfOFo1Qk01cnpvMlJWbDZSX1FYc0I0SkJ6aDV6dXBTcHpaX09fYUJCNm1xOGMyU3RCY0NLajduNV94T19PTlJORkNnd3BWT2tub2RoT193dnhReGYwOE9wMTVHSkhnY0NQVG8yR2gzZUlCVUx0cExWU19YZ25MVWxXZ3hBSjYxbUh3M2I0UnpGSUthZFhqTFRKUmp5SERDWDJYODhtM1N2NGltSkNEOVhUZTJCeVV5MGRydngtcDlOU3pwSklRQmR6WThZRXV0OTlFS29vSmNuVUJWUXpfWGs5MXlmMGhMcGhmUTJxNlJjVUt6S2ZfWTNuRlN5WjZLMGFiSnFNTWhaV1Z6aVVlVzVLZEtPMkwtdC03MVY2Q2x4TEJSczM3Y1dsQmVzQW5NTEwwMzJFVUZGaG5Dc2gxWmpIUGp0VzRVRjhHTzQ3cnptRWQyQ1BkTWdKNmNaMkZrcnlaNmRDcmU5TlJHWVVpdlQzYlRuTjh1UFBhRkVCUTlSQ3BlSTFqN1ZDeF9PUjUtU19mMmtzZU5PN2hZeW8tcWl4WlNCQkxFQ1hwLXlLN0pjalJMeVFpRGlaWmJuMGJ1NktTVUVZOHRRLW9lbHkxODhWU2l4Mmd0UU02TVJ4RlRzQWJLRQ?oc=5",
+        "source": "News24 / Channel 24",
+        "publisherUrl": "",
+        "publishedAt": "Thu, 24 Dec 2026 05:58:00 GMT",
+        "summary": "উখিয়ার রোহিঙ্গা ক্যাম্পে ভয়াবহ আগুন, নিয়ন্ত্রণে ৭ ইউনিট &nbsp;&nbsp; Channel 24",
+        "image": "https://backoffice.channel24bd.tv/media/imgAll/2026December/PLATE/rohingoa-kzampe-vzabh-ognikand-1798091910.png",
+        "articleUrl": "https://www.channel24bd.tv/countries/article/366842/%E0%A6%89%E0%A6%96%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%B0-%E0%A6%B0%E0%A7%8B%E0%A6%B9%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%87-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A7%AD-%E0%A6%87%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A6%9F",
+        "imageAttemptedAt": "",
+        "imageFallback": "news-fallbacks/newsroom.svg"
+      },
+      {
+        "id": "https://news.google.com/rss/articles/CBMilgRBVV95cUxOcGk3ekJNRWhETGxJSkFNRmxOcDRJVmZlVTVqSXNMdlA5MEE3U2xzblBya2Q2R2l0U1oxRF9RNXVDQXlsZDZYNzZFczNKaWJNOHB2dTEtN1BlMThValBWY0ZmTXJsRnBaS1FlaFVJMEh0MWR3UmQzaTJjS0sxSVVkTGRzNVBjSmxYc01MVzB5alhOc0lBWWpxOWQtQ2tSanA3T21sYlo2OTZTR2tSYm1vX1dXTjJ3MUhENDc1eVlrVEw2a3NEaVdmMUdsU2VYaU5lRElmdEdJelhFejl5YlpjcGpURm5kWEk5NXIyWUNRQW5sM3c3TGtsLUdSSXp6QjNXemt1eGZFMVlvOVNkbGdwcjNOSWNaVkNub3RjbmpKTDBzN2dleDdjX3BmeGQtdjRFU05ndHZqX0RnUGpmWG5lQTBYSlZDdG05TU1PMmcwSVBIYXpmNDdmTF9MV0hyNlo2c3BmaDlHVEdMYXQ1ci1qOHVaZTdpTnVfcWxXMXM0eGstaWZqNlc4cm54RUNrY29HeVdYTTFJanZCR1haMG1kc3l4QlZuZnFhLV8zTUZOUkNSVXBjMGtqc3lZTFN4aGREbHdYYVg2SmxxWkZoUF9xZ3FRVWgtU0MxbmV0bzZ1YzZpWmQtSWlmVUR6U3QtR3hFYUtQcUpTamdIOGNLekM1ZDNsMjRGeDdiQlVHdXFkNG5zbDFUQVE?oc=5",
+        "title": "এশিয়া সফরে আসছে আর্জেন্টিনা, খেলবে যে দেশে",
+        "link": "https://news.google.com/rss/articles/CBMilgRBVV95cUxOcGk3ekJNRWhETGxJSkFNRmxOcDRJVmZlVTVqSXNMdlA5MEE3U2xzblBya2Q2R2l0U1oxRF9RNXVDQXlsZDZYNzZFczNKaWJNOHB2dTEtN1BlMThValBWY0ZmTXJsRnBaS1FlaFVJMEh0MWR3UmQzaTJjS0sxSVVkTGRzNVBjSmxYc01MVzB5alhOc0lBWWpxOWQtQ2tSanA3T21sYlo2OTZTR2tSYm1vX1dXTjJ3MUhENDc1eVlrVEw2a3NEaVdmMUdsU2VYaU5lRElmdEdJelhFejl5YlpjcGpURm5kWEk5NXIyWUNRQW5sM3c3TGtsLUdSSXp6QjNXemt1eGZFMVlvOVNkbGdwcjNOSWNaVkNub3RjbmpKTDBzN2dleDdjX3BmeGQtdjRFU05ndHZqX0RnUGpmWG5lQTBYSlZDdG05TU1PMmcwSVBIYXpmNDdmTF9MV0hyNlo2c3BmaDlHVEdMYXQ1ci1qOHVaZTdpTnVfcWxXMXM0eGstaWZqNlc4cm54RUNrY29HeVdYTTFJanZCR1haMG1kc3l4QlZuZnFhLV8zTUZOUkNSVXBjMGtqc3lZTFN4aGREbHdYYVg2SmxxWkZoUF9xZ3FRVWgtU0MxbmV0bzZ1YzZpWmQtSWlmVUR6U3QtR3hFYUtQcUpTamdIOGNLekM1ZDNsMjRGeDdiQlVHdXFkNG5zbDFUQVE?oc=5",
+        "source": "News24 / Channel 24",
+        "publisherUrl": "",
+        "publishedAt": "Wed, 23 Dec 2026 08:08:00 GMT",
+        "summary": "এশিয়া সফরে আসছে আর্জেন্টিনা, খেলবে যে দেশে &nbsp;&nbsp; Channel 24",
+        "image": "https://backoffice.channel24bd.tv/media/imgAll/2026December/PLATE/untitled-1798013322.jpg",
+        "articleUrl": "https://www.channel24bd.tv/sports/article/366693/%E0%A6%8F%E0%A6%B6%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE-%E0%A6%B8%E0%A6%AB%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A6%9B%E0%A7%87-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%A8%E0%A6%BE-%E0%A6%96%E0%A7%87%E0%A6%B2%E0%A6%AC%E0%A7%87-%E0%A6%AF%E0%A7%87-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87",
+        "imageAttemptedAt": "",
+        "imageFallback": "news-fallbacks/newsroom.svg"
+      },
+      {
+        "id": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmbDRkYm5qZFM1WUdLdWlySFZYQ2tYclNsa0JYT3kwc28zMjZRZW8wVFlXc1dmWFRKUTQ5ZHRjU2s4WmxUTUlkelpuVVI?oc=5",
+        "title": "সারাদেশ - Channel 24",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmbDRkYm5qZFM1WUdLdWlySFZYQ2tYclNsa0JYT3kwc28zMjZRZW8wVFlXc1dmWFRKUTQ5ZHRjU2s4WmxUTUlkelpuVVI?oc=5",
+        "source": "News24 / Channel 24",
+        "publisherUrl": "",
+        "publishedAt": "Fri, 07 Jan 2022 16:31:33 GMT",
+        "summary": "সারাদেশ &nbsp;&nbsp; Channel 24",
+        "image": "news-fallbacks/newsroom.svg",
+        "articleUrl": "https://www.channel24bd.tv/countries",
+        "imageAttemptedAt": "2026-12-25T21:15:36.348Z",
         "imageFallback": "news-fallbacks/newsroom.svg"
       }
     ]
   },
   "categories": {
-    "bangladesh": [
-      {
-        "id": "https://news.google.com/rss/articles/CBMipARBVV95cUxPTXNOMElmaEVKVExKNzdlYUp4b2pZQzBhYjdGdWF4blRtSV9Nb2RHYkRGM0lXRzV2MVpqMFBXVEtla0d3ZFBWRDdqdDMxWDB6UW5KT3BaYl9EakRiSmVFTW9JZGxaSno0V3BCdWtfYTd3SkppTnVkUW0zdUJJR3c5OWdfMUU2Y3VqNV85U0U5b0M3OHBWdFplcVd3VkVvZVFHV0wzcGpVNG1BN2VhSDZTS1dvQzFnMVUxSkVlVWUyYkZ2UHFOT3hhTHlaMWpsN1BCaHp5NTZUVlczOWRwaS1FeFZ6Z21pQ25zVjBaanlKM2NIWGptZFFTcXd5a2lHb1lvN283dHdRcmhuVlR2cnh5TWdLUFUyeWdMOVpPZ2syMW1KenFpUGNDaUdUVjFXS3hPT0E3WmY3aWNEeklSYzltRUVzYWs1T2Jyc242MjlCYmdKVjRiUFo0ZnFkNWw1NWJoWGRlRXZ0YmZGTU83TkZ1ZDlORjhUbzBRTkZlN2RtNnN1T3ltTmtQei1pdktYc0FmVzdqNnh3WEplaE9GZXBTM1R1N2Y4QV9mR2xjMEcwSlI5NlpNdlo1MjkxazlaTHFEbmlXYXgzb1pCS3k2NlFhQk9ZaXc0aDhTTEVpemN0NlFYUlRZVjJENUVyVEEtU3dtOFlQOGdEZnRhQ0FFVHVuMnhlRjBWX2NMMEN1RW5hX0Etd2JfbF9QSmg4RXVPT1ZmOGlJdw?oc=5",
-        "title": "Bangladesh News | বাংলাদেশের আকাশে ড্রোন দেখে আতঙ্কিত BGB | Zee 24 Ghanta #reelsviralシ #BangladeshNews #Drone #BGB #Zee24Ghanta",
-        "link": "https://news.google.com/rss/articles/CBMipARBVV95cUxPTXNOMElmaEVKVExKNzdlYUp4b2pZQzBhYjdGdWF4blRtSV9Nb2RHYkRGM0lXRzV2MVpqMFBXVEtla0d3ZFBWRDdqdDMxWDB6UW5KT3BaYl9EakRiSmVFTW9JZGxaSno0V3BCdWtfYTd3SkppTnVkUW0zdUJJR3c5OWdfMUU2Y3VqNV85U0U5b0M3OHBWdFplcVd3VkVvZVFHV0wzcGpVNG1BN2VhSDZTS1dvQzFnMVUxSkVlVWUyYkZ2UHFOT3hhTHlaMWpsN1BCaHp5NTZUVlczOWRwaS1FeFZ6Z21pQ25zVjBaanlKM2NIWGptZFFTcXd5a2lHb1lvN283dHdRcmhuVlR2cnh5TWdLUFUyeWdMOVpPZ2syMW1KenFpUGNDaUdUVjFXS3hPT0E3WmY3aWNEeklSYzltRUVzYWs1T2Jyc242MjlCYmdKVjRiUFo0ZnFkNWw1NWJoWGRlRXZ0YmZGTU83TkZ1ZDlORjhUbzBRTkZlN2RtNnN1T3ltTmtQei1pdktYc0FmVzdqNnh3WEplaE9GZXBTM1R1N2Y4QV9mR2xjMEcwSlI5NlpNdlo1MjkxazlaTHFEbmlXYXgzb1pCS3k2NlFhQk9ZaXc0aDhTTEVpemN0NlFYUlRZVjJENUVyVEEtU3dtOFlQOGdEZnRhQ0FFVHVuMnhlRjBWX2NMMEN1RW5hX0Etd2JfbF9QSmg4RXVPT1ZmOGlJdw?oc=5",
-        "source": "Facebook",
-        "publisherUrl": "",
-        "publishedAt": "Fri, 25 Dec 2026 10:39:53 GMT",
-        "summary": "Bangladesh News | বাংলাদেশের আকাশে ড্রোন দেখে আতঙ্কিত BGB | Zee 24 Ghanta #reelsviralシ #BangladeshNews #Drone #BGB #Zee24Ghanta &nbsp;&nbsp; Facebook",
-        "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/966531566_1884565969205726_8762852208888380352_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=kzoAP_fscs4Q7kNvwEN2hVN&_nc_oc=AdqjLgYzQD92ev1suhhvzrVrinp07s9Ik41QpR3_7CiWRc7JK4HMTNeq1uM4FyTC29I&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=dsYW8wu52-sHaYl_AhuWjw&_nc_ss=70389&oh=00_AQXqFUD05zi1N0paBBwh0OmOT5sET6D1qD3F1F0RIonMnw&oe=6B345772",
-        "articleUrl": "https://www.facebook.com/Zee24Ghanta/videos/bangladesh-news-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%95%E0%A6%BE%E0%A6%B6%E0%A7%87-%E0%A6%A1%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A7%87-%E0%A6%86%E0%A6%A4%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A4-bgb-zee-24-ghanta-reelsviral/1026196900075162/",
-        "imageAttemptedAt": "",
-        "imageFallback": "news-fallbacks/bangladesh.svg"
-      },
-      {
-        "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNDFtaU9xTGx0WEowZE9LbkZLdVc2cVNINWlpcVFmclpNdVp6cVMtWjJCMEJzWmNONGRoTTJsOGhxZURHanNlakQ4OWRUbnU5N18tNUg4RVpWT0NBdUE4SjhtUUQ2YkZBUC0tWGlHMFNFVDQ5X1hERDA4RHlWVGZKRXRBbVVCWkJIcnFjYXhoWdIBlAFBVV95cUxQM3BpXy1WLXBNb3lWR29fdW1UdFk1d3VSOG0zNFZxUERBbTFhMThpdzA5YWJiTHNCWDZLbE12VU9MUzBacGN4QWF3UmtUTlRoenJ3VFpPWWk2NDdDb0JhVmFieFFDN2piczlwR0h3U013YmVNNlptNkRLa3Awak9CN1RIMUZKcmdPNlpWZF9Fc1YtZF9w?oc=5",
-        "title": "'হাসিনার সঙ্গে রিকন্সিলিয়েশন? প্রশ্ন ওঠে না'",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNDFtaU9xTGx0WEowZE9LbkZLdVc2cVNINWlpcVFmclpNdVp6cVMtWjJCMEJzWmNONGRoTTJsOGhxZURHanNlakQ4OWRUbnU5N18tNUg4RVpWT0NBdUE4SjhtUUQ2YkZBUC0tWGlHMFNFVDQ5X1hERDA4RHlWVGZKRXRBbVVCWkJIcnFjYXhoWdIBlAFBVV95cUxQM3BpXy1WLXBNb3lWR29fdW1UdFk1d3VSOG0zNFZxUERBbTFhMThpdzA5YWJiTHNCWDZLbE12VU9MUzBacGN4QWF3UmtUTlRoenJ3VFpPWWk2NDdDb0JhVmFieFFDN2piczlwR0h3U013YmVNNlptNkRLa3Awak9CN1RIMUZKcmdPNlpWZF9Fc1YtZF9w?oc=5",
-        "source": "TheWall",
-        "publisherUrl": "",
-        "publishedAt": "Fri, 25 Dec 2026 11:41:40 GMT",
-        "summary": "'হাসিনার সঙ্গে রিকন্সিলিয়েশন? প্রশ্ন ওঠে না' &nbsp;&nbsp; TheWall",
-        "image": "https://s3.ap-south-1.amazonaws.com/statics.thewall.in/sites/default/files/styles/medium/public/2026-12/WhatsApp%20Image%202026-12-25%20at%204.57.18%20PM-200kb.jpeg.webp",
-        "articleUrl": "https://www.thewall.in/video-story/sheikh-hasina-returns-in-bangladesh-news/tid/212753",
-        "imageAttemptedAt": "",
-        "imageFallback": "news-fallbacks/bangladesh.svg"
-      },
-      {
-        "id": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPR2pFX2N2UEY5MkVoWjUzRVItUGRqb2xkQ0xtdHhYMHBBMnJ4bk9wUmZicnh6OGZMNVJLVmp1OG1sZmlLWk85aHFTNnJ0OXZvZnE4SjhGUmllOVJDSWpGMWNLQXJHV3FKbnl0N282RlQ2MWVHOXNid3h1M24xYlBoY2JlMkM4YzlPSkNRVkNwbEtrYUtmbzU3aE1NWG1zbVdvelFsYlg5NDFkV25IME1STnlFZFpubTBCNjhJdHFpVmJPeFM4LVZrT2dDVVZTbXd3VkxZ0gHYAUFVX3lxTE1GeTRFcmRrSkVTZzl1OHFmZDM0bU1PeUc5cEJVbVlIU2tNeG5OQW1yOVVXREl3cGh5VHktaGMzR2dfYWlLd2RJVmlndmc1ZWJib1B1MkhxTWFxRHhYUkVxZng1NzlZMlU5RkpRczdLUG9oS28xdkZLMW81aWhuVTViUWxyYnR0YkV5U3Jadm01eTlEX1BrNkxfQTBrMlZFa2p3TkxWbjRTU2dQamRienlGQlBwVXRoQkctU3ZTTW1Wb1lBV3NaVk80dVppSlBFUUtiR1RhY0VWUA?oc=5",
-        "title": "Bangladesh News : স্বদেশের পথে পা বাড়াচ্ছেন জননেত্রী..., বড়দিনে বড় বার্তা শেখ হাসিনা-পুত্রের",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPR2pFX2N2UEY5MkVoWjUzRVItUGRqb2xkQ0xtdHhYMHBBMnJ4bk9wUmZicnh6OGZMNVJLVmp1OG1sZmlLWk85aHFTNnJ0OXZvZnE4SjhGUmllOVJDSWpGMWNLQXJHV3FKbnl0N282RlQ2MWVHOXNid3h1M24xYlBoY2JlMkM4YzlPSkNRVkNwbEtrYUtmbzU3aE1NWG1zbVdvelFsYlg5NDFkV25IME1STnlFZFpubTBCNjhJdHFpVmJPeFM4LVZrT2dDVVZTbXd3VkxZ0gHYAUFVX3lxTE1GeTRFcmRrSkVTZzl1OHFmZDM0bU1PeUc5cEJVbVlIU2tNeG5OQW1yOVVXREl3cGh5VHktaGMzR2dfYWlLd2RJVmlndmc1ZWJib1B1MkhxTWFxRHhYUkVxZng1NzlZMlU5RkpRczdLUG9oS28xdkZLMW81aWhuVTViUWxyYnR0YkV5U3Jadm01eTlEX1BrNkxfQTBrMlZFa2p3TkxWbjRTU2dQamRienlGQlBwVXRoQkctU3ZTTW1Wb1lBV3NaVk80dVppSlBFUUtiR1RhY0VWUA?oc=5",
-        "source": "ABP Ananda",
-        "publisherUrl": "",
-        "publishedAt": "Fri, 25 Dec 2026 07:19:21 GMT",
-        "summary": "Bangladesh News : স্বদেশের পথে পা বাড়াচ্ছেন জননেত্রী..., বড়দিনে বড় বার্তা শেখ হাসিনা-পুত্রের &nbsp;&nbsp; ABP Ananda",
-        "image": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/25/b4ffe924fa36ba682f35d9dd83af95791798183430482170_original.jpg?impolicy=abp_cdn&imwidth=1200",
-        "articleUrl": "https://bengali.abplive.com/news/sajeeb-wazed-makes-significant-post-over-sheikh-hasina-s-proposed-return-know-in-bangladesh-news-1203078",
-        "imageAttemptedAt": "",
-        "imageFallback": "news-fallbacks/bangladesh.svg"
-      },
-      {
-        "id": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQVDlzeHFJN3dWclo1T3JDZndxTkpzd09zTHFQNzlSRkNVNnlsV1NzU0Z1ZXhSWlR4c01YU1Zibm85UGxhcDNMMk1FdFVhUnl1bGxkSWtwYUx4TFBkRDJUa3pGcnE1VE55alU2RzhtNFNUd1RzclJFQjA2NVlSRDJqRnVtMkdxUzk5WE5MdlVyYWdJdnc5NjdCVXliVzBuVERISXladTEzQkJubTNILVNkalV6dGx0RTN6X3dhNDdpUmlVNW1qNlhHaW1qeVJrazRGMWlZYXF1TG1GY0VXZXM3SW5Cam81b2ppVTFObUlUeTU4ZDZpdmw2WjVvcUtoYUFsblRWd0pJMmtVMnp4MTUw?oc=5",
-        "title": "২৭-এ নয়, হাসিনা বাংলাদেশে কবে-কীভাবে ফিরছেন? সবটা জানিয়েই দিল আওয়ামী লিগ",
-        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQVDlzeHFJN3dWclo1T3JDZndxTkpzd09zTHFQNzlSRkNVNnlsV1NzU0Z1ZXhSWlR4c01YU1Zibm85UGxhcDNMMk1FdFVhUnl1bGxkSWtwYUx4TFBkRDJUa3pGcnE1VE55alU2RzhtNFNUd1RzclJFQjA2NVlSRDJqRnVtMkdxUzk5WE5MdlVyYWdJdnc5NjdCVXliVzBuVERISXladTEzQkJubTNILVNkalV6dGx0RTN6X3dhNDdpUmlVNW1qNlhHaW1qeVJrazRGMWlZYXF1TG1GY0VXZXM3SW5Cam81b2ppVTFObUlUeTU4ZDZpdmw2WjVvcUtoYUFsblRWd0pJMmtVMnp4MTUw?oc=5",
-        "source": "Aajkaal",
-        "publisherUrl": "",
-        "publishedAt": "Fri, 25 Dec 2026 14:08:00 GMT",
-        "summary": "২৭-এ নয়, হাসিনা বাংলাদেশে কবে-কীভাবে ফিরছেন? সবটা জানিয়েই দিল আওয়ামী লিগ &nbsp;&nbsp; Aajkaal",
-        "image": "https://cdn.aajkaal.in/uploads/images/2026/12/25/40be7ff7-6ac5-4ab1-8a17-b94f2997cc94.webp",
-        "articleUrl": "https://www.aajkaal.in/international/news-of-hasinas-return-to-bangladesh-sheikh-hasina-is-set-to-return-to-bangladesh-on-december-28-awami-league-has-revealed-all-the-details-525395",
-        "imageAttemptedAt": "",
-        "imageFallback": "news-fallbacks/bangladesh.svg"
-      },
-      {
-        "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWFISm1uaHA5MDh0bm03ZFR0SEc3Mjhfd09ad19xUDBua0pwRlJNbGc1WHJWNUdrMi1nWVdGTjZ2QUQ4SGpRMzZVTDJ0UnpZZmVSSEtZLXZRWlAzWmcxMUJHZ01pRnhJcGM1eUdiQ0swMUhwbzMwelZXN3JkZ0dmSmZPbno2bldYMzlyV2xxTENqcDZSQkwzMXB6S0VYcWlmbUlfTW1idU9HUQ?oc=5",
-        "title": "তারেক রহমানের প্রত্যাবর্তন ও বাংলাদেশের পুনর্গঠন",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWFISm1uaHA5MDh0bm03ZFR0SEc3Mjhfd09ad19xUDBua0pwRlJNbGc1WHJWNUdrMi1nWVdGTjZ2QUQ4SGpRMzZVTDJ0UnpZZmVSSEtZLXZRWlAzWmcxMUJHZ01pRnhJcGM1eUdiQ0swMUhwbzMwelZXN3JkZ0dmSmZPbno2bldYMzlyV2xxTENqcDZSQkwzMXB6S0VYcWlmbUlfTW1idU9HUQ?oc=5",
-        "source": "স্টার নিউজ",
-        "publisherUrl": "",
-        "publishedAt": "Fri, 25 Dec 2026 13:03:15 GMT",
-        "summary": "তারেক রহমানের প্রত্যাবর্তন ও বাংলাদেশের পুনর্গঠন &nbsp;&nbsp; স্টার নিউজ",
-        "image": "news-fallbacks/bangladesh.svg",
-        "articleUrl": "https://starnews.com.bd/opinion/32399/the-return-of-tariq-rahman-and-the-reconstruction-of-bangladesh.html",
-        "imageAttemptedAt": "2026-12-25T16:00:06.611Z",
-        "imageFallback": "news-fallbacks/bangladesh.svg"
-      },
-      {
-        "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pc0YtVk8xQlN0N29WdzFBWFdyT1o4Zmo3WEs3OEhkNTU3Y09lMGNON1JaZi16QlF3M3k3MmtZRXgzTXd1THJVUVFqbllERGVsaHdHTHZYWFNCZ29NUmhCMjd1eldHRFpwWmo0Tg?oc=5",
-        "title": "সাইবার হামলায় সবচেয়ে বেশি ক্ষতি কৃষি ব্যাংকে, বেসরকারিতে ডাচ-বাংলা",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pc0YtVk8xQlN0N29WdzFBWFdyT1o4Zmo3WEs3OEhkNTU3Y09lMGNON1JaZi16QlF3M3k3MmtZRXgzTXd1THJVUVFqbllERGVsaHdHTHZYWFNCZ29NUmhCMjd1eldHRFpwWmo0Tg?oc=5",
-        "source": "দ্য ডেইলি স্টার বাংলা",
-        "publisherUrl": "",
-        "publishedAt": "Fri, 25 Dec 2026 13:34:15 GMT",
-        "summary": "সাইবার হামলায় সবচেয়ে বেশি ক্ষতি কৃষি ব্যাংকে, বেসরকারিতে ডাচ-বাংলা &nbsp;&nbsp; দ্য ডেইলি স্টার বাংলা",
-        "image": "https://bangla.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/banks%2C%20mfs%20under%20cyber%20attacks%20in%20Bangladesh.png",
-        "articleUrl": "https://bangla.thedailystar.net/news/bangladesh/news-3992881",
-        "imageAttemptedAt": "",
-        "imageFallback": "news-fallbacks/bangladesh.svg"
-      },
-      {
-        "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR0s5NTlpZWZjTmlUVkYybnpQMU0wREhVcEVJT3gyMGdob2dZUmpZZlE3YjVGRUNJUFNYVWNaU3Z1OFlNNzRaVnJjdldFQ0xCR2M2d2I0MWZWSExSTFp1aTRmTkxEZjZrYkRIN21GTEJ5bDhaVW5Cd25VOHQ3RU5ZUFlCZGxjM1FIb0FnZkdFM0w4dERua25WSS16cWJNb250cGlXX252SWtNSlMtOFFOWVo1aGVVTGduZW8xOUhlLUxXNm_SAcgBQVVfeXFMTTJLdHBfZG1MaGRTdUlyMlBHRXpub2E0TEtUWTN0dG80WkJQZFdvM19ybS1JdUo1eXhzM1R5ZnYwbmRjVlY3N2tmSnNBZk96VGlUTDU0bHBLbjVHX2IwWTRnUzhjZGNDNU9QbXhjYUdGWjhYNTU3aDVHWHZSNUFxbzZ5RVRkcVNjYXFxX19INTJOWTlMRDBuX3pkc29odHlUYU5OV3piQ25VNnZ4dlYxd0VmazJUbG8zNnJJcWEwSkhTOWFiVXdQZEM?oc=5",
-        "title": "Bangladesh News: তিন দিন পরই বাংলাদেশ ফিরছেন শেখ হাসিনা? এবার বড় ঘোষণা করলেন",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR0s5NTlpZWZjTmlUVkYybnpQMU0wREhVcEVJT3gyMGdob2dZUmpZZlE3YjVGRUNJUFNYVWNaU3Z1OFlNNzRaVnJjdldFQ0xCR2M2d2I0MWZWSExSTFp1aTRmTkxEZjZrYkRIN21GTEJ5bDhaVW5Cd25VOHQ3RU5ZUFlCZGxjM1FIb0FnZkdFM0w4dERua25WSS16cWJNb250cGlXX252SWtNSlMtOFFOWVo1aGVVTGduZW8xOUhlLUxXNm_SAcgBQVVfeXFMTTJLdHBfZG1MaGRTdUlyMlBHRXpub2E0TEtUWTN0dG80WkJQZFdvM19ybS1JdUo1eXhzM1R5ZnYwbmRjVlY3N2tmSnNBZk96VGlUTDU0bHBLbjVHX2IwWTRnUzhjZGNDNU9QbXhjYUdGWjhYNTU3aDVHWHZSNUFxbzZ5RVRkcVNjYXFxX19INTJOWTlMRDBuX3pkc29odHlUYU5OV3piQ25VNnZ4dlYxd0VmazJUbG8zNnJJcWEwSkhTOWFiVXdQZEM?oc=5",
-        "source": "ABP Ananda",
-        "publisherUrl": "",
-        "publishedAt": "Tue, 22 Dec 2026 02:18:22 GMT",
-        "summary": "Bangladesh News: তিন দিন পরই বাংলাদেশ ফিরছেন শেখ হাসিনা? এবার বড় ঘোষণা করলেন &nbsp;&nbsp; ABP Ananda",
-        "image": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/22/48c410307b4253c6e11f809456e34a661797904883225338_original.jpg?impolicy=abp_cdn&imwidth=1200",
-        "articleUrl": "https://bengali.abplive.com/news/sheikh-hasina-says-she-could-return-to-bangladesh-between-december-25-to-december-27-1202790",
-        "imageAttemptedAt": "",
-        "imageFallback": "news-fallbacks/bangladesh.svg"
-      },
-      {
-        "id": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxPOEJzb3M1SHNuTDQtYXpxR0pWdGEwVGRWTG9XNVdsbTB4QzlWNl9vcE1uc2xBT0VuV2RKdUg5eWhpOVBmdjBKQjBfNENQbE5NZUZtekJHYWRkUll6bS11bGVWaUtFNXJtMnl0dXdlUWFRY3paZW9RMU1GY3BtTFNrWkVMQ01XSFFiNHJ2MjNwR2VhbXhORlEwaUxmYVNuNlVaNWluM2huTVdKcThzdGd1XzVRTTFQZjNHUG5MWE9RcFZqdDZxbXh0OTlubzlmRmdUNmZHS2pKdkNtNzZ1SHA1MnlJb0hzdVp1bVkySEc3dW5UUEtqRkFFMy1ueEFoNU9Kb3RXOVlpODYxRExVTzJURWthZU80OS1pYVNqblEyWVROR3RZNWJaT1BJbE52eUVzUWViTUp1MHpuQ3VkeHlscmpXckVyU2hHTERDVjBxSURPb0RXVzJQZG5sUGlNTTJkVDJURVRWcEx2ZzFQOXlwejNKM2FtUlppbWNHSnM5T2xaX2kwY2RxdUdwMnFIMW5Rb0tKbjEtY292LWJhYWZZMWxQWkt6czFEcGxyamhzeGdFN2tyLXdOb1JRN1dtV2dRMHJSWloycG9IdTV5SDJINjdfVnhBaktQU2pqc0FLZDhaeDNNUkIyaUFmRFJjazVmOUROc0NfeXc?oc=5",
-        "title": "Bangladesh News | আকাশে আলোর ঝলকানি দেখেই আতঙ্কিত BGB | Zee 24 Ghanta #Shorts #reelsviralシ #BangladeshNews #Drone #BGB #Zee24Ghanta",
-        "link": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxPOEJzb3M1SHNuTDQtYXpxR0pWdGEwVGRWTG9XNVdsbTB4QzlWNl9vcE1uc2xBT0VuV2RKdUg5eWhpOVBmdjBKQjBfNENQbE5NZUZtekJHYWRkUll6bS11bGVWaUtFNXJtMnl0dXdlUWFRY3paZW9RMU1GY3BtTFNrWkVMQ01XSFFiNHJ2MjNwR2VhbXhORlEwaUxmYVNuNlVaNWluM2huTVdKcThzdGd1XzVRTTFQZjNHUG5MWE9RcFZqdDZxbXh0OTlubzlmRmdUNmZHS2pKdkNtNzZ1SHA1MnlJb0hzdVp1bVkySEc3dW5UUEtqRkFFMy1ueEFoNU9Kb3RXOVlpODYxRExVTzJURWthZU80OS1pYVNqblEyWVROR3RZNWJaT1BJbE52eUVzUWViTUp1MHpuQ3VkeHlscmpXckVyU2hHTERDVjBxSURPb0RXVzJQZG5sUGlNTTJkVDJURVRWcEx2ZzFQOXlwejNKM2FtUlppbWNHSnM5T2xaX2kwY2RxdUdwMnFIMW5Rb0tKbjEtY292LWJhYWZZMWxQWkt6czFEcGxyamhzeGdFN2tyLXdOb1JRN1dtV2dRMHJSWloycG9IdTV5SDJINjdfVnhBaktQU2pqc0FLZDhaeDNNUkIyaUFmRFJjazVmOUROc0NfeXc?oc=5",
-        "source": "Facebook",
-        "publisherUrl": "",
-        "publishedAt": "Fri, 25 Dec 2026 10:41:51 GMT",
-        "summary": "Bangladesh News | আকাশে আলোর ঝলকানি দেখেই আতঙ্কিত BGB | Zee 24 Ghanta #Shorts #reelsviralシ #BangladeshNews #Drone #BGB #Zee24Ghanta &nbsp;&nbsp; Facebook",
-        "image": "news-fallbacks/bangladesh.svg",
-        "articleUrl": "https://www.facebook.com/Zee24Ghanta/posts/bangladesh-news-%E0%A6%86%E0%A6%95%E0%A6%BE%E0%A6%B6%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%B0-%E0%A6%9D%E0%A6%B2%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A7%87%E0%A6%87-%E0%A6%86%E0%A6%A4%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A4-bgb-zee-24-ghanta-shorts-reelsvi/1739940084830065/",
-        "imageAttemptedAt": "2026-12-25T16:00:06.611Z",
-        "imageFallback": "news-fallbacks/bangladesh.svg"
-      },
-      {
-        "id": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVl9hbkRyQU9JQ0RXQ2tNbmFFYlctYzF3aGs2V0QtVk1KNnppWW51b28zekVGYWg1aENUcmZOcndWUktWbUs0bXNzaFVSYVF5TnlZLVdBQkFscTNJZ0xxN1UtemVtanQtcWFkYWE2YXhfZ291cWNfaW04Zl83MUdSREdBWGtuWXZOUFdNdVRNNkVVeG1lbk9mbktXd245a0VKX28yTVlQOU1oWHNIVkk2Z29OYmk1aUNyRGZhYlZwWWstTnFzZ011ai1MYWJ0SER2TzZxUVVhTXNoNTVPYzYyNnB0bDNmR0YxQTRJQlp1RnROb2psUWfSAfsBQVVfeXFMUFQwaWY3SUlSUG14YmlVQlE0eU9XQW5TQmZxbXdGTFpHNE5uQnFFcUF0alhQUERFbk1wV3RjZUE2VUd6WDhzR3BTOXRiSVVxWDNHZ1hoYUNyZ1NuOXJaQW9ZUjFobWhPRkZ3SlRqdWtHVXdiRkJmdnlWcE9LSHlteVkwazZOQkZwcEVBc0xldVdER0s4Z3hZSXpBakFwMEFDYTI4LWNodlowa1A1QURsSE4ySEg0ZlpVUzJlbmFJamUxdEduUFNPczUwVlBSY1NwUTJGQkM5Y1VVUkdlRDZ6VThDNTNtbEhoTF92cmdHaG5jdDdPUDM0bklvVms?oc=5",
-        "title": "Bangladesh News : শেখ হাসিনার প্রত্যাবর্তন-জল্পনা, আধা-সামরিক বাহিনীকে বড় ক্ষমতা দিল বাংলাদেশ",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVl9hbkRyQU9JQ0RXQ2tNbmFFYlctYzF3aGs2V0QtVk1KNnppWW51b28zekVGYWg1aENUcmZOcndWUktWbUs0bXNzaFVSYVF5TnlZLVdBQkFscTNJZ0xxN1UtemVtanQtcWFkYWE2YXhfZ291cWNfaW04Zl83MUdSREdBWGtuWXZOUFdNdVRNNkVVeG1lbk9mbktXd245a0VKX28yTVlQOU1oWHNIVkk2Z29OYmk1aUNyRGZhYlZwWWstTnFzZ011ai1MYWJ0SER2TzZxUVVhTXNoNTVPYzYyNnB0bDNmR0YxQTRJQlp1RnROb2psUWfSAfsBQVVfeXFMUFQwaWY3SUlSUG14YmlVQlE0eU9XQW5TQmZxbXdGTFpHNE5uQnFFcUF0alhQUERFbk1wV3RjZUE2VUd6WDhzR3BTOXRiSVVxWDNHZ1hoYUNyZ1NuOXJaQW9ZUjFobWhPRkZ3SlRqdWtHVXdiRkJmdnlWcE9LSHlteVkwazZOQkZwcEVBc0xldVdER0s4Z3hZSXpBakFwMEFDYTI4LWNodlowa1A1QURsSE4ySEg0ZlpVUzJlbmFJamUxdEduUFNPczUwVlBSY1NwUTJGQkM5Y1VVUkdlRDZ6VThDNTNtbEhoTF92cmdHaG5jdDdPUDM0bklvVms?oc=5",
-        "source": "ABP Ananda",
-        "publisherUrl": "",
-        "publishedAt": "Mon, 21 Dec 2026 13:39:10 GMT",
-        "summary": "Bangladesh News : শেখ হাসিনার প্রত্যাবর্তন-জল্পনা, আধা-সামরিক বাহিনীকে বড় ক্ষমতা দিল বাংলাদেশ &nbsp;&nbsp; ABP Ananda",
-        "image": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/21/349750f596dc0163960cf96f4addb4cb1797861288265170_original.jpg?impolicy=abp_cdn&imwidth=1200",
-        "articleUrl": "https://bengali.abplive.com/news/bangladesh-tarique-rahman-led-government-granted-magistracy-powers-to-paramilitary-forces-amid-sheikh-hasina-s-return-buzz-1202763",
-        "imageAttemptedAt": "",
-        "imageFallback": "news-fallbacks/bangladesh.svg"
-      },
-      {
-        "id": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxNVTRZbWpHLWtnZVVuVkxDLW9uOXJlQWx5ODVEQlozQlVYalhZeHAyZWNqRURib1VobnNnQmhST3AyeGVvMzRfLWREZ1pNemYxelhfRm1CUS1tQUltQ2N0TWVNbllpSDEtWS0tYjg1Q1NWbVdBZWNtcG5Xb09UT1p3MFFHX0UzMkRoUnV2NWtOOHNkNnJRMFg0Xy1ZQXN1Nmc2a0tzSEdQNDNmOEtGdVUzbGEwa2tOLW1mQm1mVjlCNVNUem94VzFiYWFleHlhaXVUMU5iV3BDNjdZQkNFdUZyYm5rdDhLUFB0YVZ1NmR1LW1jU3JkVnMya216Q1lpZUwydXpqejNZai1XUUVUREdnaVVic2swdW1vb25hTnd6d1F1MVRlTXl3UkZya1BNRUZNQlVKbHN2SU1waVU2N0t2NmlxRW1iYkllenNIN1pGblFSQ2JoaU1YbDFuU0dJM3FDYzFNcHVXSHlWWGxJWVNhMDR1ZV84MFdkZU5ScUZwUVBvVHBLYThLZm5WaDVuVktLQlJJZjhBcWV0N1dNbUx2dEdaMmYwLThjc2ZzX3JNUWRabDE0dUtGV0stVjFueGhOYmZZS3RmT25NV3ctRVdDRk1XbGtqTjRNV0xYaFlwdHYwVjBFQWF6cUhIQTJ1amRmWXNVanl0QzhIZw?oc=5",
-        "title": "Bangladesh News | আকাশে আলোর ঝলকানি দেখেই আতঙ্কিত BGB | Zee 24 Ghanta #Shorts #reelsviralシ #BangladeshNews #Drone #BGB #Zee24Ghanta",
-        "link": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxNVTRZbWpHLWtnZVVuVkxDLW9uOXJlQWx5ODVEQlozQlVYalhZeHAyZWNqRURib1VobnNnQmhST3AyeGVvMzRfLWREZ1pNemYxelhfRm1CUS1tQUltQ2N0TWVNbllpSDEtWS0tYjg1Q1NWbVdBZWNtcG5Xb09UT1p3MFFHX0UzMkRoUnV2NWtOOHNkNnJRMFg0Xy1ZQXN1Nmc2a0tzSEdQNDNmOEtGdVUzbGEwa2tOLW1mQm1mVjlCNVNUem94VzFiYWFleHlhaXVUMU5iV3BDNjdZQkNFdUZyYm5rdDhLUFB0YVZ1NmR1LW1jU3JkVnMya216Q1lpZUwydXpqejNZai1XUUVUREdnaVVic2swdW1vb25hTnd6d1F1MVRlTXl3UkZya1BNRUZNQlVKbHN2SU1waVU2N0t2NmlxRW1iYkllenNIN1pGblFSQ2JoaU1YbDFuU0dJM3FDYzFNcHVXSHlWWGxJWVNhMDR1ZV84MFdkZU5ScUZwUVBvVHBLYThLZm5WaDVuVktLQlJJZjhBcWV0N1dNbUx2dEdaMmYwLThjc2ZzX3JNUWRabDE0dUtGV0stVjFueGhOYmZZS3RmT25NV3ctRVdDRk1XbGtqTjRNV0xYaFlwdHYwVjBFQWF6cUhIQTJ1amRmWXNVanl0QzhIZw?oc=5",
-        "source": "Facebook",
-        "publisherUrl": "",
-        "publishedAt": "Fri, 25 Dec 2026 10:39:53 GMT",
-        "summary": "Bangladesh News | আকাশে আলোর ঝলকানি দেখেই আতঙ্কিত BGB | Zee 24 Ghanta #Shorts #reelsviralシ #BangladeshNews #Drone #BGB #Zee24Ghanta &nbsp;&nbsp; Facebook",
-        "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/966531566_1884565969205726_8762852208888380352_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=kzoAP_fscs4Q7kNvwEN2hVN&_nc_oc=AdqjLgYzQD92ev1suhhvzrVrinp07s9Ik41QpR3_7CiWRc7JK4HMTNeq1uM4FyTC29I&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=iJldLetJS83y9UVZotwc1w&_nc_ss=70389&oh=00_AQUAO_IRUoBWrhsP_APJeuqzrWTc9pG_3pwuoos8ytbcgw&oe=6B345772",
-        "articleUrl": "https://www.facebook.com/Zee24Ghanta/videos/bangladesh-news-%E0%A6%86%E0%A6%95%E0%A6%BE%E0%A6%B6%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%B0-%E0%A6%9D%E0%A6%B2%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A7%87%E0%A6%87-%E0%A6%86%E0%A6%A4%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A4-bgb-zee-24-ghanta-shorts-reelsvi/1026196900075162/",
-        "imageAttemptedAt": "",
-        "imageFallback": "news-fallbacks/bangladesh.svg"
-      }
-    ],
     "international": [
       {
         "id": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOT056WktrMi11NXVyTklNMVVFcEo5ZXhYMXZKNk1BRjdkSnNKNG0zSzBfWWp1VDhBVFY5MkFmR3RIRFlJXzFIQmgyQlFoRkR0cDlUMzFFZ0w4WkE2ZnhmbktlZk12N1Bvd2tIdGxRTVVISU5JRzVyT2NFenExbmc5c05mSGR4LXZRUkVKam1YeERpNTVGNkFEakUxS3U3Z3lSZkhpeXMzVkNjV21heHVvTVEzQTR6a01iaUstU3FhdnJkY296S2tOckt3QTVfYTh2SnZHWmJtQTJLZ1NwVFQzWUhHTGRxNkkwLU9QbUtPa0hzWERZUi03YWlTMkMtSmZoNExYb25Kb2lJZ2pZYlpvUHdhUjZ0NUd2UEFnX3I2ZG9sUzhKY28weGFjNFU0WTNYS0Z0QUxlQUZMV1NfQnB1bzlubDl1VU1PQ1lBdXdn?oc=5",
@@ -677,6 +545,19 @@
         "image": "https://vf73y28mr2.gpcdn.net/deepto-news/2022/10/deepto-og-image.jpeg",
         "articleUrl": "https://deeptonews.com/video/%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%95-%E0%A6%96%E0%A6%AC%E0%A6%B0-l-deepto-tv-world-news-l-25-december-2026-l-international-news-bulletin/",
         "imageAttemptedAt": "",
+        "imageFallback": "news-fallbacks/world.svg"
+      },
+      {
+        "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Dc1lIdlhDWUV4SzdWaENQT2g0bl9Cejh6cG9rOWRYRGk1Ry1jZTE4SXdyUmdBZ0xjSEpoYU1fWGRQMnVSNGh1OEYwbjhjVzQwQWh0Qi1lcHhKX0hlendDYVVGWQ?oc=5",
+        "title": "সংক্ষিপ্ত বিশ্ব সংবাদ: ২৫ ডিসেম্বর ২০২৬",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Dc1lIdlhDWUV4SzdWaENQT2g0bl9Cejh6cG9rOWRYRGk1Ry1jZTE4SXdyUmdBZ0xjSEpoYU1fWGRQMnVSNGh1OEYwbjhjVzQwQWh0Qi1lcHhKX0hlendDYVVGWQ?oc=5",
+        "source": "Jagonews24",
+        "publisherUrl": "",
+        "publishedAt": "Fri, 25 Dec 2026 16:00:30 GMT",
+        "summary": "সংক্ষিপ্ত বিশ্ব সংবাদ: ২৫ ডিসেম্বর ২০২৬ &nbsp;&nbsp; Jagonews24",
+        "image": "news-fallbacks/world.svg",
+        "articleUrl": "https://www.jagonews24.com/international/news/1193878",
+        "imageAttemptedAt": "2026-12-25T21:15:36.348Z",
         "imageFallback": "news-fallbacks/world.svg"
       },
       {
@@ -693,19 +574,6 @@
         "imageFallback": "news-fallbacks/world.svg"
       },
       {
-        "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzdVNoSnZ0bkd6cmh3ZGtPM1F4bktZUnVPcl9TOHlTaG9vTzVab1BIRnRGbnlzeGtJQ1QwNDRQVGw2OGlfRk9fVER5WFNlWUpySGRMNU1vRnFhaEE0Q1RUVUg4NA?oc=5",
-        "title": "সংক্ষিপ্ত বিশ্ব সংবাদ: ২২ ডিসেম্বর ২০২৬",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzdVNoSnZ0bkd6cmh3ZGtPM1F4bktZUnVPcl9TOHlTaG9vTzVab1BIRnRGbnlzeGtJQ1QwNDRQVGw2OGlfRk9fVER5WFNlWUpySGRMNU1vRnFhaEE0Q1RUVUg4NA?oc=5",
-        "source": "Jagonews24",
-        "publisherUrl": "",
-        "publishedAt": "Tue, 22 Dec 2026 16:00:49 GMT",
-        "summary": "সংক্ষিপ্ত বিশ্ব সংবাদ: ২২ ডিসেম্বর ২০২৬ &nbsp;&nbsp; Jagonews24",
-        "image": "news-fallbacks/world.svg",
-        "articleUrl": "https://www.jagonews24.com/international/news/1192958",
-        "imageAttemptedAt": "2026-12-25T01:52:29.899Z",
-        "imageFallback": "news-fallbacks/world.svg"
-      },
-      {
         "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TTGtLSXhCQ21YQWw2NWtvaDNpdE1HRWcyY3RQRFRZZ3dCbmpudTZCT0JVeHNMNzBWY3RfcFB5ejM2WDhTQm1fR04yZlJlemNYSWkyTXN3ZEZJNWlY?oc=5",
         "title": "আন্তর্জাতিক সংবাদ | সকাল ৯টা | ২২ ডিসেম্বর ২০২৬",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TTGtLSXhCQ21YQWw2NWtvaDNpdE1HRWcyY3RQRFRZZ3dCbmpudTZCT0JVeHNMNzBWY3RfcFB5ejM2WDhTQm1fR04yZlJlemNYSWkyTXN3ZEZJNWlY?oc=5",
@@ -716,6 +584,19 @@
         "image": "https://img.youtube.com/vi/O11sTU-quGs/sddefault.jpg",
         "articleUrl": "https://somoynews.com.bd/video/video-gallery/857",
         "imageAttemptedAt": "",
+        "imageFallback": "news-fallbacks/world.svg"
+      },
+      {
+        "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzdVNoSnZ0bkd6cmh3ZGtPM1F4bktZUnVPcl9TOHlTaG9vTzVab1BIRnRGbnlzeGtJQ1QwNDRQVGw2OGlfRk9fVER5WFNlWUpySGRMNU1vRnFhaEE0Q1RUVUg4NA?oc=5",
+        "title": "সংক্ষিপ্ত বিশ্ব সংবাদ: ২২ ডিসেম্বর ২০২৬",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzdVNoSnZ0bkd6cmh3ZGtPM1F4bktZUnVPcl9TOHlTaG9vTzVab1BIRnRGbnlzeGtJQ1QwNDRQVGw2OGlfRk9fVER5WFNlWUpySGRMNU1vRnFhaEE0Q1RUVUg4NA?oc=5",
+        "source": "Jagonews24",
+        "publisherUrl": "",
+        "publishedAt": "Tue, 22 Dec 2026 16:00:49 GMT",
+        "summary": "সংক্ষিপ্ত বিশ্ব সংবাদ: ২২ ডিসেম্বর ২০২৬ &nbsp;&nbsp; Jagonews24",
+        "image": "news-fallbacks/world.svg",
+        "articleUrl": "https://www.jagonews24.com/international/news/1192958",
+        "imageAttemptedAt": "2026-12-25T01:52:29.899Z",
         "imageFallback": "news-fallbacks/world.svg"
       },
       {
@@ -742,19 +623,6 @@
         "image": "https://vf73y28mr2.gpcdn.net/deepto-news/2022/10/deepto-og-image.jpeg",
         "articleUrl": "https://deeptonews.com/video/%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%95-%E0%A6%96%E0%A6%AC%E0%A6%B0-l-deepto-tv-world-news-l-22-december-2026-l-international-news-bulletin/",
         "imageAttemptedAt": "",
-        "imageFallback": "news-fallbacks/world.svg"
-      },
-      {
-        "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MaEc5Mlc1QjNZeFoxTnVMaTlPQ1VJMGdRdXpSeUZldy1MdGJVTUkxUy1xdl9ESjNuR2pvUjJKNDNDdkgxS0dIcnFvOTUxUDhOR0tkajBMRENJc0xHOTZnYkJiaw?oc=5",
-        "title": "সংক্ষিপ্ত বিশ্ব সংবাদ: ২০ ডিসেম্বর ২০২৬",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MaEc5Mlc1QjNZeFoxTnVMaTlPQ1VJMGdRdXpSeUZldy1MdGJVTUkxUy1xdl9ESjNuR2pvUjJKNDNDdkgxS0dIcnFvOTUxUDhOR0tkajBMRENJc0xHOTZnYkJiaw?oc=5",
-        "source": "Jagonews24",
-        "publisherUrl": "",
-        "publishedAt": "Sun, 20 Dec 2026 15:59:24 GMT",
-        "summary": "সংক্ষিপ্ত বিশ্ব সংবাদ: ২০ ডিসেম্বর ২০২৬ &nbsp;&nbsp; Jagonews24",
-        "image": "news-fallbacks/world.svg",
-        "articleUrl": "https://www.jagonews24.com/international/news/1192196",
-        "imageAttemptedAt": "2026-12-25T08:42:38.067Z",
         "imageFallback": "news-fallbacks/world.svg"
       },
       {
@@ -799,6 +667,45 @@
     ],
     "food": [
       {
+        "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbk0zc0pYRzBVcWdHRksyVHdfZGlNRHo2d09qZmZGODFwblE2VWRMLVNHTks2NVlYTTVTcHFMU1V0SkVJMldpQkxFeHZidkt0dDhkcnJyUzdPUFp2QkNVTmtkZEg0Nld4SnlLQVVDVGEzQ0RZYXhoWUNBcXhTby1xckdYY1h4cUFmbkcta2tZbkZFNEF5WnV5N2oyelQzeFl1RHdlbA?oc=5",
+        "title": "রোজের রান্না অথচ সেদ্ধ হতেই দিন পার হয়ে যায়, ৫টি সহজ টিপ্‌সে চটজলদি ডাল রেঁধে ফেলতে পারেন",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbk0zc0pYRzBVcWdHRksyVHdfZGlNRHo2d09qZmZGODFwblE2VWRMLVNHTks2NVlYTTVTcHFMU1V0SkVJMldpQkxFeHZidkt0dDhkcnJyUzdPUFp2QkNVTmtkZEg0Nld4SnlLQVVDVGEzQ0RZYXhoWUNBcXhTby1xckdYY1h4cUFmbkcta2tZbkZFNEF5WnV5N2oyelQzeFl1RHdlbA?oc=5",
+        "source": "Anandabazar Patrika",
+        "publisherUrl": "",
+        "publishedAt": "Fri, 25 Dec 2026 15:34:50 GMT",
+        "summary": "রোজের রান্না অথচ সেদ্ধ হতেই দিন পার হয়ে যায়, ৫টি সহজ টিপ্‌সে চটজলদি ডাল রেঁধে ফেলতে পারেন &nbsp;&nbsp; Anandabazar Patrika",
+        "image": "news-fallbacks/food.svg",
+        "articleUrl": "https://www.anandabazar.com/lifestyle/how-to-cook-dal-faster-without-losing-its-taste-dgtl/cid/1735476",
+        "imageAttemptedAt": "2026-12-25T21:15:36.348Z",
+        "imageFallback": "news-fallbacks/food.svg"
+      },
+      {
+        "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84MFZOcURicXZuZW44bm82blhGSU9YS3JabFJscGlhTDBDbF9HY0lSaTBTRVRscHJDYWhQcGktb0RRQUV1QVF0VVJvTWs5emJWOGV2UjgzOFhUR2hhUWdJT1BR?oc=5",
+        "title": "টেকসই পর্যটনে খাদ্য ঐতিহ্যের সম্ভাবনা",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84MFZOcURicXZuZW44bm82blhGSU9YS3JabFJscGlhTDBDbF9HY0lSaTBTRVRscHJDYWhQcGktb0RRQUV1QVF0VVJvTWs5emJWOGV2UjgzOFhUR2hhUWdJT1BR?oc=5",
+        "source": "কালবেলা",
+        "publisherUrl": "",
+        "publishedAt": "Fri, 25 Dec 2026 18:00:00 GMT",
+        "summary": "টেকসই পর্যটনে খাদ্য ঐতিহ্যের সম্ভাবনা &nbsp;&nbsp; কালবেলা",
+        "image": "news-fallbacks/food.svg",
+        "articleUrl": "https://www.kalbela.com/ajkerpatrika/sarabela/365219",
+        "imageAttemptedAt": "2026-12-25T21:15:36.348Z",
+        "imageFallback": "news-fallbacks/food.svg"
+      },
+      {
+        "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14MnU5Rl95Ty1GWmwxdldsSkMxWmpfNW1yWHVlcjEzLWg2SlZlUGZHZTdjbk9rNXI3bGlBemdMNC04TXRHUDNZN2JvWnRhelk3?oc=5",
+        "title": "মোজাম্বিকে লাখো মানুষের খাদ্য সংকটের শঙ্কা",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14MnU5Rl95Ty1GWmwxdldsSkMxWmpfNW1yWHVlcjEzLWg2SlZlUGZHZTdjbk9rNXI3bGlBemdMNC04TXRHUDNZN2JvWnRhelk3?oc=5",
+        "source": "Shomoyer Alo",
+        "publisherUrl": "",
+        "publishedAt": "Fri, 25 Dec 2026 17:24:06 GMT",
+        "summary": "মোজাম্বিকে লাখো মানুষের খাদ্য সংকটের শঙ্কা &nbsp;&nbsp; Shomoyer Alo",
+        "image": "news-fallbacks/food.svg",
+        "articleUrl": "https://www.shomoyeralo.com/news/403726",
+        "imageAttemptedAt": "2026-12-25T21:15:36.348Z",
+        "imageFallback": "news-fallbacks/food.svg"
+      },
+      {
         "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKTGFwQ29DTllQcy0wZ05YQWxOMk8yTFF6MUJMd0x0OE5ObzRvTUEyb08yRG55QkNkS1pVcjlGbnRHM0JEcGt2amRIRFRteThyeG5FQUlaZmo?oc=5",
         "title": "বছরজুড়ে অপচয় হওয়া খাবারে ১৭ কোটি মানুষের ৩ মাসের যোগান!",
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKTGFwQ29DTllQcy0wZ05YQWxOMk8yTFF6MUJMd0x0OE5ObzRvTUEyb08yRG55QkNkS1pVcjlGbnRHM0JEcGt2amRIRFRteThyeG5FQUlaZmo?oc=5",
@@ -809,32 +716,6 @@
         "image": "https://www.bvnews24.com/media/imgAll/2026October/NewsLabChaarcha0c8f39fe-f9de-409a-9b6a-3e0d49bcca72-720x405-2612250527.jpg",
         "articleUrl": "https://www.bvnews24.com/national/news/226543",
         "imageAttemptedAt": "",
-        "imageFallback": "news-fallbacks/food.svg"
-      },
-      {
-        "id": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE85YWxMZ0k3bWtvTTY5aTEtcWxMbGt2azBsMTFTYS1STjVYXzh1Vk1FUWFvZGtVZG8zM1hLWHRTWE8?oc=5",
-        "title": "ঝিনাইদহে দুইশো অসহায়দের নিজ হাতে খাবার খাওয়ালেন ডিসি, দিলেন কম্বল",
-        "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE85YWxMZ0k3bWtvTTY5aTEtcWxMbGt2azBsMTFTYS1STjVYXzh1Vk1FUWFvZGtVZG8zM1hLWHRTWE8?oc=5",
-        "source": "nagorik tv",
-        "publisherUrl": "",
-        "publishedAt": "Fri, 25 Dec 2026 15:30:57 GMT",
-        "summary": "ঝিনাইদহে দুইশো অসহায়দের নিজ হাতে খাবার খাওয়ালেন ডিসি, দিলেন কম্বল &nbsp;&nbsp; nagorik tv",
-        "image": "https://nagorik.com/wp-content/uploads/2026/12/jinaidoho-10.jpg",
-        "articleUrl": "https://nagorik.com/298231/",
-        "imageAttemptedAt": "",
-        "imageFallback": "news-fallbacks/food.svg"
-      },
-      {
-        "id": "https://news.google.com/rss/articles/CBMiigRBVV95cUxPVFhBRTJ2Ym1GbHVfV2hzdDZYRndRcmFQd1pfQjR0ekd6bDFXMDVXTXlHcTZxU1NyMjVXSkVkNUd6Q2FPNTU3amJzb2dhUGhyc09yVUpmMVBFNHAtdXJfaFlBMUI2UVRzOTdKOGRSMkxVbk5EaEc2SHJNZllGSWVzSzJvWXM5bDEteGFxR2tkLTBpanJkSE0wZXdERnV0N0xfTWRTQXdLRXpNWEs0VzJ3b3YycUVONkN1enRocDlTS2JKdVdxb0tQTWhsSU5naEE3TDhNeTdfSkE5QW4tNWU5eWVYaF9kRVJYODhhakFORTdLTllZVTB4OFJkNm5EQ1RvRnItdjQxTnNYSzNRQUItcTVENGlTMmh2aEpvRDZOOUotTC1RdElkSG5VYnBlNTJ6b3lMbnBYOWlRNmQ3Tmt4YWNkUVZMQm1zVExSNmsxdmFBMEhyakFmcm5WN1dTdjhfWXRqYWlraGtWVkVfQUV0VFFveVgwUG9QWmJsQXFKeGlVaDZDZmxKSXlhY2V4SXliMVhrMHdQUVNjZ0U1STZyUGk2dWhxcll2bWVwUUhRLVpHUnFtQ0hib2F2bkZIWHN2ZUJDOV9pbEJWamRRWGNpUy0yaU92dkItSkkzS2oyOTlHb1h6alFXbWZ5MWhEZEx6bGdRWk82bktXQU1MRThCeVJ6RElRVmNkTnfSAY8EQVVfeXFMUFoxM3N0MWE4NXh6NFpsdXhhczhpOEFjNDJfakJqS2dpUW1xWk9TTHBUZTQtRUtqMFJQajgzMUVsdEQxcWZsVHB5ZEM4LW9DYUxpd2NBaHlRTVpnc0tQandlRjJnbXJkcU1PYmNibzNBam1VbHc2R1hCejBmNWI1MDEwNDFjY2h3REhtMlNKU05rQnNsaERQNmpsTlpPNGV0M2NsMDAzaXlnY0JEUEtBMWw2Y0F4RVRsVGY1RDdLZU1Ca0pZSklGdGRwR19QU3E4SmIxYTAzdm9QOW9kbUpVa1hKUUdlX3M0di1yRElwdW9sRmpGWE80bldhdDlLU0xmQy1JeFFpcXc3MlZlT1RuUDMxdy10ZEJQSjNKbGdkOWp4YjhSMkZBbV90SlAzTWhwN0Z5OXhSa2gtTzV1ZV9MWk84WnFBajFhMUFpZzdUeGVWU2hSb0l2cmhjM3FPLWZKVkFCdTFkUHc3RzFuYUpMNGtmYWZkNFhVa1J2bjhBZmFGbXBrVXppVFB3WGNaazVENVByRk1WZlVLVlBUaUprTjB1T3dkY09aRW1hZmxOU0hfcENkRnFVS0R0b1lMOEJxYVpYbktVbWZsYVRLa094ZVhRcVRpalVqSVl0WmNnV01WdjVMSjFlWjRBRENJYTBxQnZHcWhkZGtTSGpNVzhuV0NqQ1B5eEppNjdZNF9ETWc?oc=5",
-        "title": "খাবার খেতে কতটা সময় নেন, জানেন কি তার প্রভাব?",
-        "link": "https://news.google.com/rss/articles/CBMiigRBVV95cUxPVFhBRTJ2Ym1GbHVfV2hzdDZYRndRcmFQd1pfQjR0ekd6bDFXMDVXTXlHcTZxU1NyMjVXSkVkNUd6Q2FPNTU3amJzb2dhUGhyc09yVUpmMVBFNHAtdXJfaFlBMUI2UVRzOTdKOGRSMkxVbk5EaEc2SHJNZllGSWVzSzJvWXM5bDEteGFxR2tkLTBpanJkSE0wZXdERnV0N0xfTWRTQXdLRXpNWEs0VzJ3b3YycUVONkN1enRocDlTS2JKdVdxb0tQTWhsSU5naEE3TDhNeTdfSkE5QW4tNWU5eWVYaF9kRVJYODhhakFORTdLTllZVTB4OFJkNm5EQ1RvRnItdjQxTnNYSzNRQUItcTVENGlTMmh2aEpvRDZOOUotTC1RdElkSG5VYnBlNTJ6b3lMbnBYOWlRNmQ3Tmt4YWNkUVZMQm1zVExSNmsxdmFBMEhyakFmcm5WN1dTdjhfWXRqYWlraGtWVkVfQUV0VFFveVgwUG9QWmJsQXFKeGlVaDZDZmxKSXlhY2V4SXliMVhrMHdQUVNjZ0U1STZyUGk2dWhxcll2bWVwUUhRLVpHUnFtQ0hib2F2bkZIWHN2ZUJDOV9pbEJWamRRWGNpUy0yaU92dkItSkkzS2oyOTlHb1h6alFXbWZ5MWhEZEx6bGdRWk82bktXQU1MRThCeVJ6RElRVmNkTnfSAY8EQVVfeXFMUFoxM3N0MWE4NXh6NFpsdXhhczhpOEFjNDJfakJqS2dpUW1xWk9TTHBUZTQtRUtqMFJQajgzMUVsdEQxcWZsVHB5ZEM4LW9DYUxpd2NBaHlRTVpnc0tQandlRjJnbXJkcU1PYmNibzNBam1VbHc2R1hCejBmNWI1MDEwNDFjY2h3REhtMlNKU05rQnNsaERQNmpsTlpPNGV0M2NsMDAzaXlnY0JEUEtBMWw2Y0F4RVRsVGY1RDdLZU1Ca0pZSklGdGRwR19QU3E4SmIxYTAzdm9QOW9kbUpVa1hKUUdlX3M0di1yRElwdW9sRmpGWE80bldhdDlLU0xmQy1JeFFpcXc3MlZlT1RuUDMxdy10ZEJQSjNKbGdkOWp4YjhSMkZBbV90SlAzTWhwN0Z5OXhSa2gtTzV1ZV9MWk84WnFBajFhMUFpZzdUeGVWU2hSb0l2cmhjM3FPLWZKVkFCdTFkUHc3RzFuYUpMNGtmYWZkNFhVa1J2bjhBZmFGbXBrVXppVFB3WGNaazVENVByRk1WZlVLVlBUaUprTjB1T3dkY09aRW1hZmxOU0hfcENkRnFVS0R0b1lMOEJxYVpYbktVbWZsYVRLa094ZVhRcVRpalVqSVl0WmNnV01WdjVMSjFlWjRBRENJYTBxQnZHcWhkZGtTSGpNVzhuV0NqQ1B5eEppNjdZNF9ETWc?oc=5",
-        "source": "Bangla Tribune",
-        "publisherUrl": "",
-        "publishedAt": "Fri, 25 Dec 2026 06:34:36 GMT",
-        "summary": "খাবার খেতে কতটা সময় নেন, জানেন কি তার প্রভাব? &nbsp;&nbsp; Bangla Tribune",
-        "image": "news-fallbacks/food.svg",
-        "articleUrl": "https://www.banglatribune.com/lifestyle/989705/%E0%A6%96%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%96%E0%A7%87%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%A4%E0%A6%9F%E0%A6%BE-%E0%A6%B8%E0%A6%AE%E0%A7%9F-%E0%A6%A8%E0%A7%87%E0%A6%A8-%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%A8-%E0%A6%95%E0%A6%BF-%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AD%E0%A6%BE%E0%A6%AC",
-        "imageAttemptedAt": "2026-12-25T08:42:38.067Z",
         "imageFallback": "news-fallbacks/food.svg"
       },
       {
@@ -890,6 +771,19 @@
         "imageFallback": "news-fallbacks/food.svg"
       },
       {
+        "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qZ0VsdHhnTmdHano2dTM5aG90a0paMFYzMTlMcEM2Zkd1VnhCUGp4ZHVlbkR1S3hiSVlQbi1kVlZqb1VlMWpRajhPaVNvY3ZSenRMUi0xeW8?oc=5",
+        "title": "বাংলাদেশ খাদ্যে স্বয়ংসম্পূর্ণ",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qZ0VsdHhnTmdHano2dTM5aG90a0paMFYzMTlMcEM2Zkd1VnhCUGp4ZHVlbkR1S3hiSVlQbi1kVlZqb1VlMWpRajhPaVNvY3ZSenRMUi0xeW8?oc=5",
+        "source": "দৈনিক ইনকিলাব",
+        "publisherUrl": "",
+        "publishedAt": "Mon, 14 Dec 2026 08:00:00 GMT",
+        "summary": "বাংলাদেশ খাদ্যে স্বয়ংসম্পূর্ণ &nbsp;&nbsp; দৈনিক ইনকিলাব",
+        "image": "news-fallbacks/food.svg",
+        "articleUrl": "https://dailyinqilab.com/national/news/974414",
+        "imageAttemptedAt": "2026-12-25T21:15:36.348Z",
+        "imageFallback": "news-fallbacks/food.svg"
+      },
+      {
         "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNanZHWTcxQnB1UEYzSU5HeVlxejdISi1TTmFBc2lYWVpwcW55Zmt1dEpWcGFfTHJlOENkbmVzYzhUc0ZsMVVTSG5ka0Ytenl6cElWeERIV3RmTy1GM0N1Wkxoc3hpb2pyN0ZxQV9acl9ob2pMd3ZnNEh4cF82WFBMd2JRZUxUdGhMYVVJTU1EQjQ4OEYwTmMyNTFBZEJ3VUttbDRB?oc=5",
         "title": "বড়দিনে বাড়িতেই বানান হেলদি পিৎজা, কোনও ঝামেলা ছাড়া মাত্র কয়েক মিনিটেই কীভাবে তৈরি করবেন?",
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNanZHWTcxQnB1UEYzSU5HeVlxejdISi1TTmFBc2lYWVpwcW55Zmt1dEpWcGFfTHJlOENkbmVzYzhUc0ZsMVVTSG5ka0Ytenl6cElWeERIV3RmTy1GM0N1Wkxoc3hpb2pyN0ZxQV9acl9ob2pMd3ZnNEh4cF82WFBMd2JRZUxUdGhMYVVJTU1EQjQ4OEYwTmMyNTFBZEJ3VUttbDRB?oc=5",
@@ -901,32 +795,138 @@
         "articleUrl": "https://www.aajkaal.in/gallery/christmas-special-healthy-pizza-recipe-how-to-cook-this-at-home-525360",
         "imageAttemptedAt": "",
         "imageFallback": "news-fallbacks/food.svg"
+      }
+    ],
+    "bangladesh": [
+      {
+        "id": "https://news.google.com/rss/articles/CBMipARBVV95cUxPTXNOMElmaEVKVExKNzdlYUp4b2pZQzBhYjdGdWF4blRtSV9Nb2RHYkRGM0lXRzV2MVpqMFBXVEtla0d3ZFBWRDdqdDMxWDB6UW5KT3BaYl9EakRiSmVFTW9JZGxaSno0V3BCdWtfYTd3SkppTnVkUW0zdUJJR3c5OWdfMUU2Y3VqNV85U0U5b0M3OHBWdFplcVd3VkVvZVFHV0wzcGpVNG1BN2VhSDZTS1dvQzFnMVUxSkVlVWUyYkZ2UHFOT3hhTHlaMWpsN1BCaHp5NTZUVlczOWRwaS1FeFZ6Z21pQ25zVjBaanlKM2NIWGptZFFTcXd5a2lHb1lvN283dHdRcmhuVlR2cnh5TWdLUFUyeWdMOVpPZ2syMW1KenFpUGNDaUdUVjFXS3hPT0E3WmY3aWNEeklSYzltRUVzYWs1T2Jyc242MjlCYmdKVjRiUFo0ZnFkNWw1NWJoWGRlRXZ0YmZGTU83TkZ1ZDlORjhUbzBRTkZlN2RtNnN1T3ltTmtQei1pdktYc0FmVzdqNnh3WEplaE9GZXBTM1R1N2Y4QV9mR2xjMEcwSlI5NlpNdlo1MjkxazlaTHFEbmlXYXgzb1pCS3k2NlFhQk9ZaXc0aDhTTEVpemN0NlFYUlRZVjJENUVyVEEtU3dtOFlQOGdEZnRhQ0FFVHVuMnhlRjBWX2NMMEN1RW5hX0Etd2JfbF9QSmg4RXVPT1ZmOGlJdw?oc=5",
+        "title": "Bangladesh News | বাংলাদেশের আকাশে ড্রোন দেখে আতঙ্কিত BGB | Zee 24 Ghanta #reelsviralシ #BangladeshNews #Drone #BGB #Zee24Ghanta",
+        "link": "https://news.google.com/rss/articles/CBMipARBVV95cUxPTXNOMElmaEVKVExKNzdlYUp4b2pZQzBhYjdGdWF4blRtSV9Nb2RHYkRGM0lXRzV2MVpqMFBXVEtla0d3ZFBWRDdqdDMxWDB6UW5KT3BaYl9EakRiSmVFTW9JZGxaSno0V3BCdWtfYTd3SkppTnVkUW0zdUJJR3c5OWdfMUU2Y3VqNV85U0U5b0M3OHBWdFplcVd3VkVvZVFHV0wzcGpVNG1BN2VhSDZTS1dvQzFnMVUxSkVlVWUyYkZ2UHFOT3hhTHlaMWpsN1BCaHp5NTZUVlczOWRwaS1FeFZ6Z21pQ25zVjBaanlKM2NIWGptZFFTcXd5a2lHb1lvN283dHdRcmhuVlR2cnh5TWdLUFUyeWdMOVpPZ2syMW1KenFpUGNDaUdUVjFXS3hPT0E3WmY3aWNEeklSYzltRUVzYWs1T2Jyc242MjlCYmdKVjRiUFo0ZnFkNWw1NWJoWGRlRXZ0YmZGTU83TkZ1ZDlORjhUbzBRTkZlN2RtNnN1T3ltTmtQei1pdktYc0FmVzdqNnh3WEplaE9GZXBTM1R1N2Y4QV9mR2xjMEcwSlI5NlpNdlo1MjkxazlaTHFEbmlXYXgzb1pCS3k2NlFhQk9ZaXc0aDhTTEVpemN0NlFYUlRZVjJENUVyVEEtU3dtOFlQOGdEZnRhQ0FFVHVuMnhlRjBWX2NMMEN1RW5hX0Etd2JfbF9QSmg4RXVPT1ZmOGlJdw?oc=5",
+        "source": "Facebook",
+        "publisherUrl": "",
+        "publishedAt": "Fri, 25 Dec 2026 10:39:53 GMT",
+        "summary": "Bangladesh News | বাংলাদেশের আকাশে ড্রোন দেখে আতঙ্কিত BGB | Zee 24 Ghanta #reelsviralシ #BangladeshNews #Drone #BGB #Zee24Ghanta &nbsp;&nbsp; Facebook",
+        "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/966531566_1884565969205726_8762852208888380352_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=kzoAP_fscs4Q7kNvwEN2hVN&_nc_oc=AdqjLgYzQD92ev1suhhvzrVrinp07s9Ik41QpR3_7CiWRc7JK4HMTNeq1uM4FyTC29I&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=dsYW8wu52-sHaYl_AhuWjw&_nc_ss=70389&oh=00_AQXqFUD05zi1N0paBBwh0OmOT5sET6D1qD3F1F0RIonMnw&oe=6B345772",
+        "articleUrl": "https://www.facebook.com/Zee24Ghanta/videos/bangladesh-news-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%95%E0%A6%BE%E0%A6%B6%E0%A7%87-%E0%A6%A1%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A7%87-%E0%A6%86%E0%A6%A4%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A4-bgb-zee-24-ghanta-reelsviral/1026196900075162/",
+        "imageAttemptedAt": "",
+        "imageFallback": "news-fallbacks/bangladesh.svg"
       },
       {
-        "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaHZnNnlVNHFFZUN6Uk5rbXZiMy1yU29uTE5xeWswczFfSS1OVHV5TGd5aG1uQnQzcWs1dnZGUnF1Z1dWWjNsNmpzdThWQk9KU1pFZ1I4bm1vUlEzYTFvREJaUlNWakFmNzMybklhWXR1WnBSa3hNb3ZNX0NFczVGQ21jdFRHM2xzWkxpYjgxeTR3NlcxbFdrUlVRNl9ZOGpHdE93SFh3RTR3VDJwQ1lCR9IBtgFBVV95cUxNcGFNWlRoVkZrZDJxVHNJNzd0NFltWkQ1aVhRWlI4ZzZhdU1OVlFBNXYyTVV1ZENmSVRRdkYwcG9uUjZBX0o5a1pReU8wU2dIYThaVktudy00dnBoUmxZVHJwb0JTdmV2R1dvZGtiMWQ5MU5tcF9zWmpVVS1welR5bURBbWhEXzViQy00WWVWQlFBWFYwWW11NG9WajBsSWpWMFpMNXh2blh5Yk5OMVlUTUUzTmhzdw?oc=5",
-        "title": "কোথাও দীর্ঘক্ষণ লাইন দিতে হবে না, বড়দিনে বাড়িতেই বানান প্লাম কেক, রইল সহজ রেসিপি",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaHZnNnlVNHFFZUN6Uk5rbXZiMy1yU29uTE5xeWswczFfSS1OVHV5TGd5aG1uQnQzcWs1dnZGUnF1Z1dWWjNsNmpzdThWQk9KU1pFZ1I4bm1vUlEzYTFvREJaUlNWakFmNzMybklhWXR1WnBSa3hNb3ZNX0NFczVGQ21jdFRHM2xzWkxpYjgxeTR3NlcxbFdrUlVRNl9ZOGpHdE93SFh3RTR3VDJwQ1lCR9IBtgFBVV95cUxNcGFNWlRoVkZrZDJxVHNJNzd0NFltWkQ1aVhRWlI4ZzZhdU1OVlFBNXYyTVV1ZENmSVRRdkYwcG9uUjZBX0o5a1pReU8wU2dIYThaVktudy00dnBoUmxZVHJwb0JTdmV2R1dvZGtiMWQ5MU5tcF9zWmpVVS1welR5bURBbWhEXzViQy00WWVWQlFBWFYwWW11NG9WajBsSWpWMFpMNXh2blh5Yk5OMVlUTUUzTmhzdw?oc=5",
+        "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNDFtaU9xTGx0WEowZE9LbkZLdVc2cVNINWlpcVFmclpNdVp6cVMtWjJCMEJzWmNONGRoTTJsOGhxZURHanNlakQ4OWRUbnU5N18tNUg4RVpWT0NBdUE4SjhtUUQ2YkZBUC0tWGlHMFNFVDQ5X1hERDA4RHlWVGZKRXRBbVVCWkJIcnFjYXhoWdIBlAFBVV95cUxQM3BpXy1WLXBNb3lWR29fdW1UdFk1d3VSOG0zNFZxUERBbTFhMThpdzA5YWJiTHNCWDZLbE12VU9MUzBacGN4QWF3UmtUTlRoenJ3VFpPWWk2NDdDb0JhVmFieFFDN2piczlwR0h3U013YmVNNlptNkRLa3Awak9CN1RIMUZKcmdPNlpWZF9Fc1YtZF9w?oc=5",
+        "title": "'হাসিনার সঙ্গে রিকন্সিলিয়েশন? প্রশ্ন ওঠে না'",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNDFtaU9xTGx0WEowZE9LbkZLdVc2cVNINWlpcVFmclpNdVp6cVMtWjJCMEJzWmNONGRoTTJsOGhxZURHanNlakQ4OWRUbnU5N18tNUg4RVpWT0NBdUE4SjhtUUQ2YkZBUC0tWGlHMFNFVDQ5X1hERDA4RHlWVGZKRXRBbVVCWkJIcnFjYXhoWdIBlAFBVV95cUxQM3BpXy1WLXBNb3lWR29fdW1UdFk1d3VSOG0zNFZxUERBbTFhMThpdzA5YWJiTHNCWDZLbE12VU9MUzBacGN4QWF3UmtUTlRoenJ3VFpPWWk2NDdDb0JhVmFieFFDN2piczlwR0h3U013YmVNNlptNkRLa3Awak9CN1RIMUZKcmdPNlpWZF9Fc1YtZF9w?oc=5",
         "source": "TheWall",
         "publisherUrl": "",
-        "publishedAt": "Fri, 25 Dec 2026 10:52:15 GMT",
-        "summary": "কোথাও দীর্ঘক্ষণ লাইন দিতে হবে না, বড়দিনে বাড়িতেই বানান প্লাম কেক, রইল সহজ রেসিপি &nbsp;&nbsp; TheWall",
-        "image": "https://s3.ap-south-1.amazonaws.com/statics.thewall.in/sites/default/files/styles/medium/public/2026-12/WhatsApp%20Image%202026-12-25%20at%204.25.55%20PM-100kb.jpeg.webp",
-        "articleUrl": "https://www.thewall.in/ghare-baire/christmas-plum-cake-easy-recipe-chef-karthikeyan-selvaraj-kolkata/tid/212748",
+        "publishedAt": "Fri, 25 Dec 2026 11:41:40 GMT",
+        "summary": "'হাসিনার সঙ্গে রিকন্সিলিয়েশন? প্রশ্ন ওঠে না' &nbsp;&nbsp; TheWall",
+        "image": "https://s3.ap-south-1.amazonaws.com/statics.thewall.in/sites/default/files/styles/medium/public/2026-12/WhatsApp%20Image%202026-12-25%20at%204.57.18%20PM-200kb.jpeg.webp",
+        "articleUrl": "https://www.thewall.in/video-story/sheikh-hasina-returns-in-bangladesh-news/tid/212753",
         "imageAttemptedAt": "",
-        "imageFallback": "news-fallbacks/food.svg"
+        "imageFallback": "news-fallbacks/bangladesh.svg"
       },
       {
-        "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10Y2hpVmd6S3UyZENtWTNBLWNPN2VvcFlzMFNqQmxBSUR4V01LVjZaS3NpbHhfZ09SVE0zVkFWa003Mlh2UzBHbEdoWU5lazJPMjU4?oc=5",
-        "title": "বড়দিনে বিনা মূল্যে খাবার বিতরণ করবে অক্সফোর্ডের কেন্দ্রীয় মসজিদ",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10Y2hpVmd6S3UyZENtWTNBLWNPN2VvcFlzMFNqQmxBSUR4V01LVjZaS3NpbHhfZ09SVE0zVkFWa003Mlh2UzBHbEdoWU5lazJPMjU4?oc=5",
-        "source": "dhakapost.com",
+        "id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQUR5VXB4TzFxNUxBcXBva1J2d1pjRHlFUnA2SmpfZTlUd1h4YjJ0QWVyN3QyWlFRUzQ4MVhCM181MkRfZWdaSDFPRmFDVjFQYks4bm5JTXhjcGU0UFpwV3RfbGtoTFZxRmx2NFVYQWYtdkNrbTJRT01STzE0SG1mTTAzNjdxLXpaU25oNVNhM2EyaWRjU1E1SF9WbUwyWUxXdUgxNVF0aUp4UWtFT0U1eFYwcmFneXJPS19iRHU3SjlFbnJhZkRDOUZVR1AySXhJR05addIB2gFBVV95cUxPOURJSF9teUkyRnloOGM3WTlQY1JKM2ZpaHdndTJ2Y1pvZ3hNZHhKd3l0VGYtWnppTVJYdmhmdGRCN2NuRlQxYXlPMjNBZUZjQXJNY1JtRG9YT0xCaW1Oa3BLeVF1RFZGZVp5cHN3WUtVVGpYNkZ0NldlRHQ4b2JtYjE4Qy1xa3l3M0lmaUttZ0dady10RlpnX1JjUm51Z3A4T1FDOHFMUklYWXkwUEdkeUFEZWRpb25GZWk3VFpWdlFUeVNLX21WdlJ3NUV3cV8xM3NWWjVsVXBKdw?oc=5",
+        "title": "Sheikh Hasina News | ২৮ ডিসেম্বর কি বাংলাদেশে ফিরছেন শেখ হাসিনা? | ABP ANANDA LIVE",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQUR5VXB4TzFxNUxBcXBva1J2d1pjRHlFUnA2SmpfZTlUd1h4YjJ0QWVyN3QyWlFRUzQ4MVhCM181MkRfZWdaSDFPRmFDVjFQYks4bm5JTXhjcGU0UFpwV3RfbGtoTFZxRmx2NFVYQWYtdkNrbTJRT01STzE0SG1mTTAzNjdxLXpaU25oNVNhM2EyaWRjU1E1SF9WbUwyWUxXdUgxNVF0aUp4UWtFT0U1eFYwcmFneXJPS19iRHU3SjlFbnJhZkRDOUZVR1AySXhJR05addIB2gFBVV95cUxPOURJSF9teUkyRnloOGM3WTlQY1JKM2ZpaHdndTJ2Y1pvZ3hNZHhKd3l0VGYtWnppTVJYdmhmdGRCN2NuRlQxYXlPMjNBZUZjQXJNY1JtRG9YT0xCaW1Oa3BLeVF1RFZGZVp5cHN3WUtVVGpYNkZ0NldlRHQ4b2JtYjE4Qy1xa3l3M0lmaUttZ0dady10RlpnX1JjUm51Z3A4T1FDOHFMUklYWXkwUEdkeUFEZWRpb25GZWk3VFpWdlFUeVNLX21WdlJ3NUV3cV8xM3NWWjVsVXBKdw?oc=5",
+        "source": "ABP Ananda",
         "publisherUrl": "",
-        "publishedAt": "Fri, 25 Dec 2026 00:41:36 GMT",
-        "summary": "বড়দিনে বিনা মূল্যে খাবার বিতরণ করবে অক্সফোর্ডের কেন্দ্রীয় মসজিদ &nbsp;&nbsp; dhakapost.com",
-        "image": "news-fallbacks/food.svg",
-        "articleUrl": "https://www.dhakapost.com/religion/507855",
-        "imageAttemptedAt": "2026-12-25T01:52:29.899Z",
-        "imageFallback": "news-fallbacks/food.svg"
+        "publishedAt": "Fri, 25 Dec 2026 18:57:11 GMT",
+        "summary": "Sheikh Hasina News | ২৮ ডিসেম্বর কি বাংলাদেশে ফিরছেন শেখ হাসিনা? | ABP ANANDA LIVE &nbsp;&nbsp; ABP Ananda",
+        "image": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/26/f68cbf0d246f68f2feda21796f00e7bb17982250178961327_original.png?impolicy=abp_cdn&imwidth=1200",
+        "articleUrl": "https://bengali.abplive.com/videos/news/sheikh-hasina-news-is-sheikh-hasina-returning-to-bangladesh-on-december-28-abp-ananda-live-1203122",
+        "imageAttemptedAt": "",
+        "imageFallback": "news-fallbacks/bangladesh.svg"
+      },
+      {
+        "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MUHp0czNYOE95SFF3Zm9YUXM2WVVDbHI4NTd5S3BoR0pHNjg5RnlzdmVlMTR1dGpfZEVtMVU0THRhak1oZXRWTHIzX3JxZXJRUmZhV1hFSXF3MzNPaVdZeFpHYUZiWUdwSmNCSG5n?oc=5",
+        "title": "চীনের কাছ থেকে জে-১০সিই যুদ্ধবিমান কিনতে চুক্তি করল বাংলাদেশ",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MUHp0czNYOE95SFF3Zm9YUXM2WVVDbHI4NTd5S3BoR0pHNjg5RnlzdmVlMTR1dGpfZEVtMVU0THRhak1oZXRWTHIzX3JxZXJRUmZhV1hFSXF3MzNPaVdZeFpHYUZiWUdwSmNCSG5n?oc=5",
+        "source": "The Business Standard",
+        "publisherUrl": "",
+        "publishedAt": "Fri, 25 Dec 2026 15:34:20 GMT",
+        "summary": "চীনের কাছ থেকে জে-১০সিই যুদ্ধবিমান কিনতে চুক্তি করল বাংলাদেশ &nbsp;&nbsp; The Business Standard",
+        "image": "https://www.tbsnews.net/bangla/sites/default/files/styles/social_share/public/images/2026/12/24/938708743_1577871247493073_7950686645276383512_n.jpg",
+        "articleUrl": "https://www.tbsnews.net/bangla/bangladesh/news-details-582386",
+        "imageAttemptedAt": "",
+        "imageFallback": "news-fallbacks/bangladesh.svg"
+      },
+      {
+        "id": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOeWh6NXNmcmZCOU5DTkVMLUxaNkdCVzNCa21UakhjV25Nb1g1d1Q5cW5BY1ZVdzY3VVk5czFMeVdjYjFRRXV3ejUyTUhWbkJOSThacUFEdGpxRFI2SHNERldZOVVaZnVpeFNuSzN3dmVyME1MSWprMmREbWxZOVZURHFZY2ZTWWxyRmxMUWFhOU1SU1NGYlNtQzliQUxrZjFZSktRc1FPWDY2Tnk0RVI0SHoxVXBTYTkwY0IyYlZsSEhyVkhVSmFLUzlobDFWS1NESFZmZ0NvWHNGQ2FoTUdRUXlkaF9wTEFGb0h2Q2hvWTRiaFYzTC1RbXVuNVBXcnVELU5zTVAwTHoxM2VKcnRweE14UU8ydnNjTXRuOWsxYkNZbFhaVllOMnIxMFdyaEJ6WHNIUjdzdHFJZw?oc=5",
+        "title": "'বিভ্রান্তিকর গুজব'...! শেখ হাসিনার ২৮ ডিসেম্বর বাংলাদেশে ফেরার দাবিকে নস্যাৎ করে বার্তা বাংলাদেশ হাইকমিশনের",
+        "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOeWh6NXNmcmZCOU5DTkVMLUxaNkdCVzNCa21UakhjV25Nb1g1d1Q5cW5BY1ZVdzY3VVk5czFMeVdjYjFRRXV3ejUyTUhWbkJOSThacUFEdGpxRFI2SHNERldZOVVaZnVpeFNuSzN3dmVyME1MSWprMmREbWxZOVZURHFZY2ZTWWxyRmxMUWFhOU1SU1NGYlNtQzliQUxrZjFZSktRc1FPWDY2Tnk0RVI0SHoxVXBTYTkwY0IyYlZsSEhyVkhVSmFLUzlobDFWS1NESFZmZ0NvWHNGQ2FoTUdRUXlkaF9wTEFGb0h2Q2hvWTRiaFYzTC1RbXVuNVBXcnVELU5zTVAwTHoxM2VKcnRweE14UU8ydnNjTXRuOWsxYkNZbFhaVllOMnIxMFdyaEJ6WHNIUjdzdHFJZw?oc=5",
+        "source": "News18 Bengali",
+        "publisherUrl": "",
+        "publishedAt": "Fri, 25 Dec 2026 17:30:00 GMT",
+        "summary": "'বিভ্রান্তিকর গুজব'...! শেখ হাসিনার ২৮ ডিসেম্বর বাংলাদেশে ফেরার দাবিকে নস্যাৎ করে বার্তা বাংলাদেশ হাইকমিশনের &nbsp;&nbsp; News18 Bengali",
+        "image": "news-fallbacks/bangladesh.svg",
+        "articleUrl": "https://bengali.news18.com/news/international/sheikh-hasina-bangladesh-news-misleading-gossip-complete-lie-bangladesh-high-commission-rejects-sheikh-hasinas-claim-to-return-to-dhaka-on-december-28-sanj-3008691.html",
+        "imageAttemptedAt": "2026-12-25T21:15:36.348Z",
+        "imageFallback": "news-fallbacks/bangladesh.svg"
+      },
+      {
+        "id": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxPOEJzb3M1SHNuTDQtYXpxR0pWdGEwVGRWTG9XNVdsbTB4QzlWNl9vcE1uc2xBT0VuV2RKdUg5eWhpOVBmdjBKQjBfNENQbE5NZUZtekJHYWRkUll6bS11bGVWaUtFNXJtMnl0dXdlUWFRY3paZW9RMU1GY3BtTFNrWkVMQ01XSFFiNHJ2MjNwR2VhbXhORlEwaUxmYVNuNlVaNWluM2huTVdKcThzdGd1XzVRTTFQZjNHUG5MWE9RcFZqdDZxbXh0OTlubzlmRmdUNmZHS2pKdkNtNzZ1SHA1MnlJb0hzdVp1bVkySEc3dW5UUEtqRkFFMy1ueEFoNU9Kb3RXOVlpODYxRExVTzJURWthZU80OS1pYVNqblEyWVROR3RZNWJaT1BJbE52eUVzUWViTUp1MHpuQ3VkeHlscmpXckVyU2hHTERDVjBxSURPb0RXVzJQZG5sUGlNTTJkVDJURVRWcEx2ZzFQOXlwejNKM2FtUlppbWNHSnM5T2xaX2kwY2RxdUdwMnFIMW5Rb0tKbjEtY292LWJhYWZZMWxQWkt6czFEcGxyamhzeGdFN2tyLXdOb1JRN1dtV2dRMHJSWloycG9IdTV5SDJINjdfVnhBaktQU2pqc0FLZDhaeDNNUkIyaUFmRFJjazVmOUROc0NfeXc?oc=5",
+        "title": "Bangladesh News | আকাশে আলোর ঝলকানি দেখেই আতঙ্কিত BGB | Zee 24 Ghanta #Shorts #reelsviralシ #BangladeshNews #Drone #BGB #Zee24Ghanta",
+        "link": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxPOEJzb3M1SHNuTDQtYXpxR0pWdGEwVGRWTG9XNVdsbTB4QzlWNl9vcE1uc2xBT0VuV2RKdUg5eWhpOVBmdjBKQjBfNENQbE5NZUZtekJHYWRkUll6bS11bGVWaUtFNXJtMnl0dXdlUWFRY3paZW9RMU1GY3BtTFNrWkVMQ01XSFFiNHJ2MjNwR2VhbXhORlEwaUxmYVNuNlVaNWluM2huTVdKcThzdGd1XzVRTTFQZjNHUG5MWE9RcFZqdDZxbXh0OTlubzlmRmdUNmZHS2pKdkNtNzZ1SHA1MnlJb0hzdVp1bVkySEc3dW5UUEtqRkFFMy1ueEFoNU9Kb3RXOVlpODYxRExVTzJURWthZU80OS1pYVNqblEyWVROR3RZNWJaT1BJbE52eUVzUWViTUp1MHpuQ3VkeHlscmpXckVyU2hHTERDVjBxSURPb0RXVzJQZG5sUGlNTTJkVDJURVRWcEx2ZzFQOXlwejNKM2FtUlppbWNHSnM5T2xaX2kwY2RxdUdwMnFIMW5Rb0tKbjEtY292LWJhYWZZMWxQWkt6czFEcGxyamhzeGdFN2tyLXdOb1JRN1dtV2dRMHJSWloycG9IdTV5SDJINjdfVnhBaktQU2pqc0FLZDhaeDNNUkIyaUFmRFJjazVmOUROc0NfeXc?oc=5",
+        "source": "Facebook",
+        "publisherUrl": "",
+        "publishedAt": "Fri, 25 Dec 2026 16:45:08 GMT",
+        "summary": "Bangladesh News | আকাশে আলোর ঝলকানি দেখেই আতঙ্কিত BGB | Zee 24 Ghanta #Shorts #reelsviralシ #BangladeshNews #Drone #BGB #Zee24Ghanta &nbsp;&nbsp; Facebook",
+        "image": "news-fallbacks/bangladesh.svg",
+        "articleUrl": "https://www.facebook.com/Zee24Ghanta/posts/bangladesh-news-%E0%A6%86%E0%A6%95%E0%A6%BE%E0%A6%B6%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%B0-%E0%A6%9D%E0%A6%B2%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A7%87%E0%A6%87-%E0%A6%86%E0%A6%A4%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A4-bgb-zee-24-ghanta-shorts-reelsvi/1739940084830065/",
+        "imageAttemptedAt": "2026-12-25T16:00:06.611Z",
+        "imageFallback": "news-fallbacks/bangladesh.svg"
+      },
+      {
+        "id": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPR2pFX2N2UEY5MkVoWjUzRVItUGRqb2xkQ0xtdHhYMHBBMnJ4bk9wUmZicnh6OGZMNVJLVmp1OG1sZmlLWk85aHFTNnJ0OXZvZnE4SjhGUmllOVJDSWpGMWNLQXJHV3FKbnl0N282RlQ2MWVHOXNid3h1M24xYlBoY2JlMkM4YzlPSkNRVkNwbEtrYUtmbzU3aE1NWG1zbVdvelFsYlg5NDFkV25IME1STnlFZFpubTBCNjhJdHFpVmJPeFM4LVZrT2dDVVZTbXd3VkxZ0gHYAUFVX3lxTE1GeTRFcmRrSkVTZzl1OHFmZDM0bU1PeUc5cEJVbVlIU2tNeG5OQW1yOVVXREl3cGh5VHktaGMzR2dfYWlLd2RJVmlndmc1ZWJib1B1MkhxTWFxRHhYUkVxZng1NzlZMlU5RkpRczdLUG9oS28xdkZLMW81aWhuVTViUWxyYnR0YkV5U3Jadm01eTlEX1BrNkxfQTBrMlZFa2p3TkxWbjRTU2dQamRienlGQlBwVXRoQkctU3ZTTW1Wb1lBV3NaVk80dVppSlBFUUtiR1RhY0VWUA?oc=5",
+        "title": "Bangladesh News : স্বদেশের পথে পা বাড়াচ্ছেন জননেত্রী..., বড়দিনে বড় বার্তা শেখ হাসিনা-পুত্রের",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPR2pFX2N2UEY5MkVoWjUzRVItUGRqb2xkQ0xtdHhYMHBBMnJ4bk9wUmZicnh6OGZMNVJLVmp1OG1sZmlLWk85aHFTNnJ0OXZvZnE4SjhGUmllOVJDSWpGMWNLQXJHV3FKbnl0N282RlQ2MWVHOXNid3h1M24xYlBoY2JlMkM4YzlPSkNRVkNwbEtrYUtmbzU3aE1NWG1zbVdvelFsYlg5NDFkV25IME1STnlFZFpubTBCNjhJdHFpVmJPeFM4LVZrT2dDVVZTbXd3VkxZ0gHYAUFVX3lxTE1GeTRFcmRrSkVTZzl1OHFmZDM0bU1PeUc5cEJVbVlIU2tNeG5OQW1yOVVXREl3cGh5VHktaGMzR2dfYWlLd2RJVmlndmc1ZWJib1B1MkhxTWFxRHhYUkVxZng1NzlZMlU5RkpRczdLUG9oS28xdkZLMW81aWhuVTViUWxyYnR0YkV5U3Jadm01eTlEX1BrNkxfQTBrMlZFa2p3TkxWbjRTU2dQamRienlGQlBwVXRoQkctU3ZTTW1Wb1lBV3NaVk80dVppSlBFUUtiR1RhY0VWUA?oc=5",
+        "source": "ABP Ananda",
+        "publisherUrl": "",
+        "publishedAt": "Fri, 25 Dec 2026 07:19:21 GMT",
+        "summary": "Bangladesh News : স্বদেশের পথে পা বাড়াচ্ছেন জননেত্রী..., বড়দিনে বড় বার্তা শেখ হাসিনা-পুত্রের &nbsp;&nbsp; ABP Ananda",
+        "image": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/25/b4ffe924fa36ba682f35d9dd83af95791798183430482170_original.jpg?impolicy=abp_cdn&imwidth=1200",
+        "articleUrl": "https://bengali.abplive.com/news/sajeeb-wazed-makes-significant-post-over-sheikh-hasina-s-proposed-return-know-in-bangladesh-news-1203078",
+        "imageAttemptedAt": "",
+        "imageFallback": "news-fallbacks/bangladesh.svg"
+      },
+      {
+        "id": "https://news.google.com/rss/articles/CBMirwZBVV95cUxPYlZNV1VzTDlDOUlKazk4WTlGX0xLd3JrdmlIOFNWWjEwNlItQU84WHRjMXZiS3lrUllhSUhDM3RGOTFBOWVpUmx1QjFFUXdleE9GM0NRQ29kaFVYOGpza0N2N0lJMXk5TG4zdm5nVEN2ejBNSkYzT2htVUhVa0JHUXdyTEtQVTZkY1g5eF9yRm1UNHBQUld1WVpOT2VMLW5kaVA0SmFhOG1aSEZJQ3piOE9qVGVmMWpac2xFcGR1T0VsVnZVNTdUZTlsUDJVWllBQUFKVW1odFY0NGJPNmVtMXo5OHJudkJTUlJ0VkZzUmlQczZYbHpPS0RNU1J5WXZ4cDc5Nk9sbUJmMHFtd0ZzX0xQV2d3ajhyS0JWUnZHVk1XRmpINXJBVU9vUmRTR1M3TG1sUXhNOXNLeWd5b2d4ZWxneGg0WVBRZU9QTWE2OW0tek04X1hDb3VZRHQ3NnFMYU42TTVqNTJqNHVYRFFvNHRvcXMwdXZPU2Q5bS1URnRXeGhuR241YnJ6OEVPSDlwOGxKRUR1WV9WbXdqc29tbnRuR08xdTExalM1NkFHbUtuMDZUenh0eE1lejNIY1hHNVJIVnRoTjZucEtZNW1WaFMxWDVNTUE2XzJXdlBiMDRwRl9nN2JfNnJMdTVZR200elVpdjhJSldJRUVtVU1GeVNSbG4tcGtzeTAtVG9xQnZzMVFQWl9QRjVVbUkwVEJDOWloOTIzeUxSNDZFazNZbS1iZ094cUM1SmZNejl2SU45c2F5eW92c3FWVlJORGJlVWRuMXllZnNadnZKQ3kwdGk3VWtJNjBXb0hLdTlaVVRsWV9aSTVpRHVnazd6MWhEUG9DMldib1JZVm1EVzRVQXZCS0ZBenJXX0ZlWTQ1LWFNckJ2SzJxRkhKdTBXN0pyaWN4UXNwaThKTGNoOEhsWnZlX0EtWkVZWEVkUFpUNldSS0haY1ZTQ1k0SllvT2ktaUZkZlhxZGhkVnJsZlFDa2VWSXZSbDl5bnNRRm5SM2hlREVOVVA3RHhMVnZ5Y0prNGFjVjZUNlhGUldnd1JwS1dBT0RNTUpYcnZFeVg1bw?oc=5",
+        "title": "Zee 24 Ghanta. . Bangladesh | '5G র বেশি স্পিড নিয়ে ফিরছি,' মন্তব্য ঢাকা মহানগর দক্ষিণ ছাত্রলীগের সভাপতি রাজীবুল ইসলাম বাপ্পির #Bangladesh #Dhaka #SheikhHasina #Zee24Ghanta",
+        "link": "https://news.google.com/rss/articles/CBMirwZBVV95cUxPYlZNV1VzTDlDOUlKazk4WTlGX0xLd3JrdmlIOFNWWjEwNlItQU84WHRjMXZiS3lrUllhSUhDM3RGOTFBOWVpUmx1QjFFUXdleE9GM0NRQ29kaFVYOGpza0N2N0lJMXk5TG4zdm5nVEN2ejBNSkYzT2htVUhVa0JHUXdyTEtQVTZkY1g5eF9yRm1UNHBQUld1WVpOT2VMLW5kaVA0SmFhOG1aSEZJQ3piOE9qVGVmMWpac2xFcGR1T0VsVnZVNTdUZTlsUDJVWllBQUFKVW1odFY0NGJPNmVtMXo5OHJudkJTUlJ0VkZzUmlQczZYbHpPS0RNU1J5WXZ4cDc5Nk9sbUJmMHFtd0ZzX0xQV2d3ajhyS0JWUnZHVk1XRmpINXJBVU9vUmRTR1M3TG1sUXhNOXNLeWd5b2d4ZWxneGg0WVBRZU9QTWE2OW0tek04X1hDb3VZRHQ3NnFMYU42TTVqNTJqNHVYRFFvNHRvcXMwdXZPU2Q5bS1URnRXeGhuR241YnJ6OEVPSDlwOGxKRUR1WV9WbXdqc29tbnRuR08xdTExalM1NkFHbUtuMDZUenh0eE1lejNIY1hHNVJIVnRoTjZucEtZNW1WaFMxWDVNTUE2XzJXdlBiMDRwRl9nN2JfNnJMdTVZR200elVpdjhJSldJRUVtVU1GeVNSbG4tcGtzeTAtVG9xQnZzMVFQWl9QRjVVbUkwVEJDOWloOTIzeUxSNDZFazNZbS1iZ094cUM1SmZNejl2SU45c2F5eW92c3FWVlJORGJlVWRuMXllZnNadnZKQ3kwdGk3VWtJNjBXb0hLdTlaVVRsWV9aSTVpRHVnazd6MWhEUG9DMldib1JZVm1EVzRVQXZCS0ZBenJXX0ZlWTQ1LWFNckJ2SzJxRkhKdTBXN0pyaWN4UXNwaThKTGNoOEhsWnZlX0EtWkVZWEVkUFpUNldSS0haY1ZTQ1k0SllvT2ktaUZkZlhxZGhkVnJsZlFDa2VWSXZSbDl5bnNRRm5SM2hlREVOVVA3RHhMVnZ5Y0prNGFjVjZUNlhGUldnd1JwS1dBT0RNTUpYcnZFeVg1bw?oc=5",
+        "source": "Facebook",
+        "publisherUrl": "",
+        "publishedAt": "Fri, 25 Dec 2026 17:44:40 GMT",
+        "summary": "Zee 24 Ghanta. . Bangladesh | '5G র বেশি স্পিড নিয়ে ফিরছি,' মন্তব্য ঢাকা মহানগর দক্ষিণ ছাত্রলীগের সভাপতি রাজীবুল ইসলাম বাপ্পির #Bangladesh #Dhaka #SheikhHasina #Zee24Ghanta &nbsp;&nbsp; …",
+        "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/982409346_1231443509575621_3081325143321340331_n.jpg?_nc_cat=1&ccb=1-7&_nc_sid=596eb7&_nc_ohc=TlRygjGle_gQ7kNvwEi46Ay&_nc_oc=AdpUlswVsPEcu3B1JQP7V_VTjfP1J88he3KbbARp3qLfJFbqv2ByR9mTIPD8hZLD6HI&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=jTrb3th1d4caN8N7vpZ6Ig&_nc_ss=70389&oh=00_AQUggSz_qOU71hrQ3YVYUY3MY7Cj-kmZwoSbYk-bjclAww&oe=6B34B8EA",
+        "articleUrl": "https://www.facebook.com/Zee24Ghanta/videos/bangladesh-5g-%E0%A6%B0-%E0%A6%AC%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A6%BF%E0%A6%A1-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87-%E0%A6%AB%E0%A6%BF%E0%A6%B0%E0%A6%9B%E0%A6%BF-%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%AC%E0%A7%8D%E0%A6%AF-%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%A8%E0%A6%97%E0%A6%B0-%E0%A6%A6%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%A3-%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AD%E0%A6%BE/2280132899527963/",
+        "imageAttemptedAt": "",
+        "imageFallback": "news-fallbacks/bangladesh.svg"
+      },
+      {
+        "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR0s5NTlpZWZjTmlUVkYybnpQMU0wREhVcEVJT3gyMGdob2dZUmpZZlE3YjVGRUNJUFNYVWNaU3Z1OFlNNzRaVnJjdldFQ0xCR2M2d2I0MWZWSExSTFp1aTRmTkxEZjZrYkRIN21GTEJ5bDhaVW5Cd25VOHQ3RU5ZUFlCZGxjM1FIb0FnZkdFM0w4dERua25WSS16cWJNb250cGlXX252SWtNSlMtOFFOWVo1aGVVTGduZW8xOUhlLUxXNm_SAcgBQVVfeXFMTTJLdHBfZG1MaGRTdUlyMlBHRXpub2E0TEtUWTN0dG80WkJQZFdvM19ybS1JdUo1eXhzM1R5ZnYwbmRjVlY3N2tmSnNBZk96VGlUTDU0bHBLbjVHX2IwWTRnUzhjZGNDNU9QbXhjYUdGWjhYNTU3aDVHWHZSNUFxbzZ5RVRkcVNjYXFxX19INTJOWTlMRDBuX3pkc29odHlUYU5OV3piQ25VNnZ4dlYxd0VmazJUbG8zNnJJcWEwSkhTOWFiVXdQZEM?oc=5",
+        "title": "Bangladesh News: তিন দিন পরই বাংলাদেশ ফিরছেন শেখ হাসিনা? এবার বড় ঘোষণা করলেন",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR0s5NTlpZWZjTmlUVkYybnpQMU0wREhVcEVJT3gyMGdob2dZUmpZZlE3YjVGRUNJUFNYVWNaU3Z1OFlNNzRaVnJjdldFQ0xCR2M2d2I0MWZWSExSTFp1aTRmTkxEZjZrYkRIN21GTEJ5bDhaVW5Cd25VOHQ3RU5ZUFlCZGxjM1FIb0FnZkdFM0w4dERua25WSS16cWJNb250cGlXX252SWtNSlMtOFFOWVo1aGVVTGduZW8xOUhlLUxXNm_SAcgBQVVfeXFMTTJLdHBfZG1MaGRTdUlyMlBHRXpub2E0TEtUWTN0dG80WkJQZFdvM19ybS1JdUo1eXhzM1R5ZnYwbmRjVlY3N2tmSnNBZk96VGlUTDU0bHBLbjVHX2IwWTRnUzhjZGNDNU9QbXhjYUdGWjhYNTU3aDVHWHZSNUFxbzZ5RVRkcVNjYXFxX19INTJOWTlMRDBuX3pkc29odHlUYU5OV3piQ25VNnZ4dlYxd0VmazJUbG8zNnJJcWEwSkhTOWFiVXdQZEM?oc=5",
+        "source": "ABP Ananda",
+        "publisherUrl": "",
+        "publishedAt": "Tue, 22 Dec 2026 02:18:22 GMT",
+        "summary": "Bangladesh News: তিন দিন পরই বাংলাদেশ ফিরছেন শেখ হাসিনা? এবার বড় ঘোষণা করলেন &nbsp;&nbsp; ABP Ananda",
+        "image": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/22/48c410307b4253c6e11f809456e34a661797904883225338_original.jpg?impolicy=abp_cdn&imwidth=1200",
+        "articleUrl": "https://bengali.abplive.com/news/sheikh-hasina-says-she-could-return-to-bangladesh-between-december-25-to-december-27-1202790",
+        "imageAttemptedAt": "",
+        "imageFallback": "news-fallbacks/bangladesh.svg"
+      },
+      {
+        "id": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVl9hbkRyQU9JQ0RXQ2tNbmFFYlctYzF3aGs2V0QtVk1KNnppWW51b28zekVGYWg1aENUcmZOcndWUktWbUs0bXNzaFVSYVF5TnlZLVdBQkFscTNJZ0xxN1UtemVtanQtcWFkYWE2YXhfZ291cWNfaW04Zl83MUdSREdBWGtuWXZOUFdNdVRNNkVVeG1lbk9mbktXd245a0VKX28yTVlQOU1oWHNIVkk2Z29OYmk1aUNyRGZhYlZwWWstTnFzZ011ai1MYWJ0SER2TzZxUVVhTXNoNTVPYzYyNnB0bDNmR0YxQTRJQlp1RnROb2psUWfSAfsBQVVfeXFMUFQwaWY3SUlSUG14YmlVQlE0eU9XQW5TQmZxbXdGTFpHNE5uQnFFcUF0alhQUERFbk1wV3RjZUE2VUd6WDhzR3BTOXRiSVVxWDNHZ1hoYUNyZ1NuOXJaQW9ZUjFobWhPRkZ3SlRqdWtHVXdiRkJmdnlWcE9LSHlteVkwazZOQkZwcEVBc0xldVdER0s4Z3hZSXpBakFwMEFDYTI4LWNodlowa1A1QURsSE4ySEg0ZlpVUzJlbmFJamUxdEduUFNPczUwVlBSY1NwUTJGQkM5Y1VVUkdlRDZ6VThDNTNtbEhoTF92cmdHaG5jdDdPUDM0bklvVms?oc=5",
+        "title": "Bangladesh News : শেখ হাসিনার প্রত্যাবর্তন-জল্পনা, আধা-সামরিক বাহিনীকে বড় ক্ষমতা দিল বাংলাদেশ",
+        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVl9hbkRyQU9JQ0RXQ2tNbmFFYlctYzF3aGs2V0QtVk1KNnppWW51b28zekVGYWg1aENUcmZOcndWUktWbUs0bXNzaFVSYVF5TnlZLVdBQkFscTNJZ0xxN1UtemVtanQtcWFkYWE2YXhfZ291cWNfaW04Zl83MUdSREdBWGtuWXZOUFdNdVRNNkVVeG1lbk9mbktXd245a0VKX28yTVlQOU1oWHNIVkk2Z29OYmk1aUNyRGZhYlZwWWstTnFzZ011ai1MYWJ0SER2TzZxUVVhTXNoNTVPYzYyNnB0bDNmR0YxQTRJQlp1RnROb2psUWfSAfsBQVVfeXFMUFQwaWY3SUlSUG14YmlVQlE0eU9XQW5TQmZxbXdGTFpHNE5uQnFFcUF0alhQUERFbk1wV3RjZUE2VUd6WDhzR3BTOXRiSVVxWDNHZ1hoYUNyZ1NuOXJaQW9ZUjFobWhPRkZ3SlRqdWtHVXdiRkJmdnlWcE9LSHlteVkwazZOQkZwcEVBc0xldVdER0s4Z3hZSXpBakFwMEFDYTI4LWNodlowa1A1QURsSE4ySEg0ZlpVUzJlbmFJamUxdEduUFNPczUwVlBSY1NwUTJGQkM5Y1VVUkdlRDZ6VThDNTNtbEhoTF92cmdHaG5jdDdPUDM0bklvVms?oc=5",
+        "source": "ABP Ananda",
+        "publisherUrl": "",
+        "publishedAt": "Mon, 21 Dec 2026 13:39:10 GMT",
+        "summary": "Bangladesh News : শেখ হাসিনার প্রত্যাবর্তন-জল্পনা, আধা-সামরিক বাহিনীকে বড় ক্ষমতা দিল বাংলাদেশ &nbsp;&nbsp; ABP Ananda",
+        "image": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/21/349750f596dc0163960cf96f4addb4cb1797861288265170_original.jpg?impolicy=abp_cdn&imwidth=1200",
+        "articleUrl": "https://bengali.abplive.com/news/bangladesh-tarique-rahman-led-government-granted-magistracy-powers-to-paramilitary-forces-amid-sheikh-hasina-s-return-buzz-1202763",
+        "imageAttemptedAt": "",
+        "imageFallback": "news-fallbacks/bangladesh.svg"
       }
     ]
   },
@@ -934,10 +934,10 @@
   "imageStats": {
     "total": 70,
     "fromRss": 0,
-    "fromArticleMetadata": 36,
-    "reusedCached": 17,
-    "actualPhotos": 36,
-    "fallbackIllustrations": 34,
+    "fromArticleMetadata": 34,
+    "reusedCached": 28,
+    "actualPhotos": 34,
+    "fallbackIllustrations": 36,
     "withImage": 70,
     "withoutImage": 0
   }
